@@ -1,8 +1,16 @@
-As the technology emerges from the state where the machine did not even get the words you were uttering and responded in a choppy robotic way to the open space of the creativity unimaginable ever before some basic code snippets never age.
+# Introduction
 
-Taxonomy
+The technology emerges from the state where the machine did not even get the words you were uttering and responded in a choppy robotic way to the open space of the creativity unimaginable ever before.
 
-Supervised Learning
+The time has arrived to venture into improving the attention span of Amazon's Alexa, Google's Assistant, and Apple's Siri. Alexa services exploded into over seventy thousand of skills. Companies and governments use speech recognition and speech synthesis in telephony, in the browser or in in the field applications.  
+
+Now we're talking. 
+
+The text you are reading on this Wiki page right now is just a graphical representation of the soundtrack. Let's cut out this impediment. Typing skills just like a calligraphy a century ago would become obliviated. Not so quick.  Writing provides a spectrum of services perhaps underestimated before. First, writing allows us to synchronize on pronunciation - or communicating despite different pronunciations ( ask Chinese). Second, writing provides an access to the treasury of historical records. At this time the writing is still a better form of data representation for conducting searches and for more advanced forms of information processing than soundtracks render.
+
+## Taxonomy
+
+### Supervised Learning
 
 Artificial Neural networks ( ANN )
 Multilayer Perceptrons (MLPs)
@@ -10,7 +18,7 @@ Convolutional Neural Networks (CNNs)
 Recurrent Neural Networks (RNNs)
 Long short-term memory (LSTM) 
 
-Unsupervised Learning
+### Unsupervised Learning
 
 Self-Organizing Maps (SOM)
 Restricted Boltzman Machines (RBM)
@@ -22,7 +30,7 @@ Auto-Encoders (AE)
     Stacked Sparse Auto-Encoder (SSAE)
     Variational Autoencoder (VAE)
 
-Application
+# Application
 
 Supervised Learning ( Discriminative ) Typical discriminative models include logistic regression (LR), support vector machines (SVM), conditional random fields (CRFs) (specified over an undirected graph), decision trees, neural networks.
 
