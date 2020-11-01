@@ -25,10 +25,10 @@ The text you are reading on this Wiki page right now is just a graphical represe
 * Deep Boltzmann Machines (DBM)
 * Deep Believe Networks (DBN)
 * Auto-Encoders (AE)
-*    Sparse Auto-Encoder (SAE)
-*    Stacked Auto-Encoder (SAE)
-** Stacked Sparse Auto-Encoder (SSAE)
-** Variational Autoencoder (VAE)
+* Sparse Auto-Encoder (SAE)
+* Stacked Auto-Encoder (SAE)
+* Stacked Sparse Auto-Encoder (SSAE)
+* Variational Autoencoder (VAE)
 
 # Application
 
