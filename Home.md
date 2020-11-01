@@ -32,7 +32,7 @@ The text you are reading on this Wiki page right now is just a graphical represe
 
 # Application
 
-##Supervised Learning ( **Discriminative** ) 
+## Supervised Learning ( **Discriminative** ) 
 Typical discriminative models include logistic regression (LR), support vector machines (SVM), conditional random fields (CRFs) (specified over an undirected graph), decision trees, neural networks.
 
 ### Artificial Neural networks ( ANN )
@@ -50,7 +50,7 @@ Used mainly for Time Series Analysis
 
 ### Long short-term memory (LSTM) 
 
-##Unsupervised Learning ( **Generative** ) 
+## Unsupervised Learning ( **Generative** ) 
 Typical generative model approaches include naive Bayes classifiers, Gaussian mixture models, variational autoencoders.
 
 ### Self-Organizing Maps (SOM)
