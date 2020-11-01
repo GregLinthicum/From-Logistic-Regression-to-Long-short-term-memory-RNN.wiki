@@ -74,3 +74,6 @@ Used Mainly for Recommendation Systems.
 [NLP](https://medium.com/inside-machine-learning/what-is-a-transformer-d07dd1fbec04#7ad6)
 The Transformer is a deep learning model introduced in 2017, used primarily in the field of natural language processing (NLP).
 Like recurrent neural networks (RNNs), Transformers are designed to handle sequential data, such as natural language, for tasks such as translation and text summarization. However, unlike RNNs, Transformers do not require that the sequential data be processed in the order.
+[Youtube Transformer Neural Networks - EXPLAINED](https://www.youtube.com/watch?v=TQQlZhbC5ps)
+
+
