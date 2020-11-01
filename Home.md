@@ -63,6 +63,7 @@ Used Mainly for Recommendation Systems.
 Difference between Deep Belief and Deep Boltzman is that Deep Boltzman is bidirectional on every level.
 
 ### Auto-Encoders (AE)
-Used Mainly for Recommendation Systems.
-https://medium.com/@venkatakrishna.jonnalagadda/sparse-stacked-and-variational-autoencoder-efe5bfe73b64
+Used Mainly for Recommendation Systems. 
+[sparse-stacked-and-variational-autoencoder](https://medium.com/@venkatakrishna.jonnalagadda/sparse-stacked-and-variational-autoencoder-efe5bfe73b64)
+
 
