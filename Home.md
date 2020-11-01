@@ -6,7 +6,7 @@ The time has arrived to venture into improving the attention span of Amazon's Al
 
 Now we're talking. 
 
-The text you are reading on this Wiki page right now is just a graphical representation of the soundtrack. Let's cut out this impediment. Typing skills just like a calligraphy a century ago would become obliviated. Not so quick.  Writing provides a spectrum of services perhaps underestimated before. First, writing allows us to synchronize on pronunciation - or communicating despite different pronunciations ( ask Chinese). Second, writing provides an access to the treasury of historical records. At this time the writing is still a better form of data representation for conducting searches and for more advanced forms of information processing than soundtracks render.
+The text you are reading on this Wiki page right now is just a graphical representation of the soundtrack. Let's cut out this impediment. Typing skills just like a calligraphy a century ago would become obliviated. Not so quick.  Writing provides a spectrum of services perhaps underestimated before. First, the written text allows us to synchronize on pronunciation - or communicating despite different pronunciations ( ask Chinese). Second, the written text provides an access to the treasury of historical records. At this time the written text is still a better form of data representation for conducting searches and for more advanced forms of information processing than soundtracks render.
 
 ## Taxonomy
 
