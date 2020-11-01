@@ -29,6 +29,7 @@ The text you are reading on this Wiki page right now is just a graphical represe
 * Stacked Auto-Encoder (SAE)
 * Stacked Sparse Auto-Encoder (SSAE)
 * Variational Autoencoder (VAE)
+* Generative Pre-trained Transformer (GPT)
 
 # Application
 
@@ -69,4 +70,7 @@ Difference between Deep Belief and Deep Boltzman is that Deep Boltzman is bidire
 Used Mainly for Recommendation Systems. 
 [sparse-stacked-and-variational-autoencoder](https://medium.com/@venkatakrishna.jonnalagadda/sparse-stacked-and-variational-autoencoder-efe5bfe73b64)
 
-
+### Transformers
+[NLP](https://medium.com/inside-machine-learning/what-is-a-transformer-d07dd1fbec04#7ad6)
+The Transformer is a deep learning model introduced in 2017, used primarily in the field of natural language processing (NLP).
+Like recurrent neural networks (RNNs), Transformers are designed to handle sequential data, such as natural language, for tasks such as translation and text summarization. However, unlike RNNs, Transformers do not require that the sequential data be processed in the order.
