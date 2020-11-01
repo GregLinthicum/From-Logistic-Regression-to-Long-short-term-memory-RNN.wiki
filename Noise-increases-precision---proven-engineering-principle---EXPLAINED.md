@@ -1,4 +1,4 @@
-# Adding the noise solves serious technical limitation: the low precision
+# Adding the noise solves serious technical limitation: a low precision
 
 In the early days of digital converters and electrical metrology the engineers were really severely limited by number of bits their converter had.
 
