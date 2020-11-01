@@ -12,23 +12,23 @@ The text you are reading on this Wiki page right now is just a graphical represe
 
 ### Supervised Learning
 
-Artificial Neural networks ( ANN )
-Multilayer Perceptrons (MLPs)
-Convolutional Neural Networks (CNNs)
-Recurrent Neural Networks (RNNs)
-Long short-term memory (LSTM) 
+* Artificial Neural networks ( ANN )
+* Multilayer Perceptrons (MLPs)
+* Convolutional Neural Networks (CNNs)
+* Recurrent Neural Networks (RNNs)
+* Long short-term memory (LSTM) 
 
 ### Unsupervised Learning
 
-Self-Organizing Maps (SOM)
-Restricted Boltzman Machines (RBM)
-Deep Boltzmann Machines (DBM)
-Deep Believe Networks (DBN)
-Auto-Encoders (AE)
-    Sparse Auto-Encoder (SAE)
-    Stacked Auto-Encoder (SAE)
-    Stacked Sparse Auto-Encoder (SSAE)
-    Variational Autoencoder (VAE)
+* Self-Organizing Maps (SOM)
+* Restricted Boltzman Machines (RBM)
+* Deep Boltzmann Machines (DBM)
+* Deep Believe Networks (DBN)
+* Auto-Encoders (AE)
+```*     Sparse Auto-Encoder (SAE)```
+```*     Stacked Auto-Encoder (SAE)```
+```*     Stacked Sparse Auto-Encoder (SSAE)```
+```*     Variational Autoencoder (VAE)```
 
 # Application
 
