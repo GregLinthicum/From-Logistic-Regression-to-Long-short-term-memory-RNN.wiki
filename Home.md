@@ -38,7 +38,7 @@ Supervised Learning ( Discriminative ) Typical discriminative models include log
 Used mainly for Regression and Classification
 
 ### Multilayer Perceptrons (MLPs)
-Use [Hiddenlayer](https://github.com/waleedka/hiddenlayer) to render a graph of your neural network in Jupyter Notebook, or to a pdf or png file. See Jupyter notebook examples for [TensorFlow](https://github.com/waleedka/hiddenlayer/blob/master/demos/tf_graph.ipynb), [PyTorch](https://github.com/waleedka/hiddenlayer/blob/master/demos/pytorch_graph.ipynb), and [Keras](https://github.com/waleedka/hiddenlayer/blob/master/demos/keras_graph.ipynb).
+Use [Hiddenlayer](https://github.com/waleedka/hiddenlayer) to render a graph of your neural network in [Jupyter Notebook](https://jupyter.org/install)Jupyter Notebook, or to a pdf or png file. See Jupyter notebook examples for [TensorFlow](https://github.com/waleedka/hiddenlayer/blob/master/demos/tf_graph.ipynb), [PyTorch](https://github.com/waleedka/hiddenlayer/blob/master/demos/pytorch_graph.ipynb), and [Keras](https://github.com/waleedka/hiddenlayer/blob/master/demos/keras_graph.ipynb).
 
 ### Convolutional Neural Networks (CNNs)
 Used Mainly for Machine Vision
