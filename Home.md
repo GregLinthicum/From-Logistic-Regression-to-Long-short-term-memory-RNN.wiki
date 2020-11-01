@@ -25,44 +25,44 @@ The text you are reading on this Wiki page right now is just a graphical represe
 * Deep Boltzmann Machines (DBM)
 * Deep Believe Networks (DBN)
 * Auto-Encoders (AE)
-*     Sparse Auto-Encoder (SAE)
-*     Stacked Auto-Encoder (SAE)
-*     Stacked Sparse Auto-Encoder (SSAE)
-*     Variational Autoencoder (VAE)
+** Sparse Auto-Encoder (SAE)
+** Stacked Auto-Encoder (SAE)
+** Stacked Sparse Auto-Encoder (SSAE)
+** Variational Autoencoder (VAE)
 
 # Application
 
 Supervised Learning ( Discriminative ) Typical discriminative models include logistic regression (LR), support vector machines (SVM), conditional random fields (CRFs) (specified over an undirected graph), decision trees, neural networks.
 
-Artificial Neural networks ( ANN )
+### Artificial Neural networks ( ANN )
 Used mainly for Regression and Classification
 
 Multilayer Perceptrons (MLPs)
 
 
-Convolutional Neural Networks (CNNs)
+### Convolutional Neural Networks (CNNs)
 Used Mainly for Machine Vision
 
-Recurrent Neural Networks (RNNs)
+### Recurrent Neural Networks (RNNs)
 Used mainly for Time Series Analysis
 
-Long short-term memory (LSTM) 
+### Long short-term memory (LSTM) 
 
 Unsupervised Learning ( Generative ) Typical generative model approaches include naive Bayes classifiers, Gaussian mixture models, variational autoencoders.
 
-Self-Organizing Maps (SOM)
+### Self-Organizing Maps (SOM)
 Used mainly for Feature Detection.
 
-Restricted Boltzman Machines (RBM)
+### Restricted Boltzman Machines (RBM)
 Used mainly for dimensionality reduction, classification, regression, collaborative filtering, feature learning, and topic modelling.
 
 Deep Boltzmann Machines (DBM)
 Used Mainly for Recommendation Systems.
 
-Deep Believe Networks (DBN)
+### Deep Believe Networks (DBN)
 Difference between Deep Belief and Deep Boltzman is that Deep Boltzman is bidirectional on every level.
 
-Auto-Encoders (AE)
+### Auto-Encoders (AE)
 Used Mainly for Recommendation Systems.
 https://medium.com/@venkatakrishna.jonnalagadda/sparse-stacked-and-variational-autoencoder-efe5bfe73b64
 
