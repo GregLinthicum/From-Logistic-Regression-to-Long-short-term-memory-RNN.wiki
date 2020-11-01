@@ -37,7 +37,7 @@ Supervised Learning ( Discriminative ) Typical discriminative models include log
 ### Artificial Neural networks ( ANN )
 Used mainly for Regression and Classification
 
-Multilayer Perceptrons (MLPs)
+### Multilayer Perceptrons (MLPs)
 
 
 ### Convolutional Neural Networks (CNNs)
