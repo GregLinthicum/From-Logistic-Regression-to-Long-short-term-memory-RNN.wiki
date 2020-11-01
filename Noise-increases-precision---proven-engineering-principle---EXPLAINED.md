@@ -24,7 +24,17 @@ White noise is a noise that has the same power at every frequency. For engineeri
 
 Now we simply add a sampling frequency to the picture.
 
+![With Sampling points in Yellow](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Voltage%20Converter%20with%20Noise_Sampling.png)
 
+A system (voltmeter) readout will contain N samples.  Here engineering makes friends with math to compute actual precision but intuitively we can say; the more samples in a readout the more precise it can be. Too long readout will be a subject of signal to be measured changing value. Too short might capture a set of samples that is too small to be representative.
+
+In general the instrument will calculate an average of samples within readout. Here for example, let us assume the readouts of 10 samples and 2 sample wasted for internal works of the system between readouts. Then we get:
+
+(2+2+3+2+2+2+3+2+2+2)/10= 2.2   followed by
+(2+2+3+2+2+2+2+2+2+2)/10= 2.1   followed by
+(2+3+3+2+3+2+3+2+2+3)/10= 2.5  
+
+As you see the quality of my noise was not perfect, we would expect 2.7 at the last readout. But as poor as my drawing is it actually illustrates well kinds of problems we face and kind of details we need to take care of in the production solution.
 
 
 
