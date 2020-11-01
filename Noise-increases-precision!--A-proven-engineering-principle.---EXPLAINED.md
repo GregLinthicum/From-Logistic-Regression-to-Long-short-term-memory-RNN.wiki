@@ -31,7 +31,9 @@ A system (voltmeter) readout will contain N samples.  Here engineering makes fri
 In general the instrument will calculate an average of samples within readout. Here for example, let us assume the readouts of 10 samples and 2 sample wasted for internal works of the system between readouts. Then we get:
 
 (2+2+3+2+2+2+3+2+2+2)/10= 2.2   followed by
+
 (2+2+3+2+2+2+2+2+2+2)/10= 2.1   followed by
+
 (2+3+3+2+3+2+3+2+2+3)/10= 2.5  
 
 As you see the quality of my noise was not perfect, we would expect 2.7 at the last readout. But as poor as my drawing is it actually illustrates well kinds of problems we face and kind of details we need to take care of in the production solution.
