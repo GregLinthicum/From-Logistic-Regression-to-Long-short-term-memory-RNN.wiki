@@ -80,7 +80,7 @@ Like recurrent neural networks (RNNs), Transformers are designed to handle seque
 
 
 - [LSTM is dead, long live Transformers!](https://www.youtube.com/watch?v=aFPxIc8Z8XA)
-
+![Boudajenek](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Voltage%20Converter%20with%20Noise_Sampling.png)
 
 
 ----
