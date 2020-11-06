@@ -80,3 +80,8 @@ Like recurrent neural networks (RNNs), Transformers are designed to handle seque
 
 
 - [LSTM is dead, long live Transformers!](https://www.youtube.com/watch?v=aFPxIc8Z8XA)
+
+
+
+----
+[Benefits of Noise](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Noise-increases-precision!--A-proven-engineering-principle.---EXPLAINED#adding-the-noise-solves-serious-technical-limitation-a-low-precision)
