@@ -77,7 +77,7 @@ Like recurrent neural networks (RNNs), Transformers are designed to handle seque
 - [Attention Is All You Need](https://papers.nips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf)
 - [YouTube Transformer Neural Networks - EXPLAINED](https://www.youtube.com/watch?v=TQQlZhbC5ps)
 - [TDS](https://towardsdatascience.com/transformers-141e32e69591)
-- [Slavic Languages](https://www.aclweb.org/anthology/W17-1401/) Please note that high volume of attention is given to analysis dependency of semantics and sequence. This perspective is amplified by the fact that most analysis is done on English. In English the semantics is embedded in the sequence  of words. It is not so in Slavic languages. In many instances of short sentences in Polish you can say words in any order and the meaning remains unchanged.
+- [Slavic Languages](https://www.aclweb.org/anthology/W17-1401/) Please note that high volume of attention is given to analysis of the dependency of semantics and order in which the words appear in a sentence. This perspective is empowered by the fact that most analysis is done on English. In English the semantics is embedded in the sequence  of words. It is not so in Slavic languages. In many instances of short sentences in Polish you can say words in any order and the meaning remains unchanged.
 This is so because words themselves are morphing in order to indicate their relation to other words in the sentence.
 
 
