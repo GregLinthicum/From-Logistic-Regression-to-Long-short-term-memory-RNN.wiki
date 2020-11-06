@@ -79,3 +79,4 @@ Like recurrent neural networks (RNNs), Transformers are designed to handle seque
 - [TDS](https://towardsdatascience.com/transformers-141e32e69591)
 
 
+- [LSTM is dead, long live Transformers!](https://www.youtube.com/watch?v=aFPxIc8Z8XA)
