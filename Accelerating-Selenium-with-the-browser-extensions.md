@@ -10,4 +10,4 @@ Just a small demo:
 
 
 ------
-{Index](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN)
+[Index](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN)
