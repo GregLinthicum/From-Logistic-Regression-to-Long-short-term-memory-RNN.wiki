@@ -1,7 +1,7 @@
 One can intercept OS call to screenshot and process the image before it is retuned to the user.
-Made this demo a few years ago in C++.  
+Made this demo a few years ago.  
 Yea, yea,
-very fertile ground for improvements :-)
+Very fertile ground for improvements :-)
 
 [demo](https://www.youtube.com/watch?v=9MFpXcJ1Nz4&feature=youtu.be)
 ![sample1](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Screenshot_Blanked.PNG)
@@ -9,4 +9,4 @@ very fertile ground for improvements :-)
 
 
 -----
-[index]()
+[index](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN)
