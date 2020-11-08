@@ -12,7 +12,7 @@ Lets explain using 2 bit converter that covers range of o to 4 volt. Converter c
 
 ## There converter faces the following limitations:
 - cannot express any values smaller than zero 
-- cannot express any values bigger than 4
+- cannot express any values bigger than 3
 - cannot express anything else but 0 or 1 or 2 or 3
 
 ![No Noise](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Voltage%20Converter.png)
