@@ -3,7 +3,7 @@
    
 - [IA Wiki in making](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki)
 
- -[Benefits of Noise](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Noise-increases-precision!--A-proven-engineering-principle.---EXPLAINED#adding-the-noise-solves-serious-technical-limitation-a-low-precision)
+- [Benefits of Noise. Squeaky wheel gets the oil? Nope. More accurate answer.](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Noise-increases-precision!--A-proven-engineering-principle.---EXPLAINED#adding-the-noise-solves-serious-technical-limitation-a-low-precision)
 
 
 ---
