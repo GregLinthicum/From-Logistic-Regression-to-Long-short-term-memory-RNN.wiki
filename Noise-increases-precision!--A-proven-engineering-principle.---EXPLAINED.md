@@ -39,5 +39,7 @@ In general the instrument will calculate an average of samples within readout. H
 As you see the quality of my noise was not perfect, we would expect 2.7 at the last readout. But as poor as my drawing is it actually illustrates well kinds of problems we face and kind of details we need to take care of in the production solution.
 
 
-
+------
+[Main](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN)
+[Index](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Index)
 
