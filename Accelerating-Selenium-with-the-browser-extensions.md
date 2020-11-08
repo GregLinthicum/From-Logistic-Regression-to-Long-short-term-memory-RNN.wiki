@@ -10,4 +10,5 @@ Bothe were started as separate Windows processes from the command prompt. The pr
 
 
 ------
-[Index](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN)
+[Main](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN)
+[Index](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Index)
