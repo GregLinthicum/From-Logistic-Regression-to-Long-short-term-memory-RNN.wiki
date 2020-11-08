@@ -4,8 +4,8 @@ Yea, yea,
 very fertile ground for improvements :-)
 
 [demo](https://www.youtube.com/watch?v=9MFpXcJ1Nz4&feature=youtu.be)
-[sample1](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Screenshot_Blanked.PNG)
-[Sample2](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Screenshot_Blanked2.PNG)
+![sample1](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Screenshot_Blanked.PNG)
+![Sample2](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Screenshot_Blanked2.PNG)
 
 
 -----
