@@ -8,5 +8,6 @@ Very fertile ground for improvements :-)
 ![Sample2](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Screenshot_Blanked2.PNG)
 
 
------
-[index](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN)
+------
+[Main](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN)
+[Index](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Index)
