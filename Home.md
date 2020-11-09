@@ -47,7 +47,7 @@ Use [Hiddenlayer](https://github.com/waleedka/hiddenlayer) to render a graph of 
 Used Mainly for Machine Vision  [JiaxiangZheng, Py](https://gist.github.com/JiaxiangZheng/a60cc8fe1bf6e20c1a41abc98131d518)
 
 ### Recurrent Neural Networks (RNNs)
-Used mainly for Time Series Analysis
+Used mainly for Time Series Analysis [Bruno Gonçalves] (https://github.com/DataForScience/RNN/blob/master/RNN%20Timeseries.ipynb)
 
 ### Long short-term memory (LSTM) 
 
