@@ -50,10 +50,10 @@ Used Mainly for Machine Vision  [JiaxiangZheng, Py](https://gist.github.com/Jiax
 Used mainly for Time Series Analysis [Bruno Gonçalves](https://github.com/DataForScience/RNN/blob/master/RNN%20Timeseries.ipynb)
 
 ### Long short-term memory (LSTM) 
-[Alex Müller](https://github.com/alexarnimueller/LSTM_peptides)
+Natural Language Processing, [Alex Müller](https://github.com/alexarnimueller/LSTM_peptides)
 
 ## Unsupervised Learning ( **Generative** ) 
-Typical generative model approaches include naive Bayes classifiers, Gaussian mixture models, variational autoencoders.
+Typical generative model approaches include naïve Bayes classifiers, Gaussian mixture models, variational autoencoders.
 
 ### Self-Organizing Maps (SOM)
 Used mainly for Feature Detection.
