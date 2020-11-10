@@ -41,7 +41,7 @@ Used mainly for Regression and Classification
 "Many studies have shown that ANNs can better model heteroskedasticity i.e. data with high volatility and non-constant variance, given its ability to learn hidden relationships in the data without imposing any fixed relationships in the data. This is something very useful in financial time series forecasting (e.g. stock prices) where data volatility is very high." [[TDS](https://towardsdatascience.com/introduction-to-neural-networks-advantages-and-applications-96851bd1a207#30c1)]
 
 ### Multilayer Perceptrons (MLPs)
-Use [Hiddenlayer](https://github.com/waleedka/hiddenlayer) to render a graph of your neural network in Jupyter Notebook, or to a pdf or png file. See Jupyter notebook examples for [TensorFlow](https://github.com/waleedka/hiddenlayer/blob/master/demos/tf_graph.ipynb), [PyTorch](https://github.com/waleedka/hiddenlayer/blob/master/demos/pytorch_graph.ipynb), and [Keras](https://github.com/waleedka/hiddenlayer/blob/master/demos/keras_graph.ipynb).
+Use [Hiddenlayer](https://github.com/waleedka/hiddenlayer) to render a graph of your neural network in Jupyter Notebook, or to a pdf or png file. See Jupyter notebook examples for [TensorFlow](https://github.com/waleedka/hiddenlayer/blob/master/demos/tf_graph.ipynb), [PyTorch](https://github.com/waleedka/hiddenlayer/blob/master/demos/pytorch_graph.ipynb), and [Keras](https://github.com/waleedka/hiddenlayer/blob/master/demos/keras_graph.ipynb) (Phil Ferriere).
 
 ### Convolutional Neural Networks (CNNs)
 Used Mainly for Machine Vision  [JiaxiangZheng, Py](https://gist.github.com/JiaxiangZheng/a60cc8fe1bf6e20c1a41abc98131d518)
