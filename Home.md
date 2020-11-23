@@ -47,7 +47,9 @@ The text you are reading on this Wiki page right now is just a graphical represe
 * [Nimbix](https://www.nimbix.net/cuda-application-runtime-performance-in-cloud-naes)
 *  [SageMaker](https://aws.amazon.com/machine-learning/) [.](https://cloudacademy.com/course/managing-networking-and-compute-resources-on-google-cloud-platform/demo-attaching-a-gpu-and-installing-cuda-libraries/)
 * [Watson](https://www.ibm.com/cloud/ai)
-
+* [Azure AI](https://azure.microsoft.com/en-us/overview/ai-platform/)
+* [Oracle AI](https://www.oracle.com/artificial-intelligence/)
+* [Google AI](https://cloud.google.com/ai-platform)
 
 # Application
 
