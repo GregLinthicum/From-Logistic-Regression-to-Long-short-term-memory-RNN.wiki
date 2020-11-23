@@ -42,9 +42,11 @@ The text you are reading on this Wiki page right now is just a graphical represe
 [.](https://towardsdatascience.com/pytorch-vs-tensorflow-in-2020-fe237862fae1), [*](https://syncedreview.com/2019/04/23/tensorflow-pytorch-or-mxnet-a-comprehensive-evaluation-on-nlp-cv-tasks-with-titan-rtx/) [CUDA](https://pytorch.org/docs/stable/notes/cuda.html) [CUDA](https://www.nvidia.com/en-sg/data-center/gpu-accelerated-applications/tensorflow/) [CUDA](https://mxnet.apache.org/versions/1.6/api/python/docs/tutorials/getting-started/crash-course/6-use_gpus.html) [CUDA](https://developer.nvidia.com/gpu-accelerated-libraries)
 [CUDA](https://towardsdatascience.com/installing-cuda-on-google-cloud-platform-in-10-minutes-9525d874c8c1) [CUDA](https://aws.amazon.com/marketplace/pp/NVIDIA-CUDA-by-NVIDIA/B07KKWXKSX#pdp-pricing) 
 
-## Meta Libraries
+## Cloud and Meta Libraries
 * [Determined](https://determined.ai/product/?gclid=EAIaIQobChMIiuz33uaX7QIVDkWGCh1KzQilEAMYAiAAEgKbQfD_BwE)
 * [Nimbix](https://www.nimbix.net/cuda-application-runtime-performance-in-cloud-naes)
+* [AWS](https://cloudacademy.com/course/managing-networking-and-compute-resources-on-google-cloud-platform/demo-attaching-a-gpu-and-installing-cuda-libraries/)
+
 
 # Application
 
