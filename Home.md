@@ -35,8 +35,11 @@ The text you are reading on this Wiki page right now is just a graphical represe
 * [TensorFlow](https://www.tensorflow.org/tutorials) - Google pip install tensorflow
 * [PyTorch](https://pytorch.org/tutorials/) - Facebook pip install "torch-1.5.0+cpu-cp37-cp37m-win_amd64.whl"
 * [MXNet](https://mxnet.apache.org/versions/1.7.0/get_started/) - Apache pip install mxnet
+* [Theano](https://pypi.org/project/Theano/) pip install Theano
+* [OpenCV](https://opencv.org) pip3 install opencv-python
+* [Chainer](https://pypi.org/project/chainer/)  pip install chainer
 
-[.](https://towardsdatascience.com/pytorch-vs-tensorflow-in-2020-fe237862fae1), [*](https://syncedreview.com/2019/04/23/tensorflow-pytorch-or-mxnet-a-comprehensive-evaluation-on-nlp-cv-tasks-with-titan-rtx/) [CUDA](https://pytorch.org/docs/stable/notes/cuda.html) [CUDA](https://www.nvidia.com/en-sg/data-center/gpu-accelerated-applications/tensorflow/) [CUDA](https://mxnet.apache.org/versions/1.6/api/python/docs/tutorials/getting-started/crash-course/6-use_gpus.html)
+[.](https://towardsdatascience.com/pytorch-vs-tensorflow-in-2020-fe237862fae1), [*](https://syncedreview.com/2019/04/23/tensorflow-pytorch-or-mxnet-a-comprehensive-evaluation-on-nlp-cv-tasks-with-titan-rtx/) [CUDA](https://pytorch.org/docs/stable/notes/cuda.html) [CUDA](https://www.nvidia.com/en-sg/data-center/gpu-accelerated-applications/tensorflow/) [CUDA](https://mxnet.apache.org/versions/1.6/api/python/docs/tutorials/getting-started/crash-course/6-use_gpus.html) [CUDA](https://developer.nvidia.com/gpu-accelerated-libraries)
 
 # Application
 
