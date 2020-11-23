@@ -32,9 +32,11 @@ The text you are reading on this Wiki page right now is just a graphical represe
 * Generative Pre-trained Transformer (GPT)
 
 ## Tools that dominate the market
-* TensorFlow - Google
-* PyTorch - Facebook
-[.](https://towardsdatascience.com/pytorch-vs-tensorflow-in-2020-fe237862fae1)
+* [TensorFlow](https://www.tensorflow.org/tutorials) - Google 
+* [PyTorch](https://pytorch.org/tutorials/) - Facebook pip install "torch-1.5.0+cpu-cp37-cp37m-win_amd64.whl"
+* [MXNet](https://mxnet.apache.org/versions/1.7.0/get_started/) - Apache pip install mxnet
+
+[.](https://towardsdatascience.com/pytorch-vs-tensorflow-in-2020-fe237862fae1), [*](https://syncedreview.com/2019/04/23/tensorflow-pytorch-or-mxnet-a-comprehensive-evaluation-on-nlp-cv-tasks-with-titan-rtx/)
 
 # Application
 
