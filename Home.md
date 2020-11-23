@@ -31,6 +31,10 @@ The text you are reading on this Wiki page right now is just a graphical represe
 * Variational Autoencoder (VAE)
 * Generative Pre-trained Transformer (GPT)
 
+## Tools that dominate the market
+* TensorFlow - Google
+* PyTorch - Facebook
+
 # Application
 
 ## Supervised Learning ( **Discriminative** ) 
