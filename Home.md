@@ -44,7 +44,7 @@ The text you are reading on this Wiki page right now is just a graphical represe
 
 ## Meta Libraries
 * [Determined](https://determined.ai/product/?gclid=EAIaIQobChMIiuz33uaX7QIVDkWGCh1KzQilEAMYAiAAEgKbQfD_BwE)
-
+* [Nimbix](https://www.nimbix.net/cuda-application-runtime-performance-in-cloud-naes)
 
 # Application
 
