@@ -56,14 +56,14 @@ The text you are reading on this Wiki page right now is just a graphical represe
 ## Supervised Learning ( **Discriminative** ) 
 Typical discriminative models include logistic regression (LR), support vector machines (SVM), conditional random fields (CRFs) (specified over an undirected graph), decision trees, neural networks.
 
-### Artificial Neural networks [( ANN )](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/tree/main/UdemyANN/Hadelin_de_Ponteves)
+### Artificial Neural networks [( ANN )](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/tree/main/UdemyANN/Hadelin_de_Ponteves) ()
 Used mainly for Regression and Classification
 "Many studies have shown that ANNs can better model heteroskedasticity i.e. data with high volatility and non-constant variance, given its ability to learn hidden relationships in the data without imposing any fixed relationships in the data. This is something very useful in financial time series forecasting (e.g. stock prices) where data volatility is very high." [[TDS](https://towardsdatascience.com/introduction-to-neural-networks-advantages-and-applications-96851bd1a207#30c1)]. Alternatively, finds application where simpler technologies would suffice ([AWS Predictive Scaling](https://aws.amazon.com/blogs/aws/new-predictive-scaling-for-ec2-powered-by-machine-learning/)), but once AI puts its foot in it inspires and expands towards tackling harder tasks such as [DevOps with Kubernetes](https://thenewstack.io/how-to-tackle-kubernetes-complexity-with-ai-driven-infrastructure-monitoring/), or [MLOps](https://blogs.nvidia.com/blog/2020/09/03/what-is-mlops/) [+](https://ibm-cloud-architecture.github.io/refarch-data-ai-analytics/methodology/MLops/) [+](https://aws.amazon.com/blogs/machine-learning/building-ai-powered-forecasting-automation-with-amazon-forecast-by-applying-mlops/) [+](https://techbeacon.com/enterprise-it/10-ways-machine-learning-can-optimize-devops) all the way to [AIOps](https://www.gartner.com/en/documents/3935362/augment-decision-making-in-devops-using-ai-techniques). 
 
 ### Multilayer Perceptrons (MLPs)
 Use [Hiddenlayer](https://github.com/waleedka/hiddenlayer) to render a graph of your neural network in Jupyter Notebook, or to a pdf or png file. See Jupyter notebook examples for [TensorFlow](https://github.com/waleedka/hiddenlayer/blob/master/demos/tf_graph.ipynb), [PyTorch](https://github.com/waleedka/hiddenlayer/blob/master/demos/pytorch_graph.ipynb), and [Keras](https://github.com/waleedka/hiddenlayer/blob/master/demos/keras_graph.ipynb) (Phil Ferriere).
 
-### Convolutional Neural Networks [(CNNs)](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/tree/main/UdemyCNN/Hadelin_de_Ponteves)
+### Convolutional Neural Networks [(CNNs)](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/tree/main/UdemyCNN/Hadelin_de_Ponteves) (image classification)
 Used Mainly for Machine Vision  [JiaxiangZheng, Py](https://gist.github.com/JiaxiangZheng/a60cc8fe1bf6e20c1a41abc98131d518)
 
 ### Recurrent Neural Networks (RNNs)
