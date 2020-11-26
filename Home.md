@@ -2,7 +2,7 @@
 
 The technology emerges from the state where the machine did not even get the words you were uttering and responded in a choppy robotic way to the open space of the creativity unimaginable ever before.
 
-The time has arrived to venture into improving the attention [span](https://medium.com/inside-machine-learning/what-is-a-transformer-d07dd1fbec04#7ad6) of Amazon's Alexa, Google's Assistant, and Apple's Siri. Alexa services exploded into over seventy thousand of skills. Companies and governments use speech recognition and speech synthesis in telephony, in the browser or in in the field applications.  
+The time has arrived to venture into improving the attention [span](https://medium.com/inside-machine-learning/what-is-a-transformer-d07dd1fbec04#7ad6) of Amazon's Alexa, Google's Assistant, and Apple's Siri. Alexa services exploded into over seventy thousand of skills. Companies and governments use speech recognition and speech synthesis in telephony, in the browser or in in the field applications. It all got traction in 2017 when [Deep Learning](https://readwrite.com/2017/04/28/what-is-deep-learning-il1/) became irreversibly commercial.  
 
 Now we're talking. 
 
