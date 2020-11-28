@@ -8,7 +8,7 @@ The principle is: you add noise to the signal in order to make the reading of th
 
 The trick is that you add more than just a noise you add time and repetitions.
 
-Lets explain using 2 bit converter that covers range of 0 to 4 volt. Converter changes to higher state when the predefined physical level of the voltage is reached. 
+Lets explain using 2 bit converter that covers range of 0 volt to 4 volt. Converter changes to higher state when the predefined physical level of the voltage is reached. 
 
 ## There converter faces the following limitations:
 - cannot express any values smaller than zero 
