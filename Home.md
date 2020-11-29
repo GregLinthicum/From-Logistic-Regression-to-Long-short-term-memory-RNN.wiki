@@ -66,7 +66,7 @@ Use [Hiddenlayer](https://github.com/waleedka/hiddenlayer) to render a graph of 
 ### Convolutional Neural Networks [(CNNs)](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/tree/main/UdemyCNN/Hadelin_de_Ponteves) (image classification)
 Used Mainly for Machine Vision  [JiaxiangZheng, Py](https://gist.github.com/JiaxiangZheng/a60cc8fe1bf6e20c1a41abc98131d518)
 
-### Recurrent Neural Networks (RNNs)
+### Recurrent Neural Networks (RNNs) (stock prediction)
 Used mainly for Time Series Analysis [Bruno Gonçalves](https://github.com/DataForScience/RNN/blob/master/RNN%20Timeseries.ipynb) (predicting opening stock price)
 
 ### Long short-term memory (LSTM) 
@@ -75,7 +75,7 @@ Natural Language Processing, [Alex Müller](https://github.com/alexarnimueller/L
 ## Unsupervised Learning ( **Generative** ) 
 Typical generative model approaches include naïve Bayes classifiers, Gaussian mixture models, variational autoencoders.
 
-### Self-Organizing Maps (SOM)
+### Self-Organizing Maps (SOM) (fraud detection)
 Used mainly for Feature Detection.
 
 ### Restricted Boltzman Machines (RBM)
