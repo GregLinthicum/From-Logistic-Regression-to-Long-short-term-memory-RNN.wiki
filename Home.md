@@ -77,11 +77,7 @@ Typical generative model approaches include naïve Bayes classifiers, Gaussian m
 
 ### Self-Organizing Maps ([S](https://github.com/JustGlowing/minisom/blob/master/examples/BasicUsage.ipynb)[OM](https://github.com/dalalbhargav07/Deep-Learning-A-Z/blob/master/Volume%202%20-%20Unsupervised%20Deep%20Learning/Part%204%20-%20Self_Organizing_Maps/Fraud%20Detection.ipynb)) (fraud detection)
 
- Hadelin de Ponteves: "According to a recent report published by Markets & Markets the Fraud Detection and Prevention Market is going to be worth $33.19 Billion USD by 2021. This is a huge industry and the demand for advanced Deep Learning skills is only going to grow. That’s why we have included this case study in the course.  
-
-This is the first part of Volume 2 - Unsupervised Deep Learning Models. The business challenge here is about detecting fraud in credit card applications. You will be creating a Deep Learning model for a bank and you are given a dataset that contains information on customers applying for an advanced credit card. 
-
-This is the data that customers provided when filling the application form. Your task is to detect potential fraud within these applications. That means that by the end of the challenge, you will literally come up with an explicit list of customers who potentially cheated on their applications."
+Hadelin de Ponteves: "According to a recent report published by Markets & Markets the Fraud Detection and Prevention Market is going to be worth $33.19 Billion USD by 2021(...) Unsupervised Deep Learning Models (...) will literally come up with an explicit list of customers who potentially cheated on their applications."
 
 ### Restricted Boltzman Machines (RBM)
 Used mainly for dimensionality reduction, classification, regression, collaborative filtering, feature learning, and topic modelling.
