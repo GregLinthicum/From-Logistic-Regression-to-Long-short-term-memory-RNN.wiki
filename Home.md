@@ -75,7 +75,7 @@ Natural Language Processing, [Alex Müller](https://github.com/alexarnimueller/L
 ## Unsupervised Learning ( **Generative** ) 
 Typical generative model approaches include naïve Bayes classifiers, Gaussian mixture models, variational autoencoders.
 
-### Self-Organizing Maps ([S](https://github.com/JustGlowing/minisom/blob/master/examples/BasicUsage.ipynb)OM) (fraud detection)
+### Self-Organizing Maps ([S](https://github.com/JustGlowing/minisom/blob/master/examples/BasicUsage.ipynb)[OM](https://github.com/dalalbhargav07/Deep-Learning-A-Z/blob/master/Volume%202%20-%20Unsupervised%20Deep%20Learning/Part%204%20-%20Self_Organizing_Maps/Fraud%20Detection.ipynb)) (fraud detection)
 Used mainly for Feature Detection.
 
 ### Restricted Boltzman Machines (RBM)
