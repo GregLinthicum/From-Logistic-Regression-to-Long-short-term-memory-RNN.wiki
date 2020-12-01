@@ -81,6 +81,9 @@ Typical generative model approaches include naïve Bayes classifiers, Gaussian m
 
 ### Restricted Boltzmann Machines (RBM) (stochastic Hopfield network)(PyTorch)
 Used mainly for dimensionality reduction, classification, regression, collaborative filtering, feature learning, and topic modelling.
+[An Introductionto Restricted Boltzmann Machines](https://christian-igel.github.io/paper/AItRBM-proof.pdf)
+[Christian Igel](https://christian-igel.github.io/publications.html)
+
 
 Deep Boltzmann Machines (DBM)
 Used Mainly for Recommendation Systems.
