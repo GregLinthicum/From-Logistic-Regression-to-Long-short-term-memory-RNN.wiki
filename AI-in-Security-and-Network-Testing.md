@@ -3,3 +3,5 @@
 [Feature_Extraction_NIDS](http://atkison.cs.ua.edu/papers/Feature_Extraction_NIDS_Control_System.pdf)
 
 [ciphey - decriptor](https://github.com/ciphey/ciphey)
+
+[Fuzz Testing](https://github.com/susperius/icisc_rnnfuzz)
