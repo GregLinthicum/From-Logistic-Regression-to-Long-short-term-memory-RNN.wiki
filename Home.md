@@ -79,7 +79,7 @@ Typical generative model approaches include naïve Bayes classifiers, Gaussian m
 
 [Hadelin de Ponteves](https://github.com/joanby/deeplearning-az/tree/master/datasets): "According to a recent report published by Markets & Markets the Fraud Detection and Prevention Market is going to be worth $33.19 Billion USD by 2021(...) Unsupervised Deep Learning Models (...) will literally come up with an explicit list of customers who potentially cheated on their applications."
 
-### Restricted Boltzmann Machines (RBM) (stochastic Hopfield network)(PyTorch)
+### Restricted Boltzmann Machines ([R](https://github.com/MagaliDrumare/How-to-build-a-PyTorch-movies-recommender-with-Restricted-Boltzmann-Machine-RBM)B[M](https://www.youtube.com/watch?v=puux7KZQfsE&feature=youtu.be) (stochastic Hopfield network)(PyTorch)
 Used mainly for dimensionality reduction, classification, regression, collaborative filtering, feature learning, and topic modelling.
 [An Introductionto Restricted Boltzmann Machines](https://christian-igel.github.io/paper/AItRBM-proof.pdf)
 [Christian Igel](https://christian-igel.github.io/publications.html)
