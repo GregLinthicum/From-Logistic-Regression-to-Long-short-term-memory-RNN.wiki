@@ -117,3 +117,5 @@ This is so because words themselves are morphing in order to indicate their rela
 
 - [Screnshot Blank](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Screenshot-security)
 - [Main](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN) [Index](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Index)
+
+[Datasets](https://drive.google.com/drive/folders/1OFNnrHRZPZ3unWdErjLHod8Ibv2FfG1d?usp=sharing)
