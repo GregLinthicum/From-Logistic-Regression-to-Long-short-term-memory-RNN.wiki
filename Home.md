@@ -26,9 +26,9 @@ The text you are reading on this Wiki page right now is just a graphical represe
 * Deep Believe Networks (DBN)
 * Auto-Encoders (AE)
     * Sparse Auto-Encoder (SAE)
-* Stacked Auto-Encoder (SAE)
-* Stacked Sparse Auto-Encoder (SSAE)
-* Variational Autoencoder (VAE)
+    * Stacked Auto-Encoder (SAE)
+    * Stacked Sparse Auto-Encoder (SSAE)
+    * Variational Autoencoder (VAE)
 * Generative Pre-trained Transformer (GPT)
 
 ## Libraries that dominate the market
