@@ -91,7 +91,7 @@ Used Mainly for Recommendation Systems.
 ### Deep Believe Networks (DBN)
 Difference between Deep Belief and Deep Boltzman is that Deep Boltzman is bidirectional on every level.
 
-### Auto-Encoders (AE)
+### Auto-Encoders (AE)([PyTorch](https://github.com/PacktPublishing/Deep-Learning-Projects-with-PyTorch/blob/master/Section_6/autoencoder.py) Udemy)
 Used Mainly for Recommendation Systems. 
 [sparse-stacked-and-variational-autoencoder](https://medium.com/@venkatakrishna.jonnalagadda/sparse-stacked-and-variational-autoencoder-efe5bfe73b64)
 
