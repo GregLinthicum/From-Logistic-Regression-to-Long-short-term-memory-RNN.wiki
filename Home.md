@@ -45,12 +45,13 @@ The text you are reading on this Wiki page right now is just a graphical represe
 
 ## Cloud and Meta Libraries
 * [Azure AI](https://azure.microsoft.com/en-us/overview/ai-platform/)
+* [AWS's SageMaker](https://aws.amazon.com/machine-learning/) [.](https://cloudacademy.com/course/managing-networking-and-compute-resources-on-google-cloud-platform/demo-attaching-a-gpu-and-installing-cuda-libraries/)
 * [Determined](https://determined.ai/product/?gclid=EAIaIQobChMIiuz33uaX7QIVDkWGCh1KzQilEAMYAiAAEgKbQfD_BwE)
 * [Google AI](https://cloud.google.com/ai-platform)
+* [IBM's Watson](https://www.ibm.com/cloud/ai)
 * [Nimbix](https://www.nimbix.net/cuda-application-runtime-performance-in-cloud-naes)
-* [SageMaker](https://aws.amazon.com/machine-learning/) [.](https://cloudacademy.com/course/managing-networking-and-compute-resources-on-google-cloud-platform/demo-attaching-a-gpu-and-installing-cuda-libraries/)
 * [Oracle AI](https://www.oracle.com/artificial-intelligence/)
-* [Watson](https://www.ibm.com/cloud/ai)
+
 
 # Application
 
