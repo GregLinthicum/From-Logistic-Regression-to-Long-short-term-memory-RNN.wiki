@@ -44,13 +44,13 @@ The text you are reading on this Wiki page right now is just a graphical represe
 [CUDA](https://towardsdatascience.com/installing-cuda-on-google-cloud-platform-in-10-minutes-9525d874c8c1) [CUDA](https://aws.amazon.com/marketplace/pp/NVIDIA-CUDA-by-NVIDIA/B07KKWXKSX#pdp-pricing) 
 
 ## Cloud and Meta Libraries
-* [Determined](https://determined.ai/product/?gclid=EAIaIQobChMIiuz33uaX7QIVDkWGCh1KzQilEAMYAiAAEgKbQfD_BwE)
-* [Nimbix](https://www.nimbix.net/cuda-application-runtime-performance-in-cloud-naes)
-*  [SageMaker](https://aws.amazon.com/machine-learning/) [.](https://cloudacademy.com/course/managing-networking-and-compute-resources-on-google-cloud-platform/demo-attaching-a-gpu-and-installing-cuda-libraries/)
-* [Watson](https://www.ibm.com/cloud/ai)
 * [Azure AI](https://azure.microsoft.com/en-us/overview/ai-platform/)
-* [Oracle AI](https://www.oracle.com/artificial-intelligence/)
+* [Determined](https://determined.ai/product/?gclid=EAIaIQobChMIiuz33uaX7QIVDkWGCh1KzQilEAMYAiAAEgKbQfD_BwE)
 * [Google AI](https://cloud.google.com/ai-platform)
+* [Nimbix](https://www.nimbix.net/cuda-application-runtime-performance-in-cloud-naes)
+* [SageMaker](https://aws.amazon.com/machine-learning/) [.](https://cloudacademy.com/course/managing-networking-and-compute-resources-on-google-cloud-platform/demo-attaching-a-gpu-and-installing-cuda-libraries/)
+* [Oracle AI](https://www.oracle.com/artificial-intelligence/)
+* [Watson](https://www.ibm.com/cloud/ai)
 
 # Application
 
