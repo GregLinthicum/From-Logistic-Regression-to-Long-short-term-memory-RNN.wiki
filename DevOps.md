@@ -1,1 +1,4 @@
 [DORA](https://www.devops-research.com/research.html) State of DevOps research program represents six years of research and data from over 31,000 professionals worldwide. It is the longest running academically rigorous research investigation of its kind, providing an independent view into the practices and capabilities that drive high performance in technology delivery and ultimately organizational outcomes. Our research uses behavioral science to identify the most effective and efficient ways to develop and deliver software.
+
+[2019 Accelerate State of DevOps Report](https://cloud.google.com/devops/state-of-devops)
+This year’s report confirmed analyst reports that DevOps is crossing the chasm, with the proportion of elite performers almost tripling compared to last year. This is just one of the insights provided in the new 2019 Accelerate State of DevOps Report.
