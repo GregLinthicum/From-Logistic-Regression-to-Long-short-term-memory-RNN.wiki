@@ -8,4 +8,4 @@ There are two cases where developers would choose [EI](https://docs.aws.amazon.c
 * [SAP HANA](https://www.sap.com/dmc/exp/2014-09-02-hana-hardware/enEN/#/solutions?filters=iaas)
 * [DPA (Digital Process Automation)](https://www.youtube.com/watch?v=kqlIZErenYw)
 * [RPA (Robotic Intelligent Automation)](https://www.youtube.com/watch?v=ktPoDRZ42rY)
-* [2UDA for PostgreSQL 9-13](https://www.2ndquadrant.com/en/resources/2uda/)  2ndQuadrant Unified Data Analytics (2UDA) is a data analytics application suite that unifies databases, machine learning, data mining, and visualization. 2UDA for PostgreSQL 9.5.24, 9.6.20, 10.15, 11.10, 12.5 and 13.1 was released on November 12, 2020.
+* [2UDA for PostgreSQL](https://www.2ndquadrant.com/en/resources/2uda/)  2ndQuadrant Unified Data Analytics (2UDA) is a data analytics application suite that unifies databases, machine learning, data mining, and visualization. 2UDA for PostgreSQL 9.5.24, 9.6.20, 10.15, 11.10, 12.5 and 13.1 was released on November 12, 2020.
