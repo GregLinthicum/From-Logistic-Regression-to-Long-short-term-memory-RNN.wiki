@@ -6,4 +6,5 @@ This year’s report confirmed analyst reports that DevOps is crossing the chasm
 [Jez Humble Podcast](https://www.gcppodcast.com/post/episode-205-devops-with-nathen-harvey-and-jez-humble/)
 
 [AWS Automation samples](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-document-samples.html)
-{Udemy AWS Systems Manager - free](https://www.udemy.com/course/aws-systems-manager/learn/lecture/22847517#overview)
+
+[Udemy AWS Systems Manager - free](https://www.udemy.com/course/aws-systems-manager/learn/lecture/22847517#overview)
