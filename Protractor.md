@@ -2,8 +2,3 @@
 
 [Why is Protractor being deprecated?](https://applitools.com/blog/migrating-protractor-tests-angular/)
 
-	
-2,5	
-1,5	
-	32,53333333
-	
