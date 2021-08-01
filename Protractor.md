@@ -2,7 +2,6 @@
 
 [Why is Protractor being deprecated?](https://applitools.com/blog/migrating-protractor-tests-angular/) see excerpts below
 
- - [E2E market share]
-(https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/E2E_marketShare.JPG)
+ - [E2E market share](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/E2E_marketShare.JPG)
 
 
