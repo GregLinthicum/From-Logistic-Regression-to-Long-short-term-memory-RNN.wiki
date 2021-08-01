@@ -9,4 +9,4 @@
  - [Rainer Hahnekamp: Protractor is dead, long live Cypress!](https://www.rainerhahnekamp.com/en/angular-e2e-testing-protractor-is-dead-long-live-cypress/)
  - [**Secret Location** - command line **Protractor** snippet.  Run: C:\Protractor\ProtractorSecretLoc>protractor conf.js](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/ProtractorSecretLoc.zip)
 
- - [protractor-maven-demo](https://github.com/dtoms/protractor-maven-demo)
+ - [protractor-maven-demo by Daniel Toms](https://github.com/dtoms/protractor-maven-demo)
