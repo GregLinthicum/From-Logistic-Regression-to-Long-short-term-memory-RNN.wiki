@@ -12,3 +12,7 @@
  - [protractor-maven-demo by Daniel Toms](https://github.com/dtoms/protractor-maven-demo)
 
  - [Cypress with Cucumber by Mandeep Kaur](http://naveenautomationlabs.com/building-a-test-automation-framework-using-cypress-with-cucumber/)
+
+
+---------------
+[Game Testing on Mobile devices](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Game-Testing)
