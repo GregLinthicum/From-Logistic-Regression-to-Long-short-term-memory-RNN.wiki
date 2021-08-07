@@ -6,6 +6,7 @@
 
 
 ### Further selected readings:
+> - [AI Based System Trains Game-Testing Agents **Google** ](https://www.marktechpost.com/2021/07/03/google-ai-introduces-a-machine-learning-based-system-for-game-developers-to-quickly-and-efficiently-train-game-testing-agents/)
 > - [Automated Video Game Testing Using... **Cornell University** ](https://arxiv.org/abs/1906.00317)
 > - [undergrad node testing](https://www.section.io/engineering-education/node-testing/)`
 > - [nodejs-unit-testing-in-depth](https://www.udemy.com/course/nodejs-unit-testing-in-depth/)
