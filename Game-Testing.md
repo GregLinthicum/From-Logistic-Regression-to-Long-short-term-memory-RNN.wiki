@@ -4,5 +4,6 @@
 [Mobile Testing tools 2021](https://www.guru99.com/mobile-testing-tools.html)
 
 
-Further selected readings:
-https://www.section.io/engineering-education/node-testing/
+### Further selected readings:
+`* [undergrad node testing](https://www.section.io/engineering-education/node-testing/)`
+`* [nodejs-unit-testing-in-depth] (https://www.udemy.com/course/nodejs-unit-testing-in-depth/)`
