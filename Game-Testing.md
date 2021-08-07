@@ -6,4 +6,4 @@
 
 ### Further selected readings:
 > - [undergrad node testing](https://www.section.io/engineering-education/node-testing/)`
-> - [nodejs-unit-testing-in-depth] (https://www.udemy.com/course/nodejs-unit-testing-in-depth/)
+> - [nodejs-unit-testing-in-depth](https://www.udemy.com/course/nodejs-unit-testing-in-depth/)
