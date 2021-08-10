@@ -1,5 +1,3 @@
-
-* [TensorFlow Agents](https://www.tensorflow.org/agents)  
 * [IA bots for game testing acceleration - **Modl.io** ](https://modl.ai/our_products/modl-test/)
 * [By using AI-enabled **Jtest** , users can achieve higher code coverage while cutting in half the time and effort ](https://www.parasoft.com/blog/what-is-artificial-intelligence-in-software-testing/)
 * [How Game Testing is different from other Software Testing](https://www.guru99.com/game-testing-mobile-desktop-apps.html)
@@ -13,3 +11,4 @@
 > - [undergrad node testing](https://www.section.io/engineering-education/node-testing/)`
 > - [nodejs-unit-testing-in-depth](https://www.udemy.com/course/nodejs-unit-testing-in-depth/)
 > - [Smartbear](https://smartbear.com/product/testcomplete/overview/) 
+> - [TensorFlow Agents](https://www.tensorflow.org/agents)
