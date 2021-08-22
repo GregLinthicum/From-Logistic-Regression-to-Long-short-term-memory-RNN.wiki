@@ -1,3 +1,19 @@
 [Ethereum Tests by Ori Pomerantz and Winsvega](https://github.com/ethereum/tests)
 
 [Polkadot introduction](https://polkadot.network/what-is-polkadot-a-brief-introduction/)
+
+Storage vs Memory in Solidity (Storage and Memory keywords in Solidity are analogous to Computer’s hard drive and Computer’s RAM. Much like RAM, Memory in Solidity is a temporary place to store data whereas Storage holds data between function calls. 
+-------------------------------
+
+pragma solidity ^0.4.17;
+ contract persistentGregLinthicum
+{
+  int[] public numbers;
+  function Numbers() public
+  {
+    numbers.push(1);
+    numbers.push(2);
+    int[] storage myArray = numbers;
+    myArray[1] = 246;
+  } 
+}
