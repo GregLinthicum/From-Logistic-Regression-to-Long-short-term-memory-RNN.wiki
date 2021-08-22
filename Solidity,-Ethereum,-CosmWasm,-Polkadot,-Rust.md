@@ -27,5 +27,5 @@ Online classes:
 
 [Udemy](https://www.udemy.com/course/ethereum-and-solidity-the-complete-developers-guide/)
 
-[Remix](https://www.youtube.com/watch?v=JWJWT9cwFbo&t=4s)
+[Remix - Chainlink Engineering Tutorials](https://www.youtube.com/watch?v=JWJWT9cwFbo&t=4s)
 
