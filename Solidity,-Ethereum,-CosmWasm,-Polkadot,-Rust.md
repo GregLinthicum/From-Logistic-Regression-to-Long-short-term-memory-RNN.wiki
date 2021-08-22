@@ -1,1 +1,1 @@
-https://github.com/ethereum/tests
+[Ethereum Tests by Ori Pomerantz and Winsvega](https://github.com/ethereum/tests)
