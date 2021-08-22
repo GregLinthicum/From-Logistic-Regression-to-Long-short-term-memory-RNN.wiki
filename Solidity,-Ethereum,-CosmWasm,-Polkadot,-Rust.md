@@ -4,6 +4,8 @@
 
 [Ethereum smart contract Testing Overview](https://programmer.ink/think/solidity-test-case-practice.html)
 
+[Testing with Truffle](https://www.trufflesuite.com/docs/truffle/testing/testing-your-contracts)
+
 [Intro to Solidity Test Cases](https://remix-ide.readthedocs.io/en/latest/unittesting_examples.html)
 
 [Testing with Waffle](https://ethereum.org/de/developers/tutorials/waffle-test-simple-smart-contract/)
