@@ -1,4 +1,8 @@
-[intro to Solidity Test Cases](https://remix-ide.readthedocs.io/en/latest/unittesting_examples.html)
+[Bitcoin vs. Ethereum](https://www.investopedia.com/articles/investing/031416/bitcoin-vs-ethereum-driven-different-purposes.asp)
+
+[Ethereum smart contract Testing Overview](https://programmer.ink/think/solidity-test-case-practice.html)
+
+[Intro to Solidity Test Cases](https://remix-ide.readthedocs.io/en/latest/unittesting_examples.html)
 
 [Ethereum Tests by Ori Pomerantz and Winsvega](https://github.com/ethereum/tests)
 
