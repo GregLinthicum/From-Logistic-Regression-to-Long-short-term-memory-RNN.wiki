@@ -24,6 +24,8 @@ pragma solidity ^0.4.17;
 ```
 
 Online classes:
+
 [Udemy](https://www.udemy.com/course/ethereum-and-solidity-the-complete-developers-guide/)
+
 [Remix](https://www.youtube.com/watch?v=JWJWT9cwFbo&t=4s)
 
