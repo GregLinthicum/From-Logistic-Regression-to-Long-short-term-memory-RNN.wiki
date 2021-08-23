@@ -16,7 +16,9 @@
 
 [Polkadot introduction](https://polkadot.network/what-is-polkadot-a-brief-introduction/)
 
-[Hardhat bills itself as a “task runner for Ethereum smart contract developers”.]()
+[Hardhat bills itself as a “task runner for Ethereum smart contract developers”.](https://rahulsethuram.medium.com/the-new-solidity-dev-stack-buidler-ethers-waffle-typescript-tutorial-f07917de48ae)
+
+[Hardhat+Waffle+Ethers](https://ethereum.org/en/developers/tutorials/waffle-hello-world-with-buidler-tutorial/)
 
 
 
