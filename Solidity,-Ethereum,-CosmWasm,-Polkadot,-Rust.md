@@ -48,3 +48,5 @@ Online classes:
 
 [Remix - Chainlink Engineering Tutorials](https://www.youtube.com/watch?v=JWJWT9cwFbo&t=4s)
 
+![Polkadot vs Cosmos]
+
