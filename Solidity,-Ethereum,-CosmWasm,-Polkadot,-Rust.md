@@ -16,6 +16,9 @@
 
 [Polkadot introduction](https://polkadot.network/what-is-polkadot-a-brief-introduction/)
 
+
+[Polkadot vs Cosmos](https://medium.com/coinmonks/polkadot-vs-cosmos-which-one-is-the-best-246e67b25d6c)
+
 [Hardhat org](https://hardhat.org/guides/waffle-testing.html)
 
 [Hardhat bills itself as a “task runner for Ethereum smart contract developers”.](https://rahulsethuram.medium.com/the-new-solidity-dev-stack-buidler-ethers-waffle-typescript-tutorial-f07917de48ae)
