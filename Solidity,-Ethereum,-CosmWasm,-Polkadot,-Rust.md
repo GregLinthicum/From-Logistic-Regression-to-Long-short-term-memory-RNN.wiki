@@ -16,8 +16,8 @@
 
 [Polkadot introduction](https://polkadot.network/what-is-polkadot-a-brief-introduction/)
 
-<sub><sup>
-Storage vs Memory in Solidity (Storage and Memory keywords in Solidity are analogous to Computer’s hard drive and Computer’s RAM. Much like RAM, Memory in Solidity is a temporary place to store data whereas Storage holds data between function calls. </sub></sup>
+[Hardhat bills itself as a “task runner for Ethereum smart contract developers”.]()
+
 
 
 ```
@@ -29,7 +29,7 @@ pragma solidity ^0.4.17;
   {
     numbers.push(1);
     numbers.push(2);
-    int[] storage myArray = numbers;
+    int[] storage myArray = numbers;  //<sub><sup>Storage vs Memory in Solidity</sub></sup>
     myArray[1] = 246;
   } 
 }
