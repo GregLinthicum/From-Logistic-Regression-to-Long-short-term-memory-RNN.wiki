@@ -1,5 +1,7 @@
 [Bitcoin vs. Ethereum](https://www.investopedia.com/articles/investing/031416/bitcoin-vs-ethereum-driven-different-purposes.asp)
 
+[CosmWasm](https://medium.com/cosmwasm/wen-cosmwasm-1-0-f83c3528187c)
+
 [OpenZeppelin Test Environment](https://docs.openzeppelin.com/learn/writing-automated-tests)
 
 [Unit Testing Ethereum Smart Contract In Solidity](https://dzone.com/articles/a-few-tips-for-unit-testing-ethereum-smart-contrac)
