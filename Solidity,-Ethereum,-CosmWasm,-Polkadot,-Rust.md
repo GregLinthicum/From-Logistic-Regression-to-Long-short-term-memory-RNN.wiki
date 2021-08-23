@@ -17,7 +17,7 @@
 [Polkadot introduction](https://polkadot.network/what-is-polkadot-a-brief-introduction/)
 
 
-[Polkadot vs Cosmos](https://medium.com/coinmonks/polkadot-vs-cosmos-which-one-is-the-best-246e67b25d6c)
+[Polkadot v](https://medium.com/coinmonks/polkadot-vs-cosmos-which-one-is-the-best-246e67b25d6c) [s Cosmos](https://101blockchains.com/polkadot-vs-cosmos/)
 
 [Hardhat org](https://hardhat.org/guides/waffle-testing.html)
 
