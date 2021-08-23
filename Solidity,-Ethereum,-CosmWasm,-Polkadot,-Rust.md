@@ -6,7 +6,7 @@
 
 [Ethereum smart contract Testing Overview](https://programmer.ink/think/solidity-test-case-practice.html)
 
-[Testing with Truffle (Truffle uses the Mocha testing framework and Chai for assertions )](https://www.trufflesuite.com/docs/truffle/testing/testing-your-contracts)  Truffle is the most widely used Ethereum smart contract and DApp development framework.
+[Testing with Truffle (Truffle uses the Mocha testing framework and Chai for assertions )](https://www.trufflesuite.com/docs/truffle/testing/testing-your-contracts)  <sub><sup>Truffle is the most widely used Ethereum smart contract and DApp development framework.</sub></sup>
 
 [Intro to Solidity Test Cases](https://remix-ide.readthedocs.io/en/latest/unittesting_examples.html)
 
@@ -29,7 +29,7 @@ pragma solidity ^0.4.17;
   {
     numbers.push(1);
     numbers.push(2);
-    int[] storage myArray = numbers;  //<sub><sup>Storage vs Memory in Solidity</sub></sup>
+    int[] storage myArray = numbers;  //Storage vs Memory in Solidity
     myArray[1] = 246;
   } 
 }
