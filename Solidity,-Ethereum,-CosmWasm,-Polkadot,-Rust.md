@@ -31,6 +31,8 @@
 
 [SGX - CoinDesk (a bit of history)](https://www.coindesk.com/tag/sgx)
 
+[CosmJS 0.24.0-alpha.22 provides solid JS support for Stargate](https://v1.cosmos.network/newsletters/engineering/2021-01/)
+
 ```
 pragma solidity ^0.4.17;
  contract persistentGregLinthicum
