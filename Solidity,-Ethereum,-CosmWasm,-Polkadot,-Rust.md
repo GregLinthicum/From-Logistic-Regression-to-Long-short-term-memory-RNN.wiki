@@ -2,6 +2,8 @@
 
 [CosmWasm](https://medium.com/cosmwasm/wen-cosmwasm-1-0-f83c3528187c) [UniFi DAO](https://morioh.com/p/7a5a9cb7e21d)
 
+[Module cosmwasm_std::testing](https://docs.rs/cosmwasm-std/0.10.0-alpha1/cosmwasm_std/testing/index.html)
+
 [OpenZeppelin Test Environment](https://docs.openzeppelin.com/learn/writing-automated-tests)
 
 [Unit Testing Ethereum Smart Contract In Solidity](https://dzone.com/articles/a-few-tips-for-unit-testing-ethereum-smart-contrac)
