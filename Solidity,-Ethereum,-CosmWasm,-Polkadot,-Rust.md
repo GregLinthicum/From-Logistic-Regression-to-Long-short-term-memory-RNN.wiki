@@ -27,7 +27,7 @@
 
 [Hardhat+Waffle+Ethers](https://ethereum.org/en/developers/tutorials/waffle-hello-world-with-buidler-tutorial/)
 
-
+[SGX - CoinDesk (a bit of history)](https://www.coindesk.com/tag/sgx)
 
 ```
 pragma solidity ^0.4.17;
