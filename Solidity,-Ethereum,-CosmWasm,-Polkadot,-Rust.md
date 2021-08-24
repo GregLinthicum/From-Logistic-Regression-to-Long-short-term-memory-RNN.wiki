@@ -2,8 +2,6 @@
 
 [CosmWasm](https://medium.com/cosmwasm/wen-cosmwasm-1-0-f83c3528187c) [UniFi DAO - morioh keynotes](https://morioh.com/p/7a5a9cb7e21d) 
 
-[Gravity DEX enables permissionless swaps and pools of digital assets between any two blockchains](https://blog.cosmos.network/bringing-defi-to-cosmos-the-gravity-dex-protocol-is-live-a0c5857d6267)
-
 [Module cosmwasm_std::testing](https://docs.rs/cosmwasm-std/0.10.0-alpha1/cosmwasm_std/testing/index.html)
 
 [OpenZeppelin Test Environment](https://docs.openzeppelin.com/learn/writing-automated-tests)
@@ -34,6 +32,10 @@
 [SGX - CoinDesk (a bit of history)](https://www.coindesk.com/tag/sgx)
 
 [CosmJS 0.24.0-alpha.22 provides solid JS support for Stargate](https://v1.cosmos.network/newsletters/engineering/2021-01/)
+
+[Gravity DEX enables permissionless swaps and pools of digital assets between any two blockchains](https://blog.cosmos.network/bringing-defi-to-cosmos-the-gravity-dex-protocol-is-live-a0c5857d6267)
+
+
 
 ```
 pragma solidity ^0.4.17;
