@@ -1,6 +1,6 @@
 [Bitcoin vs. Ethereum](https://www.investopedia.com/articles/investing/031416/bitcoin-vs-ethereum-driven-different-purposes.asp)
 
-[CosmWasm](https://medium.com/cosmwasm/wen-cosmwasm-1-0-f83c3528187c) [UniFi DAO](https://morioh.com/p/7a5a9cb7e21d)
+[CosmWasm](https://medium.com/cosmwasm/wen-cosmwasm-1-0-f83c3528187c) [UniFi DAO - morioh keynotes](https://morioh.com/p/7a5a9cb7e21d)
 
 [Module cosmwasm_std::testing](https://docs.rs/cosmwasm-std/0.10.0-alpha1/cosmwasm_std/testing/index.html)
 
