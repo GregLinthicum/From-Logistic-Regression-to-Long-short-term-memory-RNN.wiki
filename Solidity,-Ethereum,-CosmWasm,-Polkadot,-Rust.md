@@ -20,9 +20,9 @@
 
 [Polkadot introduction](https://polkadot.network/what-is-polkadot-a-brief-introduction/)
 
-
 [Polkadot v](https://medium.com/coinmonks/polkadot-vs-cosmos-which-one-is-the-best-246e67b25d6c)[s Cosmos](https://101blockchains.com/polkadot-vs-cosmos/)
 
+[Thorchain is a blockchain protocol built on Cosmos, the so-called "Internet of blockchains," that aims to make all of crypto liquid. ](https://docs.thorchain.org/?_gl=1*1pnc4h1*_ga*NzE2NTczMDUxLjE2Mjk3NzA0NDI.*_ga_QDG7Z69FRZ*MTYyOTc3MDQ0Mi4xLjAuMTYyOTc3MDQ0Mi4w)
 [Hardhat org](https://hardhat.org/guides/waffle-testing.html)
 
 [Hardhat bills itself as a “task runner for Ethereum smart contract developers”.](https://rahulsethuram.medium.com/the-new-solidity-dev-stack-buidler-ethers-waffle-typescript-tutorial-f07917de48ae)
