@@ -11,4 +11,6 @@
 
 [Dates in Scala on Spark](https://aws.plainenglish.io/simple-tutorial-for-handling-date-and-time-in-scala-apache-spark-481d1e49763d)
 
+[EMR vs AWS Glue](https://fathomtech.io/blog/aws-emr-versus-glue/)
+
 [AWS Lake Formation Workshop](https://lakeformation.aworkshop.io/10-intro.html)
