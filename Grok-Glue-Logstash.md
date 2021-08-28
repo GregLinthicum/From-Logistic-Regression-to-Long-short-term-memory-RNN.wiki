@@ -10,3 +10,5 @@
 [introduction-to-logstash-grok-patterns](http://svops.com/blog/introduction-to-logstash-grok-patterns/)
 
 [Dates in Scala on Spark](https://aws.plainenglish.io/simple-tutorial-for-handling-date-and-time-in-scala-apache-spark-481d1e49763d)
+
+[AWS Lake Formation Workshop](https://lakeformation.aworkshop.io/10-intro.html)
