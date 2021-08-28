@@ -9,4 +9,4 @@
 
 [introduction-to-logstash-grok-patterns](http://svops.com/blog/introduction-to-logstash-grok-patterns/)
 
-[Grok uwaterloo](https://www.swag.uwaterloo.ca/grok/grokdoc/grokintro.html)
+[Dates in Scala on Spark](https://aws.plainenglish.io/simple-tutorial-for-handling-date-and-time-in-scala-apache-spark-481d1e49763d)
