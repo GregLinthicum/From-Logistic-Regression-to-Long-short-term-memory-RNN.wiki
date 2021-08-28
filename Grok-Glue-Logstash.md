@@ -14,3 +14,5 @@
 [EMR vs AWS Glue](https://fathomtech.io/blog/aws-emr-versus-glue/)
 
 [AWS Lake Formation Workshop](https://lakeformation.aworkshop.io/10-intro.html)
+
+[ShiftLeft for Scala](https://docs.shiftleft.io/ngsast/analyzing-applications/scala)
