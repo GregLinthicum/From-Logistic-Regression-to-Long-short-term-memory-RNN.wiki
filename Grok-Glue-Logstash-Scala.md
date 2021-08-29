@@ -20,7 +20,7 @@
 
 [Dates in Scala on Spark](https://aws.plainenglish.io/simple-tutorial-for-handling-date-and-time-in-scala-apache-spark-481d1e49763d)
 
-[Glue ETL Scala:: gluecontext](https://docs.aws.amazon.com/glue/latest/dg/glue-etl-scala-apis-glue-gluecontext.html)
+[Glue ETL Scala:: gluecontext](https://docs.aws.amazon.com/glue/latest/dg/glue-etl-scala-apis-glue-gluecontext.html) [, AWS](https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-libraries.html)
 
 [EMR vs AWS Glue](https://fathomtech.io/blog/aws-emr-versus-glue/)
 
