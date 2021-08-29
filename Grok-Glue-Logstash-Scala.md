@@ -25,4 +25,6 @@
 
 [ShiftLeft for Scala](https://docs.shiftleft.io/ngsast/analyzing-applications/scala)
 
+[Akka](https://akka.io/blog/news/2021/05/26/akka-grpc-2.0.0-released)
+
 [Scala jobs go with Cats, Cats-Effect, Akka, Kafka, Spark ](https://scalajobs.dev/companies/cleverbase)
