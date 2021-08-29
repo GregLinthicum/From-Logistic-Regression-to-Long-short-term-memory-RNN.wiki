@@ -30,4 +30,6 @@
 
 [gRPC vs REST](https://doc.akka.io/docs/akka-grpc/current/whygrpc.html?_ga=2.265705355.589083428.1630257685-1000049424.1630257685#grpc-vs-rest)
 
+[gRPC on AWS](https://aws.amazon.com/blogs/opensource/the-versatility-of-grpc-an-open-source-high-performance-rpc-framework/)
+
 [Scala jobs go with Cats, Cats-Effect, Akka, Kafka, Spark ](https://scalajobs.dev/companies/cleverbase)
