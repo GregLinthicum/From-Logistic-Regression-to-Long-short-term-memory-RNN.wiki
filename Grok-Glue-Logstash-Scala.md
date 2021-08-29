@@ -22,3 +22,5 @@
 [AWS Lake Formation Workshop](https://lakeformation.aworkshop.io/10-intro.html)
 
 [ShiftLeft for Scala](https://docs.shiftleft.io/ngsast/analyzing-applications/scala)
+
+[Scala jobs go with Cats, Cats-Effect, Akka, Kafka, Spark ](https://scalajobs.dev/companies/cleverbase)
