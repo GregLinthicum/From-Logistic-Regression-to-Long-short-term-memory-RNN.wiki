@@ -28,7 +28,7 @@
 
 [ShiftLeft for Scala](https://docs.shiftleft.io/ngsast/analyzing-applications/scala)
 
-[Akka](https://akka.io/blog/news/2021/05/26/akka-grpc-2.0.0-released)
+[Akka (PaaS)](https://akka.io/blog/news/2021/05/26/akka-grpc-2.0.0-released)
 
 [gRPC vs REST](https://doc.akka.io/docs/akka-grpc/current/whygrpc.html?_ga=2.265705355.589083428.1630257685-1000049424.1630257685#grpc-vs-rest)
 
