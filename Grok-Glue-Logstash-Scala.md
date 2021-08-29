@@ -1,3 +1,4 @@
+[BDD in Scala](https://dzone.com/articles/putting-bdd-in-practice-using-scala)
 
 [Test Driven Development in Grok](http://www.grokcode.com/439/test-driven-development-and-the-meaning-of-done/)
 
