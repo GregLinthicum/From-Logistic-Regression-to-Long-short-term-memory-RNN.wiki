@@ -1,6 +1,6 @@
 [BDD in Scala](https://dzone.com/articles/putting-bdd-in-practice-using-scala)
 
-[Glue  l'extraction-l'enrichissement- le chargement et l'organisation](https://aws.amazon.com/fr/glue/?whats-new-cards.sort-by=item.additionalFields.postDateTime&whats-new-cards.sort-order=desc) [DataBrew](https://aws.amazon.com/fr/glue/features/databrew/)
+[Glue::  l'extraction-l'enrichissement- le chargement et l'organisation](https://aws.amazon.com/fr/glue/?whats-new-cards.sort-by=item.additionalFields.postDateTime&whats-new-cards.sort-order=desc) [DataBrew](https://aws.amazon.com/fr/glue/features/databrew/)
 
 [Test Driven Development in Grok](http://www.grokcode.com/439/test-driven-development-and-the-meaning-of-done/)
 
