@@ -32,4 +32,6 @@
 
 [gRPC on AWS](https://aws.amazon.com/blogs/opensource/the-versatility-of-grpc-an-open-source-high-performance-rpc-framework/)
 
+[Cucumber Open](https://cucumber.io/tools/cucumber-open/)
+
 [Scala jobs go with Cats, Cats-Effect, Akka, Kafka, Spark ](https://scalajobs.dev/companies/cleverbase)
