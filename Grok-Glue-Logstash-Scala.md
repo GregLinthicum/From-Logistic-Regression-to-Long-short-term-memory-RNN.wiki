@@ -1,6 +1,6 @@
 [BDD with Scala](https://dzone.com/articles/putting-bdd-in-practice-using-scala) [BDD with Scala](https://www.baeldung.com/scala/bdd-testing)
 
-[Optimized Apache Parquet writer](https://aws.amazon.com/blogs/big-data/load-data-incrementally-and-optimized-parquet-writer-with-aws-glue/)
+[AWS Glue offers an optimized Apache Parquet writer](https://aws.amazon.com/blogs/big-data/load-data-incrementally-and-optimized-parquet-writer-with-aws-glue/)
 
 [Glue::  l'extraction-l'enrichissement- le chargement et l'organisation](https://aws.amazon.com/fr/glue/?whats-new-cards.sort-by=item.additionalFields.postDateTime&whats-new-cards.sort-order=desc) [DataBrew](https://aws.amazon.com/fr/glue/features/databrew/)
 
