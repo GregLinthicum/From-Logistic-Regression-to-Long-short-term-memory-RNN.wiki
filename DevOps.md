@@ -1,4 +1,4 @@
-[AWS Cloud Development Kit v2 (April 2021)](https://aws.amazon.com/blogs/developer/announcing-aws-cloud-development-kit-v2-developer-preview/) [Typescript](https://aws.amazon.com/blogs/developer/announcing-aws-cloud-development-kit-v2-developer-preview/)
+[AWS Cloud Development Kit v2 (April 2021)](https://aws.amazon.com/blogs/developer/announcing-aws-cloud-development-kit-v2-developer-preview/), [Typescript](https://aws.amazon.com/blogs/developer/announcing-aws-cloud-development-kit-v2-developer-preview/) For Kubernetes users, the cdk8s project enables you to use CDK constructs for defining Kubernetes configuration in TypeScript, Python, and Java.
 
 
 [ADF - AWS Deployment Framework](https://github.com/awslabs/aws-deployment-framework/blob/master/docs/providers-guide.md) ADF allows for staged, parallel, multi-account, cross-region deployments of applications or resources via the structure defined in AWS Organizations while taking advantage of services such as AWS CodePipeline, AWS CodeBuild and AWS CodeCommit to alleviate the heavy lifting and management compared to a traditional CI/CD setup.
