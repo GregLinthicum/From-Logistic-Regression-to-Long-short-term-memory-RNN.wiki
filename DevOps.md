@@ -1,3 +1,5 @@
+[A pipeline that builds and tests your Android app with AWS Device Farm](https://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials-codebuild-devicefarm.html)
+
 [AWS Cloud Development Kit v2 (April 2021)](https://aws.amazon.com/blogs/developer/announcing-aws-cloud-development-kit-v2-developer-preview/), [Typescript](https://aws.amazon.com/blogs/developer/announcing-aws-cloud-development-kit-v2-developer-preview/) For Kubernetes users, the cdk8s project enables you to use CDK constructs for defining Kubernetes configuration in TypeScript, Python, and Java.
 
 
