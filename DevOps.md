@@ -14,6 +14,8 @@
 [2019 Accelerate State of DevOps Report](https://cloud.google.com/devops/state-of-devops)
 This year’s report confirmed analyst reports that DevOps is crossing the chasm, with the proportion of elite performers almost tripling compared to last year. This is just one of the insights provided in the new 2019 Accelerate State of DevOps Report.
 
+[policy-as-code (CloudFormation)](https://aws.amazon.com/about-aws/whats-new/2020/06/introducing-aws-cloudformation-guard-preview/)
+
 Salesforce officially owns Slack (July 2021). Microsoft Teams was born as a competitor to Slack.
 
 [Jez Humble Podcast](https://www.gcppodcast.com/post/episode-205-devops-with-nathen-harvey-and-jez-humble/)
