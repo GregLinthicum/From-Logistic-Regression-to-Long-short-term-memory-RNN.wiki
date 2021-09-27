@@ -20,7 +20,7 @@ This year’s report confirmed analyst reports that DevOps is crossing the chasm
 
 
 
-[AWS Automation samples](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-document-samples.html): [Continuous Delivery With CodePipeline and AWS Step Functions](https://aws.amazon.com/blogs/devops/new-fine-grained-continuous-delivery-with-codepipeline-and-aws-stepfunctions/), [AWS DevOps CI/CD | CI CD Setup Using CodeBuild CodePipeline ECS | ECS Fargate | CI CD Setup](https://www.youtube.com/watch?v=00qQaoC-5ig), [CodeDeploy to EC2/on-premises](https://www.youtube.com/watch?v=zMa5gTLrzmQ), [AWS CodePipeline With Jenkins](https://www.youtube.com/watch?v=Hz2QJ420LPE), 
+[AWS Automation samples](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-document-samples.html): [Continuous Delivery With CodePipeline and AWS Step Functions](https://aws.amazon.com/blogs/devops/new-fine-grained-continuous-delivery-with-codepipeline-and-aws-stepfunctions/), [AWS DevOps CI/CD | CI CD Setup Using CodeBuild CodePipeline ECS | ECS Fargate | CI CD Setup](https://www.youtube.com/watch?v=00qQaoC-5ig), [CodeDeploy to EC2/on-premises](https://www.youtube.com/watch?v=zMa5gTLrzmQ), [AWS CodePipeline With Jenkins](https://www.youtube.com/watch?v=Hz2QJ420LPE)
 
 [AWS CodePipeline Doc](https://docs.aws.amazon.com/codepipeline/latest/userguide/codepipeline-user.pdf)
 
