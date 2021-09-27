@@ -28,7 +28,9 @@ This year’s report confirmed analyst reports that DevOps is crossing the chasm
 
 [AWS CloudFormatiom: Mapping AMI to regions](https://www.youtube.com/watch?v=xCE2sowrmY0)
 
-[Amazon ECS using Docker Compose](https://aws.amazon.com/blogs/containers/deploy-applications-on-amazon-ecs-using-docker-compose/), [CloudFormation + Docker Compose](https://www.youtube.com/watch?v=8J0g_xWUzV0)
+[AWS ECS using Docker Compose](https://aws.amazon.com/blogs/containers/deploy-applications-on-amazon-ecs-using-docker-compose/), [CloudFormation + Docker Compose](https://www.youtube.com/watch?v=8J0g_xWUzV0)
+
+[AWS ECS using Tasks](https://www.youtube.com/watch?v=Gr2yTSsVSqg)
 
 
 ## Other
