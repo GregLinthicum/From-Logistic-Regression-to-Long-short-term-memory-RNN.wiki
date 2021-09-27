@@ -30,6 +30,8 @@ This year’s report confirmed analyst reports that DevOps is crossing the chasm
 
 [AWS ECS using Docker Compose](https://aws.amazon.com/blogs/containers/deploy-applications-on-amazon-ecs-using-docker-compose/), [CloudFormation + Docker Compose](https://www.youtube.com/watch?v=8J0g_xWUzV0)
 
+[AWS Beanstalk + Docker](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create_deploy_docker.html)
+
 [AWS ECS using Tasks](https://www.youtube.com/watch?v=Gr2yTSsVSqg)
 
 
