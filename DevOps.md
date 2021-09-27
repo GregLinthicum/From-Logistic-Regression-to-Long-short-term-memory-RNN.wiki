@@ -25,10 +25,11 @@ This year’s report confirmed analyst reports that DevOps is crossing the chasm
 [AWS CodePipeline Doc](https://docs.aws.amazon.com/codepipeline/latest/userguide/codepipeline-user.pdf)
 
 ## Infrastructure as a code
+
 [AWS Cloud Formatiom](https://www.youtube.com/watch?v=xCE2sowrmY0)
 
 
-##Other
+## Other
 
 [Jez Humble Podcast](https://www.gcppodcast.com/post/episode-205-devops-with-nathen-harvey-and-jez-humble/)
 
