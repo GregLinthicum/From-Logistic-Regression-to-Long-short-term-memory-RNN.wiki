@@ -26,8 +26,9 @@ This year’s report confirmed analyst reports that DevOps is crossing the chasm
 
 ## Infrastructure as a code
 
-[AWS CloudFormatiom](https://www.youtube.com/watch?v=xCE2sowrmY0)
-[CloudFormation+Docker Compose](https://www.youtube.com/watch?v=8J0g_xWUzV0)
+[AWS CloudFormatiom: Mapping AMI to regions](https://www.youtube.com/watch?v=xCE2sowrmY0)
+
+[CloudFormation + Docker Compose](https://www.youtube.com/watch?v=8J0g_xWUzV0)
 
 
 ## Other
