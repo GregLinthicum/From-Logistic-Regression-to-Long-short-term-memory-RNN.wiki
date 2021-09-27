@@ -18,16 +18,20 @@ This year’s report confirmed analyst reports that DevOps is crossing the chasm
 
 [policy-as-code (CloudFormation)](https://aws.amazon.com/about-aws/whats-new/2020/06/introducing-aws-cloudformation-guard-preview/)
 
-Salesforce officially owns Slack (July 2021). Microsoft Teams was born as a competitor to Slack.
 
-[Jez Humble Podcast](https://www.gcppodcast.com/post/episode-205-devops-with-nathen-harvey-and-jez-humble/)
 
 [AWS Automation samples](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-document-samples.html): [Continuous Delivery With CodePipeline and AWS Step Functions](https://aws.amazon.com/blogs/devops/new-fine-grained-continuous-delivery-with-codepipeline-and-aws-stepfunctions/), [AWS DevOps CI/CD | CI CD Setup Using CodeBuild CodePipeline ECS | ECS Fargate | CI CD Setup](https://www.youtube.com/watch?v=00qQaoC-5ig), [CodeDeploy to EC2/on-premises](https://www.youtube.com/watch?v=zMa5gTLrzmQ), [AWS CodePipeline With Jenkins](https://www.youtube.com/watch?v=Hz2QJ420LPE), [Amazon ECS using Docker Compose](https://aws.amazon.com/blogs/containers/deploy-applications-on-amazon-ecs-using-docker-compose/)
 
+[AWS CodePipeline Doc](https://docs.aws.amazon.com/codepipeline/latest/userguide/codepipeline-user.pdf)
 
 ## Infrastructure as a code
 [AWS Cloud Formatiom](https://www.youtube.com/watch?v=xCE2sowrmY0)
 
-[AWS CodePipeline Doc](https://docs.aws.amazon.com/codepipeline/latest/userguide/codepipeline-user.pdf)
+
+##Other
+
+[Jez Humble Podcast](https://www.gcppodcast.com/post/episode-205-devops-with-nathen-harvey-and-jez-humble/)
+
+Salesforce officially owns Slack (July 2021). Microsoft Teams was born as a competitor to Slack.
 
 [Udemy AWS Systems Manager - free](https://www.udemy.com/course/aws-systems-manager/learn/lecture/22847517#overview)
