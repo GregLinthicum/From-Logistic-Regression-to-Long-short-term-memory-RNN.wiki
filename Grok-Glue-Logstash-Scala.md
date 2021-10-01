@@ -1,3 +1,5 @@
+## BDD & TDD
+
 [BDD with Scala](https://dzone.com/articles/putting-bdd-in-practice-using-scala) [BDD with Scala](https://www.baeldung.com/scala/bdd-testing)
 
 [Test Driven Development in Grok](http://www.grokcode.com/439/test-driven-development-and-the-meaning-of-done/)
@@ -41,3 +43,8 @@
 [Cucumber Open](https://cucumber.io/tools/cucumber-open/)
 
 [Scala jobs go with Cats, Cats-Effect, Akka, Kafka, Spark ](https://scalajobs.dev/companies/cleverbase)
+
+
+## Streaming
+
+[ Apache Kafka-> Glue -> Redshift](https://docs.aws.amazon.com/glue/latest/dg/add-job-streaming.html)
