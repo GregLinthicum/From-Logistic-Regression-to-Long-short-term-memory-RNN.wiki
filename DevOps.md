@@ -45,6 +45,9 @@ Use CloudFormation to deploy Elastic Beanstalk along with the other resources if
 [Use CodePipeline to deploy to CloudFormatiom](https://www.youtube.com/watch?v=9RENcc8PZTk) [Chandra Shettigar](https://www.youtube.com/watch?v=8J0g_xWUzV0).. [Fargate Using CloudFormation](https://www.youtube.com/watch?v=Gr2yTSsVSqg)
 
 ## Other
+[Microservices in IBM](https://www.ibm.com/cloud/learn/microservices#toc-microservi-xLT7pzFy)
+
+[ Sinatra(2007) alternative to Ruby on Rails, Merb, Nitro, and Camping]()
 
 [Jez Humble Podcast](https://www.gcppodcast.com/post/episode-205-devops-with-nathen-harvey-and-jez-humble/)
 
