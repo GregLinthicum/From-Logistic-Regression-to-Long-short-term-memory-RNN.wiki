@@ -42,7 +42,7 @@ IT teams can integrate [CloudFormation with OpsWorks](https://searchaws.techtarg
 
 Use CloudFormation to deploy Elastic Beanstalk along with the other resources if other resources include Database or other Storage Services.
 
-[Use CodePipeline to deploy to CloudFormatiom](https://www.youtube.com/watch?v=9RENcc8PZTk)
+[Use CodePipeline to deploy to CloudFormatiom](https://www.youtube.com/watch?v=9RENcc8PZTk) [Chandra Shettigar](https://www.youtube.com/watch?v=8J0g_xWUzV0)
 
 ## Other
 
