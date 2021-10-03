@@ -48,7 +48,7 @@ Use CloudFormation to deploy Elastic Beanstalk along with the other resources if
 
 [OAuth on Microservices](https://resources.hacware.com/secure-coding-best-practices-for-microservice-architectures/)
 
-[Microservices in IBM](https://www.ibm.com/cloud/learn/microservices#toc-microservi-xLT7pzFy)
+[Microservices in IBM](https://www.ibm.com/cloud/learn/microservices#toc-microservi-xLT7pzFy), [Quarkus on IBM](https://developer.ibm.com/events/what-is-quarkus/)
 
 [The Top 5,899 Microservice Open Source Projects on Github](https://awesomeopensource.com/projects/microservice)
 
