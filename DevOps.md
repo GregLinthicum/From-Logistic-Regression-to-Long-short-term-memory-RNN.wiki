@@ -52,6 +52,8 @@ Use CloudFormation to deploy Elastic Beanstalk along with the other resources if
 
 [The Top 5,899 Microservice Open Source Projects on Github](https://awesomeopensource.com/projects/microservice)
 
+[Eclipse Vert.x vs Spring Boot](https://blogs.itemis.com/en/4-microservice-frameworks-in-comparsion-example-included)
+
 [ Sinatra(2007) alternative to Ruby on Rails, Merb, Nitro, and Camping]()
 
 [Jez Humble Podcast](https://www.gcppodcast.com/post/episode-205-devops-with-nathen-harvey-and-jez-humble/)
