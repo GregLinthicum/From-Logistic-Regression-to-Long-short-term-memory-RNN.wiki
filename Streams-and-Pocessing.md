@@ -2,3 +2,5 @@
 
 [AWS EMR - Submitting Spark Jobs](https://www.youtube.com/watch?v=lWYhZalETmk) [notifyme](http://notifyme.itversity.com/) [text](https://discuss.itversity.com/t/aws-emr-submitting-spark-jobs/20660)
 
+[ITVersity Big Data Labs — Hive Starter Kits](https://itversity.medium.com/itversity-big-data-labs-hive-starter-kits-8b7b5c2a2721)
+
