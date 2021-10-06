@@ -10,3 +10,6 @@
 
 [Amazon EMR Deep Dive 2020](https://www.youtube.com/watch?v=dU40df0Suoo)
 
+## Scala
+
+[Scala cheatsheet](https://docs.scala-lang.org/cheatsheets/)
