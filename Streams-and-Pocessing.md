@@ -8,3 +8,5 @@
 
 [Crawler clickology starts at 11:20](https://www.youtube.com/watch?v=Qpv7BzOM-UI)
 
+[Amazon EMR Deep Dive 2020](https://www.youtube.com/watch?v=dU40df0Suoo)
+
