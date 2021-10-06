@@ -4,3 +4,7 @@
 
 [ITVersity Big Data Labs — Hive Starter Kits](https://itversity.medium.com/itversity-big-data-labs-hive-starter-kits-8b7b5c2a2721)
 
+## AWS
+
+[clickology starts at 11:20](https://www.youtube.com/watch?v=Qpv7BzOM-UI)
+
