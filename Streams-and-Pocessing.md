@@ -26,3 +26,9 @@
 [AnyFunSpec](https://www.scalatest.org/scaladoc/3.2.3/org/scalatest/funspec/AnyFunSpec.html)
 
 [AnyWordSpec](https://www.scalatest.org/scaladoc/3.2.0/org/scalatest/wordspec/AnyWordSpec.html)
+
+[Let’s write some tests for Spark Scala DataFrame transformations using Mockito and scalatest](https://towardsdatascience.com/how-to-test-your-spark-scala-code-268e5de471fd)
+
+
+
+
