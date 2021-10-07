@@ -29,6 +29,6 @@
 
 [Let’s write some tests for Spark Scala DataFrame transformations using Mockito and scalatest](https://towardsdatascience.com/how-to-test-your-spark-scala-code-268e5de471fd)
 
-[Automated Data Quality Testing at Scale using Apache Spark](https://towardsdatascience.com/automated-data-quality-testing-at-scale-using-apache-spark-93bb1e2c5cd0)
+[Automated Data Quality Testing at Scale using Apache Spark  (+Deequ)](https://towardsdatascience.com/automated-data-quality-testing-at-scale-using-apache-spark-93bb1e2c5cd0)
 
 [Cucumber.Scala](https://cucumber.io/docs/installation/scala/)  [example](https://github.com/jecklgamis/cucumber-jvm-scala-example)
