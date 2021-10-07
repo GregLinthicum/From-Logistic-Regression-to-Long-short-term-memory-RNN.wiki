@@ -19,7 +19,7 @@
 
 ## Scala Testing
 
-[Scala (v3) Testing With ScalaTest](https://www.youtube.com/watch?v=VqnEjorXq0k)
+[Scala (v3) Testing With ScalaTest](https://www.youtube.com/watch?v=VqnEjorXq0k)  [styles](https://www.scalatest.org/at_a_glance/FeatureSpec)
 
 [FunSuite](https://www.scalatest.org/scaladoc/1.8/org/scalatest/FunSuite.html)
 
