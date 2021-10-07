@@ -16,6 +16,8 @@
 
 [Scala cheatsheet](https://docs.scala-lang.org/cheatsheets/)
 
+[sbt-by-example](https://www.scala-sbt.org/1.x/docs/sbt-by-example.html)
+
 
 ## Scala Testing
 
