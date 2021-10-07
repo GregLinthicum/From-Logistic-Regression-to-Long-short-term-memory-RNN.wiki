@@ -15,3 +15,7 @@
 ## Scala
 
 [Scala cheatsheet](https://docs.scala-lang.org/cheatsheets/)
+
+
+## Scala Testing
+[Scala (v3) Testing With ScalaTest](https://www.youtube.com/watch?v=VqnEjorXq0k)
