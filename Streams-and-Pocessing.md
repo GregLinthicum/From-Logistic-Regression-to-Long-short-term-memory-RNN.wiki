@@ -4,6 +4,8 @@
 
 [ITVersity Big Data Labs — Hive Starter Kits](https://itversity.medium.com/itversity-big-data-labs-hive-starter-kits-8b7b5c2a2721)
 
+[Building Spark JAR Files with SBT](https://www.youtube.com/watch?v=0yyw2gD0SrY)
+
 ## AWS
 
 [Crawler clickology starts at 11:20](https://www.youtube.com/watch?v=Qpv7BzOM-UI)
