@@ -24,3 +24,5 @@
 [FunSuite](https://www.scalatest.org/scaladoc/1.8/org/scalatest/FunSuite.html)
 
 [AnyFunSpec](https://www.scalatest.org/scaladoc/3.2.3/org/scalatest/funspec/AnyFunSpec.html)
+
+[AnyWordSpec](https://www.scalatest.org/scaladoc/3.2.0/org/scalatest/wordspec/AnyWordSpec.html)
