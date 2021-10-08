@@ -22,6 +22,10 @@
 
 [typesafe-config-2.10.1.jar, Configuration library for JVM languages](https://mvnrepository.com/artifact/com.typesafe/config/1.2.1)
 
+[scala-etl-example](https://gitlab.com/lfrost/scala-etl-example)
+
+
+
 ## Scala Testing
 
 [Scala (v3) Testing With ScalaTest](https://www.youtube.com/watch?v=VqnEjorXq0k)  [styles](https://www.scalatest.org/at_a_glance/FeatureSpec)
