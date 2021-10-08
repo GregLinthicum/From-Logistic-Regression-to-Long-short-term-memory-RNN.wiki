@@ -12,7 +12,7 @@
 
 [Crawler clickology starts at 11:20](https://www.youtube.com/watch?v=Qpv7BzOM-UI)
 
-[Amazon EMR Deep Dive 2020](https://www.youtube.com/watch?v=dU40df0Suoo)
+[Amazon EMR Deep Dive 2020](https://www.youtube.com/watch?v=dU40df0Suoo)  [Scala Script Example - Streaming ETL](https://docs.aws.amazon.com/glue/latest/dg/glue-etl-scala-example.html)
 
 ## Scala
 
