@@ -2,6 +2,8 @@
 
 [AWS EMR - Submitting Spark Jobs](https://www.youtube.com/watch?v=lWYhZalETmk) [notifyme](http://notifyme.itversity.com/) [text](https://discuss.itversity.com/t/aws-emr-submitting-spark-jobs/20660)
 
+[ETL Pipeline in Apache Spark and Python](https://towardsdatascience.com/create-your-first-etl-pipeline-in-apache-spark-and-python-ec3d12e2c169)
+
 [ITVersity Big Data Labs — Hive Starter Kits](https://itversity.medium.com/itversity-big-data-labs-hive-starter-kits-8b7b5c2a2721)
 
 [Building Spark JAR Files with SBT](https://www.youtube.com/watch?v=0yyw2gD0SrY)
