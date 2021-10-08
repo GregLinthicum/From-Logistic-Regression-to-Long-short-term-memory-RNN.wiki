@@ -18,7 +18,7 @@
 
 [sbt-by-example](https://www.scala-sbt.org/1.x/docs/sbt-by-example.html)
 
-[typesafe-config-2.10.1.jar](https://mvnrepository.com/artifact/com.typesafe/config/1.2.1)
+[typesafe-config-2.10.1.jar, Configuration library for JVM languages](https://mvnrepository.com/artifact/com.typesafe/config/1.2.1)
 
 ## Scala Testing
 
