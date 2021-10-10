@@ -46,4 +46,6 @@
 
 ## GraphQL, Amplify, ...
 
-[GraphQL's compose and Amplify](https://www.youtube.com/watch?v=07uyIZMqgJM)
+[GraphQL's compose](https://www.youtube.com/watch?v=07uyIZMqgJM)
+
+[Amplify + GraphQL](https://docs.amplify.aws/cli/usage/mock/#android-config)
