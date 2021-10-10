@@ -2,6 +2,8 @@
 
 [BDD with Scala](https://dzone.com/articles/putting-bdd-in-practice-using-scala) [BDD with Scala](https://www.baeldung.com/scala/bdd-testing)
 
+[Apache Spark with Cucumber for Behavioral-Driven Development](https://databricks.com/blog/2017/06/02/integrating-apache-spark-cucumber-behavioral-driven-development.html)
+
 [Test Driven Development in Grok](http://www.grokcode.com/439/test-driven-development-and-the-meaning-of-done/)
 
 [Test-Driven Development (TDD) tests with ScalaTest](https://docs.scala-lang.org/overviews/scala-book/sbt-scalatest-bdd.html)
