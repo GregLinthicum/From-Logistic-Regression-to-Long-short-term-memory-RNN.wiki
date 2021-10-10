@@ -44,6 +44,8 @@
 
 [Scala jobs go with Cats, Cats-Effect, Akka, Kafka, Spark ](https://scalajobs.dev/companies/cleverbase)
 
+[AWS Glue examples](https://github.com/aws-samples/aws-glue-samples)
+
 
 ## Streaming
 
