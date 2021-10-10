@@ -4,6 +4,8 @@
 
 [Apache Spark with Cucumber for Behavioral-Driven Development](https://databricks.com/blog/2017/06/02/integrating-apache-spark-cucumber-behavioral-driven-development.html)
 
+[Testing strategies for Apache Spark based projects](https://sysgears.com/articles/testing-strategies-for-apache-spark-based-projects/)
+
 [Test Driven Development in Grok](http://www.grokcode.com/439/test-driven-development-and-the-meaning-of-done/)
 
 [Test-Driven Development (TDD) tests with ScalaTest](https://docs.scala-lang.org/overviews/scala-book/sbt-scalatest-bdd.html)
