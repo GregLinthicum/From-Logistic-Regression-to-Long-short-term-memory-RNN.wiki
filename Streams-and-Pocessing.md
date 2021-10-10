@@ -43,3 +43,7 @@
 [Cucumber.Scala](https://cucumber.io/docs/installation/scala/)  [example](https://github.com/jecklgamis/cucumber-jvm-scala-example)
 
 [Testing data quality at scale with PyDeequ](https://aws.amazon.com/blogs/big-data/testing-data-quality-at-scale-with-pydeequ/)
+
+## GraphQL, Amplify, ...
+
+[GraphQL's compose and Amplify](https://www.youtube.com/watch?v=07uyIZMqgJM)
