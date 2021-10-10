@@ -48,3 +48,4 @@
 ## Streaming
 
 [ Apache Kafka-> Glue -> Redshift](https://docs.aws.amazon.com/glue/latest/dg/add-job-streaming.html)
+[AWS Amplify, Pinpoint and Kinesis Firehose-> AWS Glue -> Spark ETL -> AWS Athena](https://www.xerris.com/insights/creating-an-aws-data-lake-and-real-time-pipeline-for-mobile-app-analytics/)
