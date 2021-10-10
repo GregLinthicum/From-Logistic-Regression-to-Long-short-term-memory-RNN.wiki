@@ -54,6 +54,7 @@
 
 [AWS Glue examples](https://github.com/aws-samples/aws-glue-samples)
 
+[Creating a PySpark project with pytest, pyenv, and egg files](https://mrpowers.medium.com/creating-a-pyspark-project-with-pytest-pyenv-and-egg-files-d2709eb1604c)
 
 ## Streaming
 
