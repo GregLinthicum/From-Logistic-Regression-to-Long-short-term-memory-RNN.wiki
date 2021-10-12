@@ -14,6 +14,9 @@
 
 [Amazon EMR Deep Dive 2020](https://www.youtube.com/watch?v=dU40df0Suoo)  [Scala Script Example - Streaming ETL](https://docs.aws.amazon.com/glue/latest/dg/glue-etl-scala-example.html)
 
+[AWS DynamoDB Streams to Lambda Tutorial in Python](https://www.youtube.com/watch?v=RhLUyJxS8Tk)
+
+
 ## Scala
 
 [Scala cheatsheet](https://docs.scala-lang.org/cheatsheets/)
