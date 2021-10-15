@@ -52,3 +52,7 @@
 [GraphQL's compose](https://www.youtube.com/watch?v=07uyIZMqgJM)
 
 [Amplify + GraphQL](https://docs.amplify.aws/cli/usage/mock/#android-config)
+
+## Kubernetes
+
+[IBM - Curam](https://github.com/IBM/spm-kubernetes)   [Kubernetes](https://ibm.github.io/spm-kubernetes/)
