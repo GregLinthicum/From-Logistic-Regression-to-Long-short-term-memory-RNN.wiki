@@ -122,3 +122,6 @@ This is so because words themselves are morphing in order to indicate their rela
 
  - [Datasets](https://drive.google.com/drive/folders/1OFNnrHRZPZ3unWdErjLHod8Ibv2FfG1d?usp=sharing)
  - [Protractor](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Protractor)
+ - [DevOps](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/DevOps)
+
+
