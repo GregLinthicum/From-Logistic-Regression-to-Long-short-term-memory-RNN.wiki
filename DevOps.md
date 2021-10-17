@@ -44,6 +44,11 @@ Use CloudFormation to deploy Elastic Beanstalk along with the other resources if
 
 [Use CodePipeline to deploy to CloudFormatiom](https://www.youtube.com/watch?v=9RENcc8PZTk) [Chandra Shettigar](https://www.youtube.com/watch?v=8J0g_xWUzV0).. [Fargate Using CloudFormation](https://www.youtube.com/watch?v=Gr2yTSsVSqg)
 
+## Load Balancers
+
+Application Load Balancer supports up to 5 target groups per listener's rules, each having their weight. You can register an instance with multiple target groups. You then use rules to configure which path will use which target group, which means that a given path will be routed to a particular port.
+[]()
+
 ## Other
 
 [OAuth on Microservices](https://resources.hacware.com/secure-coding-best-practices-for-microservice-architectures/)
