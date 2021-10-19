@@ -36,7 +36,7 @@ This year’s report confirmed analyst reports that DevOps is crossing the chasm
 
 ### When to use CloudFormation with OpsWorks
 
-IT teams can integrate [CloudFormation with OpsWorks](https://searchaws.techtarget.com/tip/When-to-use-AWS-OpsWorks-vs-CloudFormation-or-Elastic-Beanstalk) to configure newly deployed EC2 instances with Chef or Puppet, rather than simple shell scripting. In this deployment model, use CloudFormation to deploy all of the AWS resources for your application, and use OpsWorks to do the detailed configuration of the operating systems and infrastructure. Changes are deployed in the same manner -- CloudFormation for AWS resource changes, and OpsWorks for the operating system and application changes.
+IT teams can integrate [CloudFormation with OpsWorks](https://searchaws.techtarget.com/tip/When-to-use-AWS-OpsWorks-vs-CloudFormation-or-Elastic-Beanstalk) to configure newly deployed EC2 instances with Chef or Puppet, rather than simple shell scripting. In this deployment model, use CloudFormation to deploy all of the AWS resources for your application, and use [OpsWorks](https://www.youtube.com/watch?v=cj_LoG6C2xk) to do the detailed configuration of the operating systems and infrastructure. Changes are deployed in the same manner -- CloudFormation for AWS resource changes, and OpsWorks for the operating system and application changes. 
 
 ### When to use CloudFormation with Elastic Beanstalk
 
