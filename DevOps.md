@@ -52,7 +52,10 @@ Application Load Balancer supports up to 5 target groups per listener's rules, e
 
 [AWS Step Functions got better price](https://hackernoon.com/is-there-an-affordable-alternative-to-step-functions-zb1q33gw)
 
-[]()
+## EC2
+
+
+[Lifecycle Hooks](https://www.youtube.com/watch?v=gr1b4siPdbg)
 
 ## Other
 
