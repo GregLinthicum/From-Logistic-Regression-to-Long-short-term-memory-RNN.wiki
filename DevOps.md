@@ -1,5 +1,7 @@
 ## CD/CI
 
+[AWS Copilot for AWS App Runner, Amazon ECS, and AWS Fargate](https://aws.github.io/copilot-cli/)
+
 [AWS Marketplace for well-engineered CI/CD practice](https://aws.amazon.com/marketplace/solutions/devops/ci-cd-pipelines?trk=ps_a134p000007BYHOAA4&trkCampaign=AWSMP_sol_aoc_x_DevOps-CICD-Pipelines&sc_channel=ps&sc_campaign=ps_google_text&sc_outcome=Marketplace&sc_geo=NAMER&sc_publisher=Google&sc_category=Business%20Applications&sc_country=US&sc_detail=aws%20pipeline&sc_matchtype=p&sc_segment=525002439352&sc_content=CI%20Pipelines_phrase&sc_medium=MKT-P|PS-GO|Brand|Desktop|PA|DevOps|Marketplace|US|EN|Text|xx|B2B|PMO21-3027&s_kwcid=AL!4422!3!525002439352!p!!g!!aws%20pipeline&ef_id=Cj0KCQjwkbuKBhDRARIsAALysV4RIBIyU9n08gEoxH179jl7PN4I8AnD_C1w3nd9xWqRWHhXMZDhMdQaAmIlEALw_wcB:G:s&s_kwcid=AL!4422!3!525002439352!p!!g!!aws%20pipeline&aws-marketplace-cards.sort-by=item.additionalFields.headline&aws-marketplace-cards.sort-order=asc&awsf.aws-marketplace-devops-store-use-cases=*all)
 
 [A pipeline that builds and tests your Android app with AWS Device Farm](https://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials-codebuild-devicefarm.html) [.](https://www.youtube.com/watch?v=PRA1WlR0nvU)
