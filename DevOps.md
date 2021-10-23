@@ -32,6 +32,10 @@ This year’s report confirmed analyst reports that DevOps is crossing the chasm
 
 ## Infrastructure as a code
 
+Each layer in OpsWorks has a set of built-in recipes assigned to each lifecycle event, although some layers lack Undeploy recipes. When a **lifecycle event occurs on an instance**, AWS OpsWorks Stacks runs the appropriate set of **recipes for the associated layer**.
+If you have installed custom cookbooks, you can have AWS OpsWorks Stacks run some or all of the recipes automatically **by assigning each recipe to a layer's lifecycle event**. After an event occurs, AWS OpsWorks Stacks runs the specified custom recipes after the layer's built-in recipes.
+Custom recipes execute in the order that you enter them in the console. An alternative way to control execution order is to implement a meta recipe that executes the recipes in the correct order.
+
 [AWS CloudFormatiom: Mapping AMI to regions](https://www.youtube.com/watch?v=xCE2sowrmY0)
 
 [AWS ECS using Docker Compose](https://aws.amazon.com/blogs/containers/deploy-applications-on-amazon-ecs-using-docker-compose/), [CloudFormation + Docker Compose](https://www.youtube.com/watch?v=8J0g_xWUzV0)
