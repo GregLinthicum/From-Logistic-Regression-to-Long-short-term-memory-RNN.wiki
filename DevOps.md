@@ -73,7 +73,7 @@ Application Load Balancer supports up to 5 target groups per listener's rules, e
 
 [Eclipse Vert.x vs Spring Boot](https://blogs.itemis.com/en/4-microservice-frameworks-in-comparsion-example-included), [Qua](https://webreader.javaspektrum.de/de/profiles/4967c6d5eae1-javaspektrum/editions/javaspektrum-05-2021)[rkus](https://quarkus.io/guides/amazon-lambda-http)
 
-[ Sinatra(2007) alternative to Ruby on Rails, Merb, Nitro, and Camping]()
+[ Sinatra(2007) alternative to Ruby on Rails, Merb(2008), Nitro, and Camping]()
 
 [AWS Quick Starts](https://aws.amazon.com/quickstart/?solutions-all.sort-by=item.additionalFields.sortDate&solutions-all.sort-order=desc&awsf.filter-content-type=*all&awsf.filter-tech-category=*all&awsf.filter-industry=*all)
 
