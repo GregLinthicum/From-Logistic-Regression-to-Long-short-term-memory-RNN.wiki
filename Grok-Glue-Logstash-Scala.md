@@ -20,6 +20,8 @@
 
 [Glue::  l'extraction-l'enrichissement- le chargement et l'organisation](https://aws.amazon.com/fr/glue/?whats-new-cards.sort-by=item.additionalFields.postDateTime&whats-new-cards.sort-order=desc) [DataBrew](https://aws.amazon.com/fr/glue/features/databrew/)
 
+[Python Shell for Glue](https://lakeformation.workshop.aws/glue-basics/glue-etl/python-container.html)
+
 [PySpark Cheat Sheet](https://www.analyticsvidhya.com/blog/2020/08/essential-functionalities-to-guide-you-while-using-aws-glue-and-pyspark/)
 
 [Cribl: grok-patterns-library ](https://docs.cribl.io/docs/grok-patterns-library) [Cribl on AWS](https://cribl.io/amazon-web-services/)
