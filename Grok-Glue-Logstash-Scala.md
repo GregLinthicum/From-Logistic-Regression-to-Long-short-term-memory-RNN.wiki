@@ -22,6 +22,8 @@
 
 [Python Shell for Glue](https://lakeformation.workshop.aws/glue-basics/glue-etl/python-container.html)
 
+[PyGreSQL](http://www.pygresql.org/about.html)
+
 [PySpark Cheat Sheet](https://www.analyticsvidhya.com/blog/2020/08/essential-functionalities-to-guide-you-while-using-aws-glue-and-pyspark/)
 
 [Cribl: grok-patterns-library ](https://docs.cribl.io/docs/grok-patterns-library) [Cribl on AWS](https://cribl.io/amazon-web-services/)
