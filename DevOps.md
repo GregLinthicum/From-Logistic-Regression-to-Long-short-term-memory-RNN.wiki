@@ -75,6 +75,8 @@ Application Load Balancer supports up to 5 target groups per listener's rules, e
 
 [ Sinatra(2007) alternative to Ruby on Rails, Merb, Nitro, and Camping]()
 
+[AWS Quick Starts](https://aws.amazon.com/quickstart/?solutions-all.sort-by=item.additionalFields.sortDate&solutions-all.sort-order=desc&awsf.filter-content-type=*all&awsf.filter-tech-category=*all&awsf.filter-industry=*all)
+
 [Jez Humble Podcast](https://www.gcppodcast.com/post/episode-205-devops-with-nathen-harvey-and-jez-humble/)
 
 [Udemy AWS Systems Manager - free](https://www.udemy.com/course/aws-systems-manager/learn/lecture/22847517#overview)
