@@ -73,6 +73,12 @@ Application Load Balancer supports up to 5 target groups per listener's rules, e
 
 [Lifecycle Hooks](https://www.youtube.com/watch?v=gr1b4siPdbg)
 
+
+## Google Cloud
+
+[Run **Selenium** Tests With Google Cloud CI](https://www.lambdatest.com/support/docs/google-cloud-ci-integration/)
+
+
 ## Other
 
 [OAuth on Microservices](https://resources.hacware.com/secure-coding-best-practices-for-microservice-architectures/)
