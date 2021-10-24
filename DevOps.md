@@ -1,6 +1,6 @@
 ## CD/CI
 
-[AWS Copilot for AWS App Runner, Amazon ECS, and AWS Fargate](https://aws.github.io/copilot-cli/) [](https://www.youtube.com/watch?v=As_rcW60V5c) AWS Copilot provides a simple **declarative** set of commands to quickly launch and easily manage containerized applications on AWS
+[AWS Copilot for AWS App Runner, Amazon ECS, and AWS Fargate](https://aws.github.io/copilot-cli/) [](https://www.youtube.com/watch?v=As_rcW60V5c) AWS Copilot provides a simple **declarative** set of commands to quickly launch and easily manage containerized applications on AWS. [AWS Copilot](https://www.youtube.com/watch?v=EqW--TKQ_PQ) [pipeline.yml](https://aws.github.io/copilot-cli/docs/concepts/pipelines/)
 
 [AWS Proton](https://www.youtube.com/watch?v=3wno4h_d4Is) AWS Proton is a fully managed delivery service for deploying container and serverless applications.
 
