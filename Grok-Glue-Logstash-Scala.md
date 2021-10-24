@@ -70,4 +70,4 @@
 
 ## Recent
 
-[ReInvent 2020: Glue Studio,](https://www.youtube.com/watch?v=pT5lAYTCYJ4)
+[ReInvent 2020: Glue Studio, Partition Indexes](https://www.youtube.com/watch?v=pT5lAYTCYJ4)
