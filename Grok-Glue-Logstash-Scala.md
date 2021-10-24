@@ -67,3 +67,7 @@
 [AWS Amplify, Pinpoint and Kinesis Firehose-> AWS Glue -> Spark ETL -> AWS Athena](https://www.xerris.com/insights/creating-an-aws-data-lake-and-real-time-pipeline-for-mobile-app-analytics/)
 
 [IBM ETL vs ELT](https://www.ibm.com/cloud/learn/elt)
+
+## Recent
+
+[ReInvent 2020: Glue Studio,](https://www.youtube.com/watch?v=pT5lAYTCYJ4)
