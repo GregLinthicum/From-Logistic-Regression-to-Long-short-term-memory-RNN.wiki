@@ -26,6 +26,8 @@
 
 [PySpark Cheat Sheet](https://www.analyticsvidhya.com/blog/2020/08/essential-functionalities-to-guide-you-while-using-aws-glue-and-pyspark/)
 
+[Amazon EMR to run a PySpark job using Python 3.x](https://aws.amazon.com/premiumsupport/knowledge-center/emr-pyspark-python-3x/)
+
 [Cribl: grok-patterns-library ](https://docs.cribl.io/docs/grok-patterns-library) [Cribl on AWS](https://cribl.io/amazon-web-services/)
 
 [whats-new-elasticsearch-7-12](https://www.elastic.co/blog/whats-new-elasticsearch-7-12-0-put-a-search-box-on-s3?utm_content=&utm_medium=social&utm_source=twitter)
@@ -70,4 +72,4 @@
 
 ## Recent
 
-[ReInvent 2020: Glue Studio, Partition Indexes, Custom Connectors](https://www.youtube.com/watch?v=pT5lAYTCYJ4)
+[ReInvent 2020: Glue Studio, Partition Indexes, Custom Connectors, DataBrew, Schema Registry](https://www.youtube.com/watch?v=pT5lAYTCYJ4)
