@@ -33,6 +33,9 @@ This year’s report confirmed analyst reports that DevOps is crossing the chasm
 
 [AWS CodePipeline Doc](https://docs.aws.amazon.com/codepipeline/latest/userguide/codepipeline-user.pdf)
 
+[Faster CI Builds with Docker Layer Caching and BuildKit](https://testdriven.io/blog/faster-ci-builds-with-docker-cache/)
+
+
 ## Infrastructure as a code
 
 Each layer in OpsWorks has a set of built-in recipes assigned to each lifecycle event, although some layers lack Undeploy recipes. When a **lifecycle event occurs on an instance**, AWS OpsWorks Stacks runs the appropriate set of **recipes for the associated layer**.
