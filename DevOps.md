@@ -4,7 +4,7 @@
 
 [AWS Proton](https://www.youtube.com/watch?v=3wno4h_d4Is) AWS Proton is a fully managed delivery service for deploying container and serverless applications.  Proton is not like Beanstalk or App Runner with which one can start with code or an image and then get a running service. Proton solves a very different problem. What if you want to build your own automation and deployments experiences, possibly many different ones. It helps to set, update, and monitor all of that infra, deployments, and automation and allow others to self service.
 
-**App Runner **runs on top of AWS ECS and Fargate. Compared to them, App Runner is a lot easier to get into, but you lose some of the more fine-grained configuration options. Also, cost estimation for App Runner is far simpler — AWS changes a fixed CPU and Memory fee per second (Jun. 2, 2021).  App Runner doesn’t lock you in the Amazon ecosystem, as generated images will work with all cloud providers. 
+**App Runner** runs on top of AWS ECS and Fargate. Compared to them, App Runner is a lot easier to get into, but you lose some of the more fine-grained configuration options. Also, cost estimation for App Runner is far simpler — AWS changes a fixed CPU and Memory fee per second (Jun. 2, 2021).  App Runner doesn’t lock you in the Amazon ecosystem, as generated images will work with all cloud providers. 
 
 
 [GitOps](https://www.youtube.com/watch?v=c4v7wGqKcEY) [GitOps](https://www.youtube.com/watch?v=f5EpcWp0THw) [GitOps](https://aws.amazon.com/blogs/containers/automating-amazon-eks-with-gitops/) [Flux](https://aws.amazon.com/blogs/containers/building-a-gitops-pipeline-with-amazon-eks/)
