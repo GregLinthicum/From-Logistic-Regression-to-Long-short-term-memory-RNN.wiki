@@ -1,6 +1,6 @@
 ## CD/CI
 
-[CDK with Typescript](https://youtu.be/I_ftyDeHffE?t=411)
+[CDK with Typescript](https://youtu.be/I_ftyDeHffE?t=411) [CDK guide](https://docs.aws.amazon.com/cdk/latest/guide/awscdk.pdf#home)
 
 [AWS Copilot for AWS App Runner, Amazon ECS, and AWS Fargate](https://aws.github.io/copilot-cli/) [](https://www.youtube.com/watch?v=As_rcW60V5c) AWS Copilot provides a simple **declarative** set of commands to quickly launch and easily manage containerized applications on AWS. [AWS Copilot](https://www.youtube.com/watch?v=EqW--TKQ_PQ) [pipeline.yml](https://aws.github.io/copilot-cli/docs/concepts/pipelines/)
 
