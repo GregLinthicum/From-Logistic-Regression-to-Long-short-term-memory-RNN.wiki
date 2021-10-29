@@ -78,6 +78,9 @@ There are many more possibilities of setting up EB than only .ebextentions or en
 
 [Saved Configurations override .ebextensions (where they overlap)](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/command-options.html#configuration-options-precedence)
 
+[example usage: Tweeter Bot](https://auth0.com/blog/how-to-make-a-twitter-bot-in-python-using-tweepy/?utm_source=dsmn8&utm_medium=social&utm_campaign=twitterbot_python_tweepy&utm_source=DSMN8&utm_medium=Twitter)
+
+
 ## Load Balancers
 
 Application Load Balancer supports up to 5 target groups per listener's rules, each having their weight. You can register an instance with multiple target groups. You then use rules to configure which path will use which target group, which means that a given path will be routed to a particular port. You configure health checks on a per target group basis. Finally, you can configure more than one load balancer with an auto-scaling group. 
@@ -86,7 +89,7 @@ Application Load Balancer supports up to 5 target groups per listener's rules, e
 
 [AWS Step Functions got better price](https://hackernoon.com/is-there-an-affordable-alternative-to-step-functions-zb1q33gw)
 
-[example usage: Tweeter Bot](https://auth0.com/blog/how-to-make-a-twitter-bot-in-python-using-tweepy/?utm_source=dsmn8&utm_medium=social&utm_campaign=twitterbot_python_tweepy&utm_source=DSMN8&utm_medium=Twitter)
+
 
 ## EC2
 
