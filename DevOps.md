@@ -62,7 +62,21 @@ Use CloudFormation to deploy Elastic Beanstalk along with the other resources if
 
 [Use CodePipeline to deploy to CloudFormatiom](https://www.youtube.com/watch?v=9RENcc8PZTk) [Chandra Shettigar](https://www.youtube.com/watch?v=8J0g_xWUzV0).. [Fargate Using CloudFormation](https://www.youtube.com/watch?v=Gr2yTSsVSqg)
 
+## Elastic Beanstalk
 
+The two settings choices are complementary, although there is some overlap between env.yaml and .ebextentions.
+
+For example, things like CName, EnvironmentName or SolutionStack can only be set in env.yaml. So instead of setting up their values in EB console or CLI, you could define them in env.yaml to ensure reproducible deployments of your EB. Thus, env.yaml can be considered are more specific to EB environment itself, not to your application.
+
+In contrast, .ebextentions contains configuration scripts that are more coupled with details of your application. What commands should your run to bootstrap it, what config files should you setup or modify it.
+
+    Should i use both ? In which case ?
+
+Generally I see .ebextentions used much more often than env.yaml. Thus, to begin your EB journey I would recommend just focusing on .ebextentions.
+
+There are many more possibilities of setting up EB than only .ebextentions or env.yaml. There are also .platform, deployment hooks, Buildfile, Procfile, saved configurations and probably some other things I can't remember.
+
+ Create a saved configuration to save settings that you have applied to an existing environment during or after environment creation.
 
 ## Load Balancers
 
