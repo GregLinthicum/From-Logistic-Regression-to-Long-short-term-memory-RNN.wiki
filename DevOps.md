@@ -86,6 +86,8 @@ Application Load Balancer supports up to 5 target groups per listener's rules, e
 
 [AWS Step Functions got better price](https://hackernoon.com/is-there-an-affordable-alternative-to-step-functions-zb1q33gw)
 
+[example usage: Tweeter Bot](https://auth0.com/blog/how-to-make-a-twitter-bot-in-python-using-tweepy/?utm_source=dsmn8&utm_medium=social&utm_campaign=twitterbot_python_tweepy&utm_source=DSMN8&utm_medium=Twitter)
+
 ## EC2
 
 [Lifecycle Hooks](https://www.youtube.com/watch?v=gr1b4siPdbg)
