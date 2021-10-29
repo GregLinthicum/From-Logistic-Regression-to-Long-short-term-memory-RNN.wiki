@@ -70,17 +70,17 @@ For example, things like CName, EnvironmentName or SolutionStack can only be set
 
 In contrast, .ebextentions contains configuration scripts that are more coupled with details of your application. What commands should your run to bootstrap it, what config files should you setup or modify it.
 
-    Should i use both ? In which case ?
-
 Generally I see .ebextentions used much more often than env.yaml. Thus, to begin your EB journey I would recommend just focusing on .ebextentions.
 
 There are many more possibilities of setting up EB than only .ebextentions or env.yaml. There are also .platform, deployment hooks, Buildfile, Procfile, saved configurations and probably some other things I can't remember.
 
  Create a saved configuration to save settings that you have applied to an existing environment during or after environment creation.
 
+[Saved Configurations override .ebextensions (where they overlap)](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/command-options.html#configuration-options-precedence)
+
 ## Load Balancers
 
-Application Load Balancer supports up to 5 target groups per listener's rules, each having their weight. You can register an instance with multiple target groups. You then use rules to configure which path will use which target group, which means that a given path will be routed to a particular port. You configure health checks on a per target group basis. Finally, you can configure more than one load balancer with an autoscaling group. 
+Application Load Balancer supports up to 5 target groups per listener's rules, each having their weight. You can register an instance with multiple target groups. You then use rules to configure which path will use which target group, which means that a given path will be routed to a particular port. You configure health checks on a per target group basis. Finally, you can configure more than one load balancer with an auto-scaling group. 
 
 ## Step Functions
 
