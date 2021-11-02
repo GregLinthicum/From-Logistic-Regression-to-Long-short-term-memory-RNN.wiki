@@ -7,5 +7,8 @@
 [[https://github.com/GregLinthicum/Attachments/blob/main/Landing%20Zone.PNG]]
 
 
+## Remediation
 
+[Remediating Amazon GuardDuty and AWS Security Hub Findings - AWS Online Tech Talks](https://www.youtube.com/watch?v=nyh4imv8zuk)
+[[https://github.com/GregLinthicum/Attachments/blob/main/Remediationn.PNG]]
 
