@@ -6,4 +6,4 @@
 
 [Fuzz Testing](https://github.com/susperius/icisc_rnnfuzz)
 
-[AWS Deep Learning Containers](https://www.youtube.com/watch?v=qAFUQwTFnkY)
+[AWS Deep Learning Containers (1 Nov. 2021)](https://www.youtube.com/watch?v=qAFUQwTFnkY)
