@@ -5,3 +5,5 @@
 [ciphey - decriptor](https://github.com/ciphey/ciphey)
 
 [Fuzz Testing](https://github.com/susperius/icisc_rnnfuzz)
+
+[AWS Deep Learning Containers](https://www.youtube.com/watch?v=qAFUQwTFnkY)
