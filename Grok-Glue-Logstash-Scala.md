@@ -64,6 +64,8 @@
 
 ## Streaming
 
+[« connectionType » : « dynamodb » comme collecteur](https://docs.aws.amazon.com/fr_fr/glue/latest/dg/aws-glue-programming-etl-connect.html#aws-glue-programming-etl-connect-dynamodb) [Migrating to DynamoDB using Parquet and Glue](https://dev.to/lukaszbudnik/migrating-to-dynamodb-using-parquet-and-glue-21h9)
+  
 [DynamoDB Hybrid](https://docs.aws.amazon.com/fr_fr/amazondynamodb/latest/developerguide/bp-hybrid.html)
 
 [ Apache Kafka-> Glue -> Redshift](https://docs.aws.amazon.com/glue/latest/dg/add-job-streaming.html)
