@@ -95,7 +95,7 @@ Application Load Balancer supports up to 5 target groups per listener's rules, e
 
 [Lifecycle Hooks](https://www.youtube.com/watch?v=gr1b4siPdbg)
 
-[OldestLaunchConfiguration](https://jayendrapatil.com/tag/oldestlaunchconfiguration/) [[https://jayendrapatil.com/wp-content/uploads/2016/03/AWS-Auto-Scaling-v2-2048x1521.png]]
+[OldestLaunchConfiguration  (Jayendra Patil)](https://jayendrapatil.com/tag/oldestlaunchconfiguration/) [[https://jayendrapatil.com/wp-content/uploads/2016/03/AWS-Auto-Scaling-v2-2048x1521.png]]
 
 ## Policies, Permissions
 
