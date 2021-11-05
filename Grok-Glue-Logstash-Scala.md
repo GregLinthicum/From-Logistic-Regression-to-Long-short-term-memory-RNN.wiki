@@ -76,9 +76,11 @@
 
 [scipt](https://awscli.amazonaws.com/v2/documentation/api/2.0.34/reference/glue/create-crawler.html) [cspan](https://metacpan.org/pod/Paws::Glue::CreateCrawler)  [Boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/glue.html#Glue.Client.delete_crawler)
 
-## Overview
+## ETL
 
 [Oracle to PostgreSQL](https://www.youtube.com/watch?v=cwT4_uT7OHw)
+
+[Oracle to DybanoDB (Financial Ledger and Accounting Systems Hub (FLASH))](https://d1.awsstatic.com/whitepapers/modernizing-amazon-database-infrastructure.pdf?dbd_how1)
 
 ## Recent
 
