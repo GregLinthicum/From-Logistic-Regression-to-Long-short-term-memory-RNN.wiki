@@ -128,5 +128,9 @@ When you create a policy, AWS validates, processes, and transforms the policy be
 
 [Udemy AWS Systems Manager - free](https://www.udemy.com/course/aws-systems-manager/learn/lecture/22847517#overview)
 
+## Dockers
+
+[Desktop Docker replacement] (https://rancher.com/why-rancher)
+Rancher lets you streamline cluster deployment on bare metal, private clouds, public clouds or vSphere and secure them using global security policies. Use Helm or our App Catalog to deploy and manage applications across any or all these environments, ensuring multi-cluster consistency with a single deployment.  Use nerdctl commit to create a new container image & tag. [Nerdctl](https://itnext.io/rancher-desktop-and-nerdctl-for-local-k8s-dev-d1348629932a). 
 
 Salesforce officially owns Slack (July 2021). Microsoft Teams was born as a competitor to Slack.
