@@ -84,11 +84,14 @@
 
 [scipt](https://awscli.amazonaws.com/v2/documentation/api/2.0.34/reference/glue/create-crawler.html) [cspan](https://metacpan.org/pod/Paws::Glue::CreateCrawler)  [Boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/glue.html#Glue.Client.delete_crawler)
 
+[PySpark write/read to JSON file](https://towardsdatascience.com/spark-essentials-how-to-read-and-write-data-with-pyspark-5c45e29227cd)
+
+
 ## ETL
 
 [Oracle to PostgreSQL](https://www.youtube.com/watch?v=cwT4_uT7OHw)
 
-[Oracle to DybanoDB (Financial Ledger and Accounting Systems Hub (FLASH))](https://d1.awsstatic.com/whitepapers/modernizing-amazon-database-infrastructure.pdf?dbd_how1). The Financial Ledger and Accounting Systems Hub (FLASH) is a suite of microservices that ingests these financial transactions, performs complex and business-critical functions to substantiate the general ledger, and generates financial statements such as balance sheet, cash flow, and income. ( moved from 90 instances of Oracle to a managed DynamoDB).
+[Oracle to DynamoDB (Financial Ledger and Accounting Systems Hub (FLASH))](https://d1.awsstatic.com/whitepapers/modernizing-amazon-database-infrastructure.pdf?dbd_how1). The Financial Ledger and Accounting Systems Hub (FLASH) is a suite of microservices that ingests these financial transactions, performs complex and business-critical functions to substantiate the general ledger, and generates financial statements such as balance sheet, cash flow, and income. ( moved from 90 instances of Oracle to a managed DynamoDB).
 
 [MySQL to DynamoDB](https://aws.amazon.com/fr/blogs/big-data/near-zero-downtime-migration-from-mysql-to-dynamodb/)
 
