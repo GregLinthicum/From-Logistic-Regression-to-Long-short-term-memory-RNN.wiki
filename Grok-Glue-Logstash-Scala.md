@@ -64,7 +64,9 @@
 
  [FAQs](https://aws.amazon.com/fr/glue/faqs/)  Les cibles pour Glue Elastic Views actuellement prises en charge sont Amazon Redshift, Amazon S3 et Amazon OpenSearch Service (successeur d'Amazon Elasticsearch Service). Amazon Aurora, Amazon RDS et Amazon DynamoDB seront prochainement pris en charge.
 
+##  Testing
 
+[Testing PySpark DataFrame transformations](https://towardsdatascience.com/testing-pyspark-dataframe-transformations-d3d16c798a84)
 
 
 
