@@ -62,7 +62,7 @@
 
 [Creating a PySpark project with pytest, pyenv, and egg files](https://mrpowers.medium.com/creating-a-pyspark-project-with-pytest-pyenv-and-egg-files-d2709eb1604c)
 
- [FAQs](https://aws.amazon.com/fr/glue/faqs/)Les cibles actuellement prises en charge sont Amazon Redshift, Amazon S3 et Amazon OpenSearch Service (successeur d'Amazon Elasticsearch Service). Amazon Aurora, Amazon RDS et Amazon DynamoDB seront prochainement pris en charge.
+ [FAQs](https://aws.amazon.com/fr/glue/faqs/)  Les cibles pour Glue Elastic Views actuellement prises en charge sont Amazon Redshift, Amazon S3 et Amazon OpenSearch Service (successeur d'Amazon Elasticsearch Service). Amazon Aurora, Amazon RDS et Amazon DynamoDB seront prochainement pris en charge.
 
 
 
