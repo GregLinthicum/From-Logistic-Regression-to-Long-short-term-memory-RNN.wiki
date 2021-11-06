@@ -90,6 +90,8 @@
 
 [MySQL to DynamoDB](https://aws.amazon.com/fr/blogs/big-data/near-zero-downtime-migration-from-mysql-to-dynamodb/)
 
+[DynamoDB to DynaamoDB](https://docs.aws.amazon.com/fr_fr/prescriptive-guidance/latest/dynamodb-full-table-copy-options/src-sink.html)
+
 [Relating AWS Schema Conversion Tool to AWS Glue ETL](https://docs.aws.amazon.com/fr_fr/SchemaConversionTool/latest/userguide/CHAP-converting-aws-glue.html) Actuellement, seules les conversions Oracle ETL, Microsoft SSIS et Teradata BTEQ vers AWS Glue sont pris en charge.
 
 ## Recent
