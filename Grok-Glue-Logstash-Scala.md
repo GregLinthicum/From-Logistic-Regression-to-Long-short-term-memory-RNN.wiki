@@ -62,6 +62,12 @@
 
 [Creating a PySpark project with pytest, pyenv, and egg files](https://mrpowers.medium.com/creating-a-pyspark-project-with-pytest-pyenv-and-egg-files-d2709eb1604c)
 
+ [FAQs](https://aws.amazon.com/fr/glue/faqs/)Les cibles actuellement prises en charge sont Amazon Redshift, Amazon S3 et Amazon OpenSearch Service (successeur d'Amazon Elasticsearch Service). Amazon Aurora, Amazon RDS et Amazon DynamoDB seront prochainement pris en charge.
+
+
+
+
+
 ## Streaming
 
 [« connectionType » : « dynamodb » comme collecteur](https://docs.aws.amazon.com/fr_fr/glue/latest/dg/aws-glue-programming-etl-connect.html#aws-glue-programming-etl-connect-dynamodb) [Migrating to DynamoDB using Parquet and Glue](https://dev.to/lukaszbudnik/migrating-to-dynamodb-using-parquet-and-glue-21h9)
