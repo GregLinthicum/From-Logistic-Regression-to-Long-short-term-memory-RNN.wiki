@@ -104,6 +104,9 @@
 [Evaluation of Fault Finding Ability of Assertions](https://www.cs.colostate.edu/etl/papers/Thesis.pdf)
 [[https://github.com/GregLinthicum/Attachments/blob/main/ETL%20Standard%20Functional%20Analysis.PNG]]
 
+[SQL-Based ETL with Apache Spark on Amazon EKS Implementation Guide](https://docs.aws.amazon.com/fr_fr/solutions/latest/sql-based-etl-with-apache-spark-on-amazon-eks/sql-based-etl-with-apache-spark-on-amazon-eks.pdf)
+
+
 
 ## Recent
 
