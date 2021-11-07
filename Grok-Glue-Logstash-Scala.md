@@ -101,6 +101,10 @@
 
 [Relating AWS Schema Conversion Tool to AWS Glue ETL](https://docs.aws.amazon.com/fr_fr/SchemaConversionTool/latest/userguide/CHAP-converting-aws-glue.html) Actuellement, seules les conversions Oracle ETL, Microsoft SSIS et Teradata BTEQ vers AWS Glue sont pris en charge.
 
+[Evaluation of Fault Finding Ability of Assertions](https://www.cs.colostate.edu/etl/papers/Thesis.pdf)
+[[https://github.com/GregLinthicum/Attachments/blob/main/ETL%20Standard%20Functional%20Analysis.PNG]]
+
+
 ## Recent
 
 [ReInvent 2020: Glue Studio, Partition Indexes, Custom Connectors, DataBrew, Schema Registry](https://www.youtube.com/watch?v=pT5lAYTCYJ4)
