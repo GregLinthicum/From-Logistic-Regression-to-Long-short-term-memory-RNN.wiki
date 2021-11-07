@@ -86,6 +86,8 @@
 
 [PySpark write/read to JSON file](https://towardsdatascience.com/spark-essentials-how-to-read-and-write-data-with-pyspark-5c45e29227cd)
 
+[Glue Jupyter](https://www.youtube.com/watch?v=vT9vu3NMsk4) [Glue Jupyter](https://www.youtube.com/watch?v=_C8kWso4ne4) [Glue Jupyter](https://aws-dojo.com/workshoplists/workshoplist8/)
+
 
 ## ETL
 
