@@ -62,6 +62,8 @@ Use CloudFormation to deploy Elastic Beanstalk along with the other resources if
 
 [Use CodePipeline to deploy to CloudFormatiom](https://www.youtube.com/watch?v=9RENcc8PZTk) [Chandra Shettigar](https://www.youtube.com/watch?v=8J0g_xWUzV0).. [Fargate Using CloudFormation](https://www.youtube.com/watch?v=Gr2yTSsVSqg)
 
+[AutoScalingReplacingUpdate](https://docs.aws.amazon.com/fr_fr/AWSCloudFormation/latest/UserGuide/aws-attribute-updatepolicy.html#cfn-attributes-updatepolicy-replacingupdate) - Cette stratégie vous permet de spécifier si AWS CloudFormation remplace un groupe Auto Scaling par un nouveau groupe, ou s'il remplace uniquement les instances du groupe Auto Scaling.
+
 ## Elastic Beanstalk
 
 The two settings choices are complementary, although there is some overlap between env.yaml and .ebextentions.
