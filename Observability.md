@@ -12,10 +12,10 @@ AWS:
 2. Then you must attach that policy to ecsInstanceRole. 
 3. Then, you install the CloudWatch agent on your container instances. 
 
---    3. a. On the Fargate launch type, you view the logs from your containers. 
+      3. a. On the Fargate launch type, you view the logs from your containers. 
 
---    3. b. On the EC2 launch type, you get different logs from your containers in one convenient location. 
+      3. b. On the EC2 launch type, you get different logs from your containers in one convenient location. 
 
---    3. b. 1. If you are not using the Amazon ECS-optimized AMI, you will have to edit the /etc/ecs/ecs.config file and add ECS_AVAILABLE_LOGGING_DRIVERS=["json-file","awslogs"] to specify that the awslogs logging driver is available on the container instance.
+      3. b. 1. If you are not using the Amazon ECS-optimized AMI, you will have to edit the /etc/ecs/ecs.config file and add ECS_AVAILABLE_LOGGING_DRIVERS=["json-file","awslogs"] to specify that the awslogs logging driver is available on the container instance.
 
 
