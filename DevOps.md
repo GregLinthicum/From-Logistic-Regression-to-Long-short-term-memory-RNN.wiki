@@ -135,4 +135,12 @@ When you create a policy, AWS validates, processes, and transforms the policy be
 [Desktop Docker replacement] (https://rancher.com/why-rancher)
 Rancher lets you streamline cluster deployment on bare metal, private clouds, public clouds or vSphere and secure them using global security policies. Use Helm or our App Catalog to deploy and manage applications across any or all these environments, ensuring multi-cluster consistency with a single deployment.  Use nerdctl commit to create a new container image & tag. [Nerdctl](https://itnext.io/rancher-desktop-and-nerdctl-for-local-k8s-dev-d1348629932a). 
 
+AWS offers three containerization tools: ECS, EKS, and Fargate. EKS and Fargate were launched at Re:Invent 2017, while ECS predates the field — EKS, Fargate, and even Kubenertes. ECS is first and foremost a stable container orchestration platform, built on EC2, Elastic Compute Cloud.
+Although the trio of AWS services covers many use cases, there’s always the option of running your own orchestrator such as Kubernetes, Mesos, or Docker Swarm on AWS. This approach requires more knowledge, but provides more flexibility and control. It’s better to use a tool that automates installation and common tasks. Kops, Kubespray & kubeadm are among the better options for self-managed Kubernetes clusters on AWS.
+ECS also integrates with X-Ray for request tracing—useful for distributed systems.
+
+[EKS uses a custom Kubernetes Container Network Interface (CNI) to work with AWS VPCs. It uses IAM for RBAC between containers in the cluster.](https://www.alcide.io/top-containerization-tools-for-aws-deployment/)
+
+
+## gossip
 Salesforce officially owns Slack (July 2021). Microsoft Teams was born as a competitor to Slack.
