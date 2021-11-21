@@ -56,7 +56,7 @@ Custom recipes execute in the order that you enter them in the console. An alter
 
 IT teams can integrate [CloudFormation with OpsWorks](https://searchaws.techtarget.com/tip/When-to-use-AWS-OpsWorks-vs-CloudFormation-or-Elastic-Beanstalk) to configure newly deployed EC2 instances with Chef or Puppet, rather than simple shell scripting. In this deployment model, use CloudFormation to deploy all of the AWS resources for your application, and use [OpsWorks](https://www.youtube.com/watch?v=cj_LoG6C2xk) to do the detailed configuration of the operating systems and infrastructure. Changes are deployed in the same manner -- CloudFormation for AWS resource changes, and OpsWorks for the operating system and application changes. 
 
-[Ohai](https://docs.chef.io/ohai/) [Chef Infra](https://docs.chef.io/chef_overview/) [Chef InSpec and AWS Security Hub](https://aws.amazon.com/blogs/security/continuous-compliance-monitoring-with-chef-inspec-and-aws-security-hub/)
+[Ohai](https://docs.chef.io/ohai/), [Chef Infra](https://docs.chef.io/chef_overview/), [Chef InSpec and AWS Security Hub](https://aws.amazon.com/blogs/security/continuous-compliance-monitoring-with-chef-inspec-and-aws-security-hub/)
 
 ### When to use CloudFormation with Elastic Beanstalk
 
@@ -92,7 +92,6 @@ Application Load Balancer supports up to 5 target groups per listener's rules, e
 ## Step Functions
 
 [AWS Step Functions got better price](https://hackernoon.com/is-there-an-affordable-alternative-to-step-functions-zb1q33gw)
-
 
 
 ## EC2
