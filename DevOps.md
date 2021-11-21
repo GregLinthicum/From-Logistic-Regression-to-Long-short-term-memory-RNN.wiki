@@ -58,6 +58,9 @@ IT teams can integrate [CloudFormation with OpsWorks](https://searchaws.techtarg
 
 [Ohai](https://docs.chef.io/ohai/), [Chef Infra](https://docs.chef.io/chef_overview/), [Chef InSpec and AWS Security Hub](https://aws.amazon.com/blogs/security/continuous-compliance-monitoring-with-chef-inspec-and-aws-security-hub/)
 
+[Puppet](https://puppet.com/docs/continuous-delivery/4.x/key_concepts.html)
+
+
 ### When to use CloudFormation with Elastic Beanstalk
 
 Use CloudFormation to deploy Elastic Beanstalk along with the other resources if other resources include Database or other Storage Services.
