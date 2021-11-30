@@ -147,5 +147,10 @@ ECS also integrates with X-Ray for request tracing—useful for distributed syst
 
 [Orchestration Tools: ContainerOrchestrationTools: Kubernetes, OpenShift, Nomad, Docker Swarm, Docker Compose, MiniKube, Marathon, Cloudify, Rancher, Containership, AZK, GKE, AKS, AWS EKS](https://geekflare.com/container-orchestration-software/)
 
+
+## Doccker
+
+[Docker vs VM](https://stackoverflow.com/questions/16047306/how-is-docker-different-from-a-virtual-machine)
+
 ## gossip
 Salesforce officially owns Slack (July 2021). Microsoft Teams was born as a competitor to Slack.
