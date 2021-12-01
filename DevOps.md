@@ -99,9 +99,9 @@ Application Load Balancer supports up to 5 target groups per listener's rules, e
 
 ## EC2
 
-[Lifecycle Hooks](https://www.youtube.com/watch?v=gr1b4siPdbg)
+[Lifecycle Hooks](https://www.youtube.com/watch?v=gr1b4siPdbg) [Moving AMI to another region](https://www.youtube.com/watch?v=JT_H_2arJek)
 
-[OldestLaunchConfiguration  (Jayendra Patil)](https://jayendrapatil.com/tag/oldestlaunchconfiguration/) [[https://jayendrapatil.com/wp-content/uploads/2016/03/AWS-Auto-Scaling-v2-2048x1521.png]]
+[OldestLaunchConfiguration  (Jayendra Patil)](https://jayendrapatil.com/tag/oldestlaunchconfiguration/) [[https://jayendrapatil.com/wp-content/uploads/2016/03/AWS-Auto-Scaling-v2-2048x1521.png]] 
 
 ## Policies, Permissions
 
@@ -146,9 +146,6 @@ ECS also integrates with X-Ray for request tracing—useful for distributed syst
 [EKS uses a custom Kubernetes Container Network Interface (CNI) to work with AWS VPCs. It uses IAM for RBAC between containers in the cluster.](https://www.alcide.io/top-containerization-tools-for-aws-deployment/)
 
 [Orchestration Tools: ContainerOrchestrationTools: Kubernetes, OpenShift, Nomad, Docker Swarm, Docker Compose, MiniKube, Marathon, Cloudify, Rancher, Containership, AZK, GKE, AKS, AWS EKS](https://geekflare.com/container-orchestration-software/)
-
-
-## Doccker
 
 [Docker vs VM](https://stackoverflow.com/questions/16047306/how-is-docker-different-from-a-virtual-machine)
 
