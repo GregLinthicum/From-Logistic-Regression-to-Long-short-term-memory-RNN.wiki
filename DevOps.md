@@ -1,4 +1,4 @@
-[AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+[AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) [Describe instance](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html)
 
 
 
