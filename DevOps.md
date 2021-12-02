@@ -2,7 +2,7 @@
 
 aws ec2 describe-instances --instance-ids i-1234567890abcdef0
 
-[wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb](https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb)
+[wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb](https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb) sudo apt install ./google-chrome-stable_current_amd64.deb
 
 
 ## CD/CI
