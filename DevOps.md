@@ -2,7 +2,7 @@
 
 aws ec2 describe-instances --instance-ids i-1234567890abcdef0
 
-
+[wget Chrome](wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb)
 
 
 ## CD/CI
