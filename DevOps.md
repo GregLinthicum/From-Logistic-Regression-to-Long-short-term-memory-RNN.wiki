@@ -1,4 +1,4 @@
-[AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) [Describe instance](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html)
+[AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html), [Describe instance](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html), [ Add Internet Gateway](https://docs.axway.com/bundle/SecureTransport_54_on_AWS_InstallationGuide_allOS_en_HTML5/page/Content/AWS/securitygroups/st_gateway_subnet_routing.htm)
 
 aws ec2 describe-instances --instance-ids i-1234567890abcdef0
 
