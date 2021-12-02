@@ -1,5 +1,7 @@
 [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) [Describe instance](https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html)
 
+aws ec2 describe-instances --instance-ids i-1234567890abcdef0
+
 
 
 
