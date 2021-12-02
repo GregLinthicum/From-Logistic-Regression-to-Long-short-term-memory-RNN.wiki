@@ -1,3 +1,8 @@
+[AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+
+
+
+
 ## CD/CI
 
 [CDK (1.90.1) with Typescript](https://youtu.be/I_ftyDeHffE?t=411), [CDK guide](https://docs.aws.amazon.com/cdk/latest/guide/awscdk.pdf#home), [API](https://docs.aws.amazon.com/cdk/api/latest/docs/aws-construct-library.html), [API 1.129.0](https://docs.aws.amazon.com/cdk/api/latest/docs/aws-s3-readme.html). There is no charge for using the AWS CDK.  [CDK Lambda](https://cdkworkshop.com/20-typescript/30-hello-cdk/200-lambda.html)
