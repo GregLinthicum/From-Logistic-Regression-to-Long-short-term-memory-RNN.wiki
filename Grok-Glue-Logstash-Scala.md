@@ -116,7 +116,6 @@
 
 [Desarrollo y pruebas locales de scripts de ETL mediante la biblioteca de ETL de AWS Glue](https://docs.aws.amazon.com/es_es/es_es/glue/latest/dg/aws-glue-programming-etl-libraries.html)
 
-pip3 install --upgrade \
-    boto3 \
-    pytz \
-    tzlocal
+pip3 install --upgrade boto3 pytz  tzlocal
+
+pip show boto3
