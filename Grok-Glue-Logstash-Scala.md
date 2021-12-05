@@ -119,3 +119,8 @@
 pip3 install --upgrade boto3 pytz  tzlocal
 
 pip show boto3
+
+PS C:\Users\Greg> gh repo clone awslabs/aws-glue-libs
+fatal: destination path 'aws-glue-libs' already exists and is not an empty directory.
+exit status 128
+PS C:\Users\Greg>
