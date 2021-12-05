@@ -111,3 +111,5 @@
 ## Recent
 
 [ReInvent 2020: Glue Studio, Partition Indexes, Custom Connectors, DataBrew, Schema Registry](https://www.youtube.com/watch?v=pT5lAYTCYJ4)
+
+[AWSLabs - Glue on Ubuntu](https://github.com/awslabs/aws-glue-libs)
