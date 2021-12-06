@@ -150,4 +150,5 @@ Remember to run `glue-setup.sh` from `aws-glue-libs\bin` as a last step of [Sett
 
 
 where the content of `glue-setup.sh` is here https://github.com/awslabs/aws-glue-libs/blob/master/bin/glue-setup.sh
+and rub from git bash is >$ bash glue-setup.sh
 
