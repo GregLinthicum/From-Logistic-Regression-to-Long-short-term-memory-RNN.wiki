@@ -123,4 +123,25 @@ pip show boto3
 PS C:\Users\Greg> gh repo clone awslabs/aws-glue-libs
 fatal: destination path 'aws-glue-libs' already exists and is not an empty directory.
 exit status 128
-PS C:\Users\Greg>
+================
+
+
+
+I installed each prerequisites and still getting No module named 'awsglue' error.
+
+    AWS Glue version 3.0,
+    Apache Maven from the following location: https://aws-glue-etl-artifacts.s3.amazonaws.com/glue-common/apache-maven-3.6.0-bin.tar.gz
+    AWS Glue version 3.0: https://aws-glue-etl-artifacts.s3.amazonaws.com/glue-3.0/spark-3.1.1-amzn-0-bin-3.2.1-amzn-3.tgz
+    SPARK_HOME is setup
+    ran glue-setup.sh from \\wsl$\Ubuntu-20.04\home\my_user\aws_ds\glue_libs\aws-glue-libs\bin
+
+Please help on debbuging this as I don't know where to start else.
+marcin2x4 wrote this answer on 2021-10-23
+
+Working solution:
+
+- Make sure your Glue script is ran in the aws-glue-libs folder
+- Sync jar files between `jarsv1` in `aws-glue-libs` and `jars` in `your_spark_folder` (`quava` jar may have two versions, leave latest one)
+re:
+et Spark on WSL2: https://phoenixnap.com/kb/install-spark-on-ubuntu
+Remember to run `glue-setup.sh` from `aws-glue-libs\bin` as a last step of [Setting up Glue locally](https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-libraries.html?fbclid=IwAR1W7HHsqlHUIg_Ic-SfV1IdnxaIllR2yTQOb5DS8zzdMXffYnB1PWCMRMA#develop-local-python)
