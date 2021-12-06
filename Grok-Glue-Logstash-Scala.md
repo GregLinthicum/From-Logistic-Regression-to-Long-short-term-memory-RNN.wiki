@@ -127,6 +127,8 @@ exit status 128
 
 ================
 
+https://issueexplorer.com/issue/awslabs/aws-glue-libs/100
+
 I installed each prerequisites and still getting No module named 'awsglue' error.
 
     AWS Glue version 3.0,
