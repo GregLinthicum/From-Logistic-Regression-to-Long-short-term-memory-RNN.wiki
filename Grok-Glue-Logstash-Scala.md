@@ -123,9 +123,9 @@ pip show boto3
 PS C:\Users\Greg> gh repo clone awslabs/aws-glue-libs
 fatal: destination path 'aws-glue-libs' already exists and is not an empty directory.
 exit status 128
+
+
 ================
-
-
 
 I installed each prerequisites and still getting No module named 'awsglue' error.
 
@@ -145,3 +145,7 @@ Working solution:
 re:
 et Spark on WSL2: https://phoenixnap.com/kb/install-spark-on-ubuntu
 Remember to run `glue-setup.sh` from `aws-glue-libs\bin` as a last step of [Setting up Glue locally](https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-libraries.html?fbclid=IwAR1W7HHsqlHUIg_Ic-SfV1IdnxaIllR2yTQOb5DS8zzdMXffYnB1PWCMRMA#develop-local-python)
+
+
+where the content of `glue-setup.sh` is here https://github.com/awslabs/aws-glue-libs/blob/master/bin/glue-setup.sh
+
