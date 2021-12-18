@@ -155,7 +155,8 @@ and rub from git bash is >$ bash glue-setup.sh
 ================
 Glue in Docker (once again ) https://www.youtube.com/watch?v=2-zOXnSDdZ0
 
-===========================================
+===================  [EC2 policy to access S3](https://docs.aws.amazon.com/glue/latest/dg/glue-dg.pdf)    ========================
+
 {
  "Version": "2012-10-17",
  "Statement": [
@@ -250,3 +251,4 @@ Glue in Docker (once again ) https://www.youtube.com/watch?v=2-zOXnSDdZ0
  ]
 }
 
+=========================================
