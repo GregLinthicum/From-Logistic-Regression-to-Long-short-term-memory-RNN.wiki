@@ -155,7 +155,7 @@ and rub from git bash is >$ bash glue-setup.sh
 ================
 Glue in Docker (once again ) https://www.youtube.com/watch?v=2-zOXnSDdZ0
 
-===================  [EC2 policy to access S3](https://docs.aws.amazon.com/glue/latest/dg/glue-dg.pdf)    ========================
+===================  [Policy for AWS Glue to access S3](https://docs.aws.amazon.com/glue/latest/dg/glue-dg.pdf)    ========================
 
 {
  "Version": "2012-10-17",
@@ -251,4 +251,29 @@ Glue in Docker (once again ) https://www.youtube.com/watch?v=2-zOXnSDdZ0
  ]
 }
 
-=========================================
+===================  IAM Role for AWS Glue   ======================
+
+{
+ "Version":"2012-10-17",
+ "Statement":[
+ {
+ "Effect":"Allow",
+16
+AWS Glue Developer Guide
+Step 3: Attach a Policy to IAM Users That Access AWS Glue
+ "Action":[
+ "kms:Decrypt"
+ ],
+ "Resource":[
+ "arn:aws:kms:*:account-id-without-hyphens:key/key-id"
+ ]
+ }
+ ]
+}
+
+=====================================================
+
+
+
+
+
