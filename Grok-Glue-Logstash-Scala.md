@@ -253,6 +253,19 @@ Glue in Docker (once again ) https://www.youtube.com/watch?v=2-zOXnSDdZ0
 
 ===================  IAM Role for AWS Glue   ======================
 
+To create an IAM role for AWS Glue
+1. Sign in to the AWS Management Console and open the IAM console at https://
+console.aws.amazon.com/iam/.
+2. In the left navigation pane, choose Roles.
+3. Choose Create role.
+4. For role type, choose AWS Service, find and choose Glue, and choose Next: Permissions.
+5. On the Attach permissions policy page, choose the policies that contain the required permissions;
+for example, the AWS managed policy AWSGlueServiceRole for general AWS Glue permissions
+and the AWS managed policy AmazonS3FullAccess for access to Amazon S3 resources. Then choose
+Next: Review.
+
+
+=========================================================================================
 {
  "Version":"2012-10-17",
  "Statement":[
