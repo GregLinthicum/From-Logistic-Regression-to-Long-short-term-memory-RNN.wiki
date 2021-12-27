@@ -52,7 +52,7 @@ https://medium.com/spritle-software/mounting-an-s3-bucket-using-fuse-1c1d3cc594c
 
 --------------------------------------------
 
-https://s3fs.readthedocs.io/en/latest/install.html
+https://s3fs.readthedocs.io/en/latest/install.html     https://github.com/fsspec/s3fs
 
 >>> import s3fs
 
