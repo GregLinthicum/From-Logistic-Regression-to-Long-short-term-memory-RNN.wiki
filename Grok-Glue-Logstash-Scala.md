@@ -52,6 +52,20 @@ https://medium.com/spritle-software/mounting-an-s3-bucket-using-fuse-1c1d3cc594c
 
 --------------------------------------------
 
+https://s3fs.readthedocs.io/en/latest/install.html
+
+>>> import s3fs
+
+>>> fs = s3fs.S3FileSystem(anon=True)
+
+>>> fs.ls('my-bucket')
+
+>>> with fs.open('my-bucket/my-file.txt', 'rb') as f:
+             print(f.read())
+b'Hello, world'
+
+---------------------------------------------------
+
 
 ## BDD & TDD
 
