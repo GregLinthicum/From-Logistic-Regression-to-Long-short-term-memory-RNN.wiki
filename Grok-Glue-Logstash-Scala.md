@@ -45,7 +45,9 @@ You can use S3 console instead
 
 Debian 9 and Ubuntu 16.04 or newer:
 
-sudo apt install s3fs
+[sudo apt install s3fs](https://github.com/s3fs-fuse/s3fs-fuse)
+
+
 
 
 --------------------------------------------
