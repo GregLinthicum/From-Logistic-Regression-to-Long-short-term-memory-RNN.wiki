@@ -25,6 +25,10 @@ aws s3 cp requirements.txt s3://YOUR_S3_BUCKET_NAME/requirements.txt
 
 You can use S3 console instead
 
+--------------------------------
+get current directory.  os.getcwd()
+
+
 
 
 ## BDD & TDD
