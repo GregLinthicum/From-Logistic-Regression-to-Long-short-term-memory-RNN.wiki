@@ -1,3 +1,11 @@
+## Accessing Python Packages from AWS Glue
+
+[Wheel on Web](https://aws.amazon.com/blogs/big-data/building-python-modules-from-a-wheel-for-spark-etl-workloads-using-aws-glue-2-0/)
+
+[]()
+
+
+
 ## BDD & TDD
 
 [Testing data products: BDD for data engineers](https://www.mikulskibartosz.name/bdd-for-data-engineers/)
