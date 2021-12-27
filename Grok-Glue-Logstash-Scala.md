@@ -47,7 +47,7 @@ Debian 9 and Ubuntu 16.04 or newer:
 
 [sudo apt install s3fs](https://github.com/s3fs-fuse/s3fs-fuse)
 
-
+https://medium.com/spritle-software/mounting-an-s3-bucket-using-fuse-1c1d3cc594c4
 
 
 --------------------------------------------
