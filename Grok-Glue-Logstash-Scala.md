@@ -1,3 +1,8 @@
+## Using Python in Lambda (layer)
+
+[Create an AWS Lambda Layer for Python Runtime](https://aws.plainenglish.io/creating-aws-lambda-layer-for-python-runtime-1d1bc6c5148d)
+
+
 ## Accessing Python Packages from AWS Glue
 
 [Wheel on Web](https://aws.amazon.com/blogs/big-data/building-python-modules-from-a-wheel-for-spark-etl-workloads-using-aws-glue-2-0/)
