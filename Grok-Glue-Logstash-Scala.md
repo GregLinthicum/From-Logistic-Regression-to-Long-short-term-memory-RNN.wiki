@@ -19,6 +19,14 @@
 [using INDEX.html](https://stackoverflow.com/questions/36022867/if-we-want-use-s3-to-host-python-packages-how-can-we-tell-pip-where-to-find-the)
 pip install awesomepy rattlesnake==0.1.1 --extra-index-url=<s3 Endpoint> --trusted-host=<s3 Endpoint without http>
 
+The following command uploads a requirements.txt file to an Amazon S3 bucket.
+
+aws s3 cp requirements.txt s3://YOUR_S3_BUCKET_NAME/requirements.txt
+
+You can use S3 console instead
+
+
+
 ## BDD & TDD
 
 [Testing data products: BDD for data engineers](https://www.mikulskibartosz.name/bdd-for-data-engineers/)
