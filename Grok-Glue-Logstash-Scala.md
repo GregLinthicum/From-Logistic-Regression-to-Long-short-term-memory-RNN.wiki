@@ -28,6 +28,17 @@ You can use S3 console instead
 --------------------------------
 get current directory.  os.getcwd()
 
+>>> import os.path
+
+>>> file1 = open("PythonWrittenName.txt", "w")
+
+>>> toFile = raw_input("Write what you want into the field")
+
+>>> file1.write("content to be written by Python")
+
+>>> file1.close()
+
+>>> ^Z
 
 
 
