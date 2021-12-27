@@ -41,6 +41,14 @@ You can use S3 console instead
 
 >>> ^Z
 
+--------------------------------------------------
+
+Debian 9 and Ubuntu 16.04 or newer:
+
+sudo apt install s3fs
+
+
+--------------------------------------------
 
 
 ## BDD & TDD
