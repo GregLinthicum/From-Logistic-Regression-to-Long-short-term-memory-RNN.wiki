@@ -1,3 +1,9 @@
+## CLI AWS Glue
+
+https://docs.anaconda.com/anaconda-scale/howto/spark-basic/
+
+aws glue start-job-run --job-name my-job   
+
 ## Using Python in Lambda (layer)
 
 [Create an AWS Lambda Layer for Python Runtime](https://aws.plainenglish.io/creating-aws-lambda-layer-for-python-runtime-1d1bc6c5148d)
