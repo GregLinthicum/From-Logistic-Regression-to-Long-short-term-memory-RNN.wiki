@@ -1,2 +1,2 @@
 
-[Contract testing with Pact, Pact Broker and ChatGPT ( OpenAI ).pdf](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Screenshot-security)
+[Contract testing with Pact, Pact Broker and ChatGPT ( OpenAI ).pdf](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Contract%20testing%20with%20Pact%2C%20Pact%20Broker%20and%20ChatGPT-%20Greg.pdf)
