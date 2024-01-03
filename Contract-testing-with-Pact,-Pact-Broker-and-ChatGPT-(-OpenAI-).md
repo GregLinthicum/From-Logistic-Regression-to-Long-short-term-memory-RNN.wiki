@@ -1,7 +1,7 @@
 
-[Contract testing with Pact, Pact Broker and ChatGPT ( OpenAI ).pdf](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Contract%20testing%20with%20Pact%2C%20Pact%20Broker%20and%20ChatGPT-%20Greg.pdf)
+[Contract testing with Pact, Pact Broker and ChatGPT ( OpenAI ).pdf part #1](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Contract%20testing%20with%20Pact%2C%20Pact%20Broker%20and%20ChatGPT-%20Greg.pdf)
 
-[Contract testing with Pact, Pact Broker and ChatGPT ( OpenAI ).pdf](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Contract%20testing%20with%20Pact%2C%20Pact%20Broker%20and%20ChatGPT-%20Greg.pdf)
+[Contract testing with Pact, Pact Broker and ChatGPT ( OpenAI ).pdf part #2](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Client%20Driven%20Contract%20Testing%20with%20Pact%20Broker%20-%20Greg%20p.2.pdf)
 
 [CODE: ChatGPT_generated_Masker_customised004.py](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/ChatGPT_generated_Masker_customised004.py)
 
