@@ -2,7 +2,7 @@
 Before you dive:
 
 Remember:
-As a general rule, creating the contract by hand - that is, manually crafting a JSON document according to the pact specification - is an anti-pattern in Pact.
+**As a general rule, creating the contract by hand - that is, manually crafting a JSON document according to the pact specification - is an anti-pattern in Pact.**
 
 Meaning, you really need to rely on writing Test Cases in Pact and letting Pact issue automatically generated JSON file.
 Otherwise you expose your work to end up as a deprecated version of JSON Pact, that requires manual corrections upon every version change.
