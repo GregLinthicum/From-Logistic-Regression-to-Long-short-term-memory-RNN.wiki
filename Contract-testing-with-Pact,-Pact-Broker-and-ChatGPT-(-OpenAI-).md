@@ -1,4 +1,10 @@
 
+Before you dive:
+
+Remember:
+As a general rule, creating the contract by hand - that is, manually crafting a JSON document according to the pact specification - is an anti-pattern in Pact.
+
+
 [Contract testing with Pact, Pact Broker and ChatGPT ( OpenAI ).pdf part #1](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Contract%20testing%20with%20Pact%2C%20Pact%20Broker%20and%20ChatGPT-%20Greg.pdf)
 
 [Contract testing with Pact, Pact Broker and ChatGPT ( OpenAI ).pdf part #2](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Client%20Driven%20Contract%20Testing%20with%20Pact%20Broker%20-%20Greg%20p.2.pdf)
