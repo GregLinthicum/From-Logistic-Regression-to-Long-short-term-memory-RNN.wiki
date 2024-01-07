@@ -22,12 +22,45 @@ Otherwise you expose your work to end up as a deprecated version of JSON Pact, t
 
 
 ## IntelliJ ( 2024-01 )
-make sure that you have Windows 10 Pro ( might cost you $100 to upgrade from Home) , or Windows 11.
+Make sure that you have Windows 10 Pro ( might cost you $100 to upgrade from Home) , or Windows 11.
 
 1. Download **Community** version of IDEA [IntelliJ IDEA](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC), install it.
 
 2. Download Desktop Docker [](https://docs.docker.com/desktop/install/windows-install/)
 
-3. From DOS CMD, or from PowerShell run netstat to get initial idea about ports used already
+3. From DOS CMD, or from PowerShell run 'netstat' to get initial idea about ports used already
 
 4. In windows search type Docker. This will start a docker. Takes a minute or so.
+
+5. From DOS CMD, or from PowerShell run 'docker version'.  Expect something like the output below:
+
+`PS C:\Users\Greg> docker version`
+`Client:`
+ `Cloud integration: v1.0.35+desktop.5`
+ `Version:           24.0.7`
+ `API version:       1.43`
+ `Go version:        go1.20.10`
+ `Git commit:        afdd53b`
+ `Built:             Thu Oct 26 09:08:44 2023`
+ `OS/Arch:           windows/amd64`
+ `Context:           default`
+
+`Server: Docker Desktop 4.26.1 (131620)`
+ `Engine:`
+  `Version:          24.0.7`
+  `API version:      1.43 (minimum version 1.12)`
+  `Go version:       go1.20.10`
+  `Git commit:       311b9ff`
+  `Built:            Thu Oct 26 09:08:02 2023`
+  `OS/Arch:          linux/amd64`
+  `Experimental:     false`
+ `containerd:`
+  `Version:          1.6.25`
+  `GitCommit:        d8f198a4ed8892c764191ef7b3b06d8a2eeb5c7f`
+ `runc:`
+  `Version:          1.1.10`
+  `GitCommit:        v1.1.10-0-g18a0cb0`
+ `docker-init:`
+  `Version:          0.19.0`
+  `GitCommit:        de40ad0`
+`PS C:\Users\Greg>`
