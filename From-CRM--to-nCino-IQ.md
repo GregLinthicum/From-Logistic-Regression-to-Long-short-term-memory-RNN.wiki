@@ -22,3 +22,7 @@ References:
 [ncino-iq](https://www.ncino.com/solutions/ncino-iq) see above
 
 [Backbase](https://www.backbase.com/) Provides digital banking solutions and omnichannel banking platforms to financial institutions such as banks and credit unions. Known for paying attention to User Experience (UX) Design.
+
+[Blend](https://blend.com/) Digital Mortgage Origination. Blend emphasizes user-friendly interfaces and experiences for both borrowers and lenders.
+
+
