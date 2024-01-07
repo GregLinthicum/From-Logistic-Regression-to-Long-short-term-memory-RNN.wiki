@@ -25,4 +25,4 @@ References:
 
 [Blend](https://blend.com/) Digital Mortgage Origination. Blend emphasizes user-friendly interfaces and experiences for both borrowers and lenders.
 
-
+[Kuliza](https://kuliza.com/)  Kuliza has executed more than 120 digital transformation projects for global startups and industry-leading global enterprises. Their flagship lending product, Finvolv, is a fully-configurable, API-rich lending platform that helps financial enterprises and banks launch new products faster. Finvolv enhances end-to-end Loan Management solutions for financial enterprises - banks and fintechs, across a range of loan products like: Home Loan, Auto Loan, Microfinance, P2P Loan, MSME Loan.
