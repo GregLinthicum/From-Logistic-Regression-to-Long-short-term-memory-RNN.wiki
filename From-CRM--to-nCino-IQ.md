@@ -8,4 +8,4 @@ Digital lending engagement platform providers, including nCino, Backbase, Blend,
 
 Digital lending processing platform providers, like Black Knight, EdgeVerve Systems, ICE Mortgage Technology, Oracle, and Sopra Banking Software, primarily offer applications and solutions supporting various lending processes. They specialize in providing software that aids in the facilitation and management of lending operations.
 
-**nCino** is a spinoff from **Salesforce** **CRM** that originally focused on the loan origination flow. However, did not stop on its original idea, sold so far to over 1700 users, but joined forces with other players in it important market, such as 
+**nCino** is a spinoff from **Salesforce** **CRM** that originally focused on the loan origination flow. However, did not stop on its original idea, sold so far to over 1700 users, but joined forces with other players in it important market, such as [Zest AI](https://www.zest.ai/) to deliver enhanced loan underwriting capabilities that accelerate the attention to detail consuming step of underwriting.
