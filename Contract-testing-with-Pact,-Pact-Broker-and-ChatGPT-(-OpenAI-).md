@@ -68,3 +68,7 @@ PS C:\Users\Greg>
 6. Download the third party ready sample project from a [reputable source on GitHub](https://github.com/lovishpahwa/thoughtworks-geeknight-contract-testing.git)
 
 7. In CMD cd to where your project is.  run docker compose : >docker-compose -f docker-compose-pactbroker.yml up
+
+8. At this time you should be able to see the container in the Docker:
+
+
