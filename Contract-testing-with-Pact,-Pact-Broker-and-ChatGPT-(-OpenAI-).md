@@ -65,6 +65,6 @@ Server: Docker Desktop 4.26.1 (131620)
   GitCommit:        de40ad0
 PS C:\Users\Greg>
 
-6. Download the third party ready sample project [reputable source on GitHub](https://github.com/lovishpahwa/thoughtworks-geeknight-contract-testing.git)
+6. Download the third party ready sample project from a [reputable source on GitHub](https://github.com/lovishpahwa/thoughtworks-geeknight-contract-testing.git)
 
 7. In CMD cd to where your project is.  run docker compose : >docker-compose -f docker-compose-pactbroker.yml up
