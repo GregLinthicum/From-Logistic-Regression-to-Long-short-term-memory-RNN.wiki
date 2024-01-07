@@ -13,3 +13,6 @@ Digital lending processing platform providers, like Black Knight, EdgeVerve Syst
 
 
 [Greg](https://www.linkedin.com/in/gregbobrowski/)
+
+References:
+[Honeycomb podcast](https://insurtech.podbean.com/e/focusing-on-the-life-of-the-underwriter-and-making-it-better-via-technology-wadam-cherubini-cro-send/)
