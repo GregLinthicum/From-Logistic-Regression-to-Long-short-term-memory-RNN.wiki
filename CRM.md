@@ -1,0 +1,11 @@
+# Loan Originating Software
+
+The loan origination solution market, as analyzed by Forrester, is divided into three primary categories:
+
+Credit and fraud risk specialists, such as Experian and FICO, specialize in tools for managing and aggregating data. They excel in Know Your Customer (KYC) procedures and possess strong capabilities in identifying and preventing fraud.
+
+Digital lending engagement platform providers, including nCino, Backbase, Blend, IRESS, and Kuliza, prioritize creating user-friendly and intuitive experiences for both borrowers and brokers. Their focus lies in designing and delivering seamless interactions throughout the lending process.
+
+Digital lending processing platform providers, like Black Knight, EdgeVerve Systems, ICE Mortgage Technology, Oracle, and Sopra Banking Software, primarily offer applications and solutions supporting various lending processes. They specialize in providing software that aids in the facilitation and management of lending operations.
+
+nCino is a spinoff from Salesforce CRM that originally focused on the loan origination flow. However, did not stop on its original idea, sold so far to over 1700 users, but joined forces with 
