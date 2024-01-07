@@ -21,7 +21,7 @@ Otherwise you expose your work to end up as a deprecated version of JSON Pact, t
 [Remove-Duplicated-JSON.py](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Remove-Duplicated-JSON.py)
 
 
-## IntelliJ ( 2024-01 )
+## IntelliJ + Java + Pact Broker ( 2024-01 )
 Make sure that you have Windows 10 Pro ( might cost you $100 to upgrade from Home) , or Windows 11.
 
 1. Download **Community** version of IDEA [IntelliJ IDEA](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC), install it.
@@ -65,3 +65,6 @@ Server: Docker Desktop 4.26.1 (131620)
   GitCommit:        de40ad0
 PS C:\Users\Greg>
 
+6. Download the third party ready sample project [reputable source on GitHub](https://github.com/lovishpahwa/thoughtworks-geeknight-contract-testing.git)
+
+7. In CMD cd to where your project is.  run docker compose : >docker-compose -f docker-compose-pactbroker.yml up
