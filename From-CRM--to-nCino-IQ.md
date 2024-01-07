@@ -20,3 +20,5 @@ References:
 [IRESS](https://www.iress.com/) is used by more than 10,000 businesses and 500,000 users globally. Provides intelligent automation, data-driven insights, and industry benchmarks. Used for wealth management, financial advice, trading, and market data.
 
 [ncino-iq](https://www.ncino.com/solutions/ncino-iq) see above
+
+[Backbase](https://www.backbase.com/) Provides digital banking solutions and omnichannel banking platforms to financial institutions such as banks and credit unions. Known for paying attention to User Experience (UX) Design.
