@@ -21,7 +21,13 @@ Otherwise you expose your work to end up as a deprecated version of JSON Pact, t
 [Remove-Duplicated-JSON.py](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Remove-Duplicated-JSON.py)
 
 
-## InteliJ 
+## IntelliJ ( 2024-01 )
+make sure that you have Windows 10 Pro ( might cost you $100 to upgrade from Home) , or Windows 11.
 
-1. Download **Community** version of IDEA [IntelliJ IDEA](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC)
+1. Download **Community** version of IDEA [IntelliJ IDEA](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC), install it.
 
+2. Download Desktop Docker [](https://docs.docker.com/desktop/install/windows-install/)
+
+3. From DOS CMD, or from PowerShell run netstat to get initial idea about ports used already
+
+4. In windows search type Docker. This will start a docker. Takes a minute or so.
