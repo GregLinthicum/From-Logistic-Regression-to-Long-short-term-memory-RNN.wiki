@@ -70,5 +70,6 @@ PS C:\Users\Greg>
 7. In CMD cd to where your project is.  run docker compose : >docker-compose -f docker-compose-pactbroker.yml up
 
 8. At this time you should be able to see the container in the Docker:
+   ![ThoughtWorks Container is UP](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/ThoughtWorks%20Container%20is%20running.JPG)
 
 
