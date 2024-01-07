@@ -29,3 +29,10 @@ References:
 
 
 [Gartner: NetOxygen LOS; Loan IQ; Finflux; FinnOne Neo Corporate Lending; LoanCatcher; LendingPad](https://www.gartner.com/reviews/market/commercial-loan-origination-solutions/vendor/m2p-finflux/product/finflux)
+
+[Salesforce OmniStudio](https://www.apexhours.com/introduction-to-salesforce-omnistudio/#h-salesforce-omnistudio-video)
+
+[Salesforce Rules Engine](https://help.salesforce.com/s/articleView?id=sf.business_rules_engine.htm&type=5)
+
+[Salesforce study guides](https://trailhead.salesforce.com/search/learning?keywords=study+guide)
+
