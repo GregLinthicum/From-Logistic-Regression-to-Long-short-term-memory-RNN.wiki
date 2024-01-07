@@ -33,6 +33,7 @@ Make sure that you have Windows 10 Pro ( might cost you $100 to upgrade from Hom
 4. In windows search type Docker. This will start a docker. Takes a minute or so.
 
 5. From DOS CMD, or from PowerShell run 'docker version'.  Expect something like the output below:
+
 PS C:\Users\Greg> docker version
 Client:
  Cloud integration: v1.0.35+desktop.5
