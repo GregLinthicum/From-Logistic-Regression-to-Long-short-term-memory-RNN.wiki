@@ -28,4 +28,4 @@ References:
 [Kuliza](https://kuliza.com/)  Kuliza has executed more than 120 digital transformation projects for global startups and industry-leading global enterprises. Their flagship lending product, Finvolv, is a fully-configurable, API-rich lending platform that helps financial enterprises and banks launch new products faster. Finvolv enhances end-to-end Loan Management solutions for financial enterprises - banks and fintechs, across a range of loan products like: Home Loan, Auto Loan, Microfinance, P2P Loan, MSME Loan.
 
 
-[Gartner: NetOxygen LOS, Loan IQ, Finflux, FinnOne Neo Corporate Lending](https://www.gartner.com/reviews/market/commercial-loan-origination-solutions/vendor/m2p-finflux/product/finflux)
+[Gartner: NetOxygen LOS; Loan IQ; Finflux; FinnOne Neo Corporate Lending; LoanCatcher; LendingPad](https://www.gartner.com/reviews/market/commercial-loan-origination-solutions/vendor/m2p-finflux/product/finflux)
