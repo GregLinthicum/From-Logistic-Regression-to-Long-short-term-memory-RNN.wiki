@@ -19,3 +19,9 @@ Otherwise you expose your work to end up as a deprecated version of JSON Pact, t
 [DATA out: JSON article_regex_demo-REGEX-ized.json](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/article_regex_demo-REGEX-ized.json)
 
 [Remove-Duplicated-JSON.py](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Remove-Duplicated-JSON.py)
+
+
+## InteliJ 
+
+1. Download **Community** version of IDEA [IntelliJ IDEA](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC)
+
