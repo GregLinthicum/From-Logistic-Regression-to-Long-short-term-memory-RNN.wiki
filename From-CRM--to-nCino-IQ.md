@@ -16,3 +16,4 @@ Digital lending processing platform providers, like Black Knight, EdgeVerve Syst
 
 References:
 [Honeycomb podcast](https://insurtech.podbean.com/e/focusing-on-the-life-of-the-underwriter-and-making-it-better-via-technology-wadam-cherubini-cro-send/)
+[IRESS](https://www.iress.com/) is used by more than 10,000 businesses and 500,000 users globally. Provides intelligent automation, data-driven insights, and industry benchmarks. Used for wealth management, financial advice, trading, and market data.
