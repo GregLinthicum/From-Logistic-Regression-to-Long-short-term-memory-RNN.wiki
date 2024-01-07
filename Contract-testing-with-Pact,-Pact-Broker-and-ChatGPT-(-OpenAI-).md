@@ -26,7 +26,7 @@ Make sure that you have Windows 10 Pro ( might cost you $100 to upgrade from Hom
 
 1. Download **Community** version of IDEA [IntelliJ IDEA](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC), install it.
 
-2. Download Desktop Docker [](https://docs.docker.com/desktop/install/windows-install/)
+2. Download Desktop Docker [Docker Desktop 4.26.1](https://docs.docker.com/desktop/install/windows-install/)
 
 3. From DOS CMD, or from PowerShell run 'netstat' to get initial idea about ports used already
 
