@@ -74,7 +74,7 @@ PS C:\Users\Greg>
 
 9. Open InteliJ, select existing project and navigate to the set of directories you downloaded from GitHub
 
-10. Gradle might complain that JDK is not installed on your machine ( mine was pretti virgine ). Navigate to Oracle distrobutions of Java JDK and download [JDK Development Kit 21.0.1 downloads](https://www.oracle.com/java/technologies/downloads/#jdk21-windows)
+10. Gradle might complain that JDK is not installed on your machine ( mine was pretty virgin ). Navigate to Oracle distributions of Java JDK and download [JDK Development Kit 21.0.1 downloads](https://www.oracle.com/java/technologies/downloads/#jdk21-windows)
 
 
 
