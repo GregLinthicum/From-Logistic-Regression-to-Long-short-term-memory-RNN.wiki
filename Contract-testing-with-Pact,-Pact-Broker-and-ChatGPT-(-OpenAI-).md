@@ -21,7 +21,7 @@ Otherwise you expose your work to end up as a deprecated version of JSON Pact, t
 [Remove-Duplicated-JSON.py](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Remove-Duplicated-JSON.py)
 
 
-## IntelliJ + Java + Pact Broker ( 2024-01 )
+## IntelliJ + Java + Gradle + Pact Broker on local Windows 10 Pro ( 2024-01 )
 Make sure that you have Windows 10 Pro ( might cost you $100 to upgrade from Home) , or Windows 11.
 
 1. Download **Community** version of IDEA [IntelliJ IDEA](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC), install it.
@@ -71,5 +71,12 @@ PS C:\Users\Greg>
 
 8. At this time you should be able to see the container in the Docker:
    ![ThoughtWorks Container is UP](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/ThoughtWorks%20Container%20is%20running.JPG)
+
+9. Open InteliJ, select existing project and navigate to the set of directories you downloaded from GitHub
+
+10. Gradle might complain that JDK is not installed on your machine ( mine was pretti virgine ). Navigate to Oracle distrobutions of Java JDK and download [JDK Development Kit 21.0.1 downloads](https://www.oracle.com/java/technologies/downloads/#jdk21-windows)
+
+
+
 
 
