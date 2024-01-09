@@ -78,5 +78,8 @@ PS C:\Users\Greg>
 
 
 
+## VSCode + C# + Pact Broker on local Windows 10 Pro ( 2024-01 )
+
+[PactFoundation example](https://github.com/pact-foundation/pact-workshop-dotnet-core-v1)
 
 
