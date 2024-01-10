@@ -89,4 +89,6 @@ PS C:\Users\Greg>
 2. Start composing dockers by running '**docker-compose**' command for each yml file in the folder **Pacco-master/compose**
 
 Some compositions might fail. you need to debug. But overall they work for me. Looks something like that: 
+[docker-compose](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Docker-compose%20screenshot_1.JPG)
 
+![docker-compose](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Docker-compose%20screenshot_1.JPG)
