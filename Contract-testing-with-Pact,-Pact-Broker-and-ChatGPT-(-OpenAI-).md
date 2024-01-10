@@ -86,7 +86,7 @@ PS C:\Users\Greg>
 
 1. Assuming docker already installed. Start docker itself
 
-2. Start composing dockers by running '**docker-compose**' command for each yml file in the folder** Pacco-master/compose**
+2. Start composing dockers by running '**docker-compose**' command for each yml file in the folder **Pacco-master/compose**
 
 Some compositions might fail. you need to debug. But overall they work for me. Looks something like that: 
 
