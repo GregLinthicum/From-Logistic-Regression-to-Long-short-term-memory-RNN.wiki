@@ -83,3 +83,10 @@ PS C:\Users\Greg>
 [PactFoundation example](https://github.com/pact-foundation/pact-workshop-dotnet-core-v1)
 
 [DevMentors video](https://www.youtube.com/watch?v=vhlH5NyNbjA&t=15s) accompanied by this [GitHub](https://github.com/devmentors/Pacco); be aware that DevMentors implemented and promote here the library they created, [Pactify](https://github.com/snatch-dev/Pactify), that is declaratively, creating the same pacts as Pact itself. 
+
+1. Assuming docker already installed. Start docker itself
+
+2. Start composing dockers by running '**docker-compose**' command for each yml file in the folder** Pacco-master/compose**
+
+Some compositions might fail. you need to debug. But overall they work for me. Looks something like that: 
+
