@@ -92,3 +92,5 @@ Some compositions might fail. you need to debug. But overall they work for me. L
 [docker-compose](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Docker-compose%20screenshot_1.JPG)
 
 ![docker-compose](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Docker-compose%20screenshot_1.JPG)
+
+![Many but not all services run](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/A%20number%20but%20not%20all%20Docker%20Images%20were%20created%2C%20some%20started%20but%20not%20all.JPG)
