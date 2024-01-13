@@ -78,7 +78,7 @@ PS C:\Users\Greg>
 
 
 
-## JetBrains + C# + Pact Broker + netcoreapp3.1 + Microsoft.NET.Test.Sdk16.6.0 ( 2024-01 )
+## JetBrains Rider + C# + Pact Broker + netcoreapp3.1 + Microsoft.NET.Test.Sdk16.6.0 ( 2024-01 )
 
 [PactFoundation example](https://github.com/pact-foundation/pact-workshop-dotnet-core-v1)
 
