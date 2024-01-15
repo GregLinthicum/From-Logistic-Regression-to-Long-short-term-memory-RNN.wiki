@@ -19,6 +19,10 @@
 
 ![UI is up](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Node.JS%20local%20Node%20Cypres%20UI.JPG)
 
+- finally [as per](https://youtu.be/bOF-qZnT2vo?t=965) push to GitHub, add as source for new pipeline in Azure and add tasks to build,run, report
+![Azure](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Push%20to%20GitHub%2C%20ddd%20as%20source%20for%20new%20pipeline%20in%20Azure%20and%20add%20tasks%20to%20build%2Crun%2C%20report.JPG)
+
+
 ---------------
 [Game Testing on Mobile devices](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Game-Testing)
 
