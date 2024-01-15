@@ -11,6 +11,12 @@
 
  - [protractor-maven-demo by Daniel Toms](https://github.com/dtoms/protractor-maven-demo)
 
+
+**BEFORE YOU DIVE TOO DEEP:**
+
+**Cypress Studio does NOT support tests that verify behavior of pages that use domains of multiple origins.**
+
+
  - [Cypress with Cucumber by Mandeep Kaur](http://naveenautomationlabs.com/building-a-test-automation-framework-using-cypress-with-cucumber/)
 
 - Cypress 13.6.2 on Node 20.11.0 on Greg.s local ( Hello world Cypress UI )
