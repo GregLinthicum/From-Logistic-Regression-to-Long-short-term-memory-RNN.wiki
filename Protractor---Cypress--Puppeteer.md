@@ -13,6 +13,11 @@
 
  - [Cypress with Cucumber by Mandeep Kaur](http://naveenautomationlabs.com/building-a-test-automation-framework-using-cypress-with-cucumber/)
 
+- Cypress 13.6.2 on Node 20.11.0 on Greg.s local ( Hello world Cypress UI )
+
+![Project-wide install](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Node%20Version%2020%20installed%20within%20Project%20as%20local.JPG)
+
+![UI is up](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Node.JS%20local%20Node%20Cypres%20UI.JPG)
 
 ---------------
 [Game Testing on Mobile devices](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Game-Testing)
