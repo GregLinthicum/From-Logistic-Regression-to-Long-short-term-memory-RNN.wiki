@@ -16,10 +16,11 @@
 
 **Cypress Studio does NOT support tests that verify behavior of pages that use domains of multiple origins.**
 
+ - [Cypress Certification ](https://www.lambdatest.com/certifications/cypress-101)
 
  - [Cypress with Cucumber by Mandeep Kaur](http://naveenautomationlabs.com/building-a-test-automation-framework-using-cypress-with-cucumber/)
 
-- Cypress 13.6.2 on Node 20.11.0 on Greg.s local ( Hello world Cypress UI )
+ - Cypress 13.6.2 on Node 20.11.0 on Greg.s local ( Hello world Cypress UI )
 
 ![Project-wide install](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Node%20Version%2020%20installed%20within%20Project%20as%20local.JPG)
 
