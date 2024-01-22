@@ -5,6 +5,9 @@
 
 TOOLS:
 
+[NVDA](https://www.nvaccess.org/) Donation #xx expected for software. And Manuals are sold for one time price below $250 USD.
+
+
 [accessiBe:](https://accessibe.com/)This is an AI-powered web accessibility software that comes with source code remediation tools. It is considered one of the best web accessibility testing tools and is priced at $490 per year.
 
 [Siteimprove:](https://www.siteimprove.com/) This tool is best for Office of Civil Rights (OCR) compliance and is priced at $1,200 per year.  Free one-time , first time, site audit.
