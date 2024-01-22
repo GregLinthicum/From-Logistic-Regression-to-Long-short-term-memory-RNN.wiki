@@ -20,7 +20,7 @@
 
 [Equal Web:](https://www.equalweb.com/10842/8592/Pricing) Auto AI: WCAG 2.2 AA, ADA, Section 508 compliance . Pricing: $49 monthly;  ADA Managed Compliance: WCAG 2.2 AA, ADA, Section 508, AODA, EN 301549 compliance 
 
-[Google Lighthouse:](https://developer.chrome.com/docs/lighthouse/accessibility/scoring)  Embedded in Chrome already.  Not as stringent as pricey tools.
+[Google Lighthouse:](https://developer.chrome.com/docs/lighthouse/accessibility/scoring)  Embedded in Chrome already.  Not as stringent as pricey tools. [Rating](https://www.boia.org/blog/googles-lighthouse-accessibility-tests-are-helpful-but-not-perfect).
 
 
 [ARC Platform by TPGi:](https://www.tpgi.com/arc-platform/) This is a web accessibility platform with a policy management tool. It is priced at $1,000 per year.
