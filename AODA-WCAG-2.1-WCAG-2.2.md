@@ -2,7 +2,7 @@
 
 [www.aoda.ca](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiU98jSzfGDAxWoF1kFHRKDCAAQFnoECC8QAQ&url=https%3A%2F%2Fwww.aoda.ca%2F&usg=AOvVaw2x-NRYXXL3wNLercnsELyt&opi=89978449)
 
-[Braille rendering terminal](https://www.youtube.com/watch?v=LMfQNkRR9N0)
+[Braille rendering terminal](https://www.youtube.com/watch?v=LMfQNkRR9N0)  [Braille rendering terminal](https://youtu.be/n-Evy1j7Gt4?t=83)
 
 
 # TOOLS:
