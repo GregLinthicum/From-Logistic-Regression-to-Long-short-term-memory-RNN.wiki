@@ -34,3 +34,5 @@
 # **Other ratings:**
 
 [JAWS-NVDA-Narrator](https://www.goa2jtech.com/post/choosing-the-right-screen-reader-a-comparison-of-jaws-nvda-and-narrator)
+![JAWS-NVDA-Narrator](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/JAWS-NVDA-Narrator.JPG)
+
