@@ -12,6 +12,8 @@ TOOLS:
 
 [Equally AI:](https://equally.ai/) This is an automated web accessibility testing solution with real-time monitoring. It is priced at $99 per month.
 
+[Google Lighthouse](https://developer.chrome.com/docs/lighthouse/accessibility/scoring)  Embedded in Chrome already.  Not as stringent as pricey tools.
+
 
 [ARC Platform by TPGi:](https://www.tpgi.com/arc-platform/) This is a web accessibility platform with a policy management tool. It is priced at $1,000 per year.
 
