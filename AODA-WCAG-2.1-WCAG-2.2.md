@@ -15,7 +15,7 @@ TOOLS:
 
 [ARC Platform by TPGi:](https://www.tpgi.com/arc-platform/) This is a web accessibility platform with a policy management tool. It is priced at $1,000 per year.
 
-[WAVE:](https://wave.webaim.org/extension/) This tool is best for browser extensions on Chrome, Firefox, or Microsoft Edge. Browser plugins are **free** to use. The WCAG 2.1 focused [API Test Engine](https://wave.webaim.org/api/docs?format=html) is around $4000 per year.
+[WAVE:](https://wave.webaim.org/extension/) This tool is best for browser extensions on Chrome, Firefox, or Microsoft Edge. Browser plugins are **free** to use. The WCAG 2.1 focused [API Test Engine](https://wave.webaim.org/api/docs?format=html) is around from $4000 to 12000 per year, depending on number of seats.
 
 [DubBot](https://dubbot.com/index.html) Check for WCAG 2.1 A, AA, and AAA accessibility requirements, at a minimum, and help ensure legal compliance. Pricing is a mystery, but [ratings](https://www.g2.com/products/dubbot/reviews#survey-response-5000327) are good.
 
