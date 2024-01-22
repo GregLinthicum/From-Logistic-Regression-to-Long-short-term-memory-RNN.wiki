@@ -11,7 +11,7 @@
 
 [Pa11y](https://pa11y.org/) A command-line interface which loads web pages and highlights any accessibility issues it finds. Useful for when you want to run a one-off test against a web page.
 
-[accessiBe:](https://accessibe.com/)This is an AI-powered web accessibility software that comes with source code remediation tools. It is considered one of the best web accessibility testing tools and is priced at $490 per year.
+[AccessiBe:](https://accessibe.com/) WCAG Criteria – A, AA, No ISO 27001 Security. This is an AI-powered web accessibility software that comes with source code remediation tools. It is considered one of the best web accessibility testing tools and is priced at $490 per year.
 
 [Siteimprove:](https://www.siteimprove.com/) This tool is best for Office of Civil Rights (OCR) compliance and is priced at $1,200 per year.  Free one-time , first time, site audit.
 
@@ -32,7 +32,6 @@ WCAG Criteria – A, AA
 
 [JAWS](https://www.freedomscientific.com/products/software/jaws)  JAWS provides speech and [Braille](https://www.youtube.com/watch?v=CY0XxUhFAAQ) output for the most popular computer applications on your PC. You will be able to navigate the Internet, write a document, read an email and create presentations from your office, remote desktop, or from home.
 
-[AccessBe](https://accessibe.com/) WCAG Criteria – A, AA,  No ISO 27001 Security. Plans start at $49/month with free 7-day trial.
 
 
 ## WCAG 2.2 
