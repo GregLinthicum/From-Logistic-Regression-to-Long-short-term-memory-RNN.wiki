@@ -37,13 +37,21 @@
 Some of the new success criteria in WCAG 2.2 include:
 
 2.4.11 Focus Not Obscured (Minimum) (AA): Ensure that when an item gets keyboard focus, it is at least partially visible.
+
 2.4.12 Focus Not Obscured (Enhanced) (AAA): Ensure that when an item gets keyboard focus, it is fully visible.
+
 2.4.13 Focus Appearance (AAA): Ensure that the visual appearance of keyboard focus is sufficient to be recognizable.
+
 2.5.7 Dragging Movements (AA): Ensure that users can perform dragging movements using a single pointer without requiring tight timing.
+
 2.5.8 Target Size (Minimum) (AA): Ensure that the size of the target for pointer inputs is at least 44 by 44 CSS pixels.
+
 3.2.6 Consistent Help (A): Ensure that help is available for all instances of a component that require user input.
+
 3.3.8 Accessible Authentication (Minimum) (AA): Ensure that authentication mechanisms are accessible to people with disabilities.
+
 3.3.9 Accessible Authentication (Enhanced) (AAA): Ensure that authentication mechanisms are more accessible to people with disabilities.
+
 
 # **Other ratings:**
 
