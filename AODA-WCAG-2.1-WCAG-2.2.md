@@ -32,6 +32,8 @@
 [axe from Deque Systems](https://www.deque.com/axe/) Basic free forever. Pro $45 per month. Enterprise mystery. Languages – 30+
 WCAG Criteria – A, AA
 
+[Level Access](https://www.levelaccess.com/) [WCAG 2.2](https://www.levelaccess.com/blog/wcag-2-2-aa-summary-and-checklist-for-website-owners/) covered.
+
 [JAWS](https://www.freedomscientific.com/products/software/jaws)  JAWS provides speech and [Braille](https://www.youtube.com/watch?v=CY0XxUhFAAQ) output for the most popular computer applications on your PC. You will be able to navigate the Internet, write a document, read an email and create presentations from your office, remote desktop, or from home.
 
 
