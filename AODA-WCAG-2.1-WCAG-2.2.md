@@ -56,5 +56,16 @@ Some of the new success criteria in [WCAG 2.2](https://www.w3.org/TR/WCAG22/) in
 # **Other ratings:**
 
 [JAWS-NVDA-Narrator](https://www.goa2jtech.com/post/choosing-the-right-screen-reader-a-comparison-of-jaws-nvda-and-narrator)
+
 ![JAWS-NVDA-Narrator](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/JAWS-NVDA-Narrator.JPG)
+
+
+[top5accessibility](https://top5accessibility.com/top-5-accessibility-testing-tools/)
+
+[UserWay.org] (https://userway.org/) Security ISO 27001, Customer Service – 24/7, Languages – 50+, WCAG Criteria – A, AA, AAA. Pricing: Medium size Site $1490.
+
+
+
+
+/ year
 
