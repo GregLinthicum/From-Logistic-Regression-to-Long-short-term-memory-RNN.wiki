@@ -32,6 +32,8 @@ WCAG Criteria – A, AA
 
 [JAWS](https://www.freedomscientific.com/products/software/jaws)  JAWS provides speech and [Braille](https://www.youtube.com/watch?v=CY0XxUhFAAQ) output for the most popular computer applications on your PC. You will be able to navigate the Internet, write a document, read an email and create presentations from your office, remote desktop, or from home.
 
+[AccessBe](https://accessibe.com/) WCAG Criteria – A, AA,  No ISO 27001 Security. Plans start at $49/month with free 7-day trial.
+
 
 ## WCAG 2.2 
 
