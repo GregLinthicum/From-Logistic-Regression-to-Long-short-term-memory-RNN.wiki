@@ -16,3 +16,5 @@ TOOLS:
 [ARC Platform by TPGi:](https://www.tpgi.com/arc-platform/) This is a web accessibility platform with a policy management tool. It is priced at $1,000 per year.
 
 [WAVE:](https://wave.webaim.org/extension/) This tool is best for browser extensions on Chrome, Firefox, or Microsoft Edge. It is free to use.
+
+[DubBot](https://dubbot.com/index.html) Check for WCAG 2.1 A, AA, and AAA accessibility requirements, at a minimum, and help ensure legal compliance.
