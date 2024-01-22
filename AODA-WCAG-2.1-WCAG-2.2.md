@@ -17,4 +17,5 @@ TOOLS:
 
 [WAVE:](https://wave.webaim.org/extension/) This tool is best for browser extensions on Chrome, Firefox, or Microsoft Edge. It is free to use.
 
-[DubBot](https://dubbot.com/index.html) Check for WCAG 2.1 A, AA, and AAA accessibility requirements, at a minimum, and help ensure legal compliance.
+[DubBot](https://dubbot.com/index.html) Check for WCAG 2.1 A, AA, and AAA accessibility requirements, at a minimum, and help ensure legal compliance. Pricing is a mystery, but [ratings](https://www.g2.com/products/dubbot/reviews#survey-response-5000327) are good.
+
