@@ -7,6 +7,7 @@ TOOLS:
 
 [NVDA](https://www.nvaccess.org/) Donation #xx expected for software. And Manuals are sold for one time price below $250 USD. NVDA (NonVisual Desktop Access), on the other hand, is a free and open-source screen reader developed by NV Access. It is comparable to paid software such as JAWS and offers essential features like strong braille display and OCR support12. NVDA is becoming increasingly popular among individual users and small organizations.
 
+[Pa11y](https://pa11y.org/) A command-line interface which loads web pages and highlights any accessibility issues it finds. Useful for when you want to run a one-off test against a web page.
 
 [accessiBe:](https://accessibe.com/)This is an AI-powered web accessibility software that comes with source code remediation tools. It is considered one of the best web accessibility testing tools and is priced at $490 per year.
 
