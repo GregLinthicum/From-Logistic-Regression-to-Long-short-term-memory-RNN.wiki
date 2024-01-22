@@ -27,7 +27,8 @@
 
 [DubBot](https://dubbot.com/index.html) Check for WCAG 2.1 A, AA, and AAA accessibility requirements, at a minimum, and help ensure legal compliance. Pricing is a mystery, but [ratings](https://www.g2.com/products/dubbot/reviews#survey-response-5000327) are good.
 
-[axe from Deque Systems](https://www.deque.com/axe/) Basic free forever. Pro $45 per month. Enterprise mystery.
+[axe from Deque Systems](https://www.deque.com/axe/) Basic free forever. Pro $45 per month. Enterprise mystery. Languages – 30+
+WCAG Criteria – A, AA
 
 [JAWS](https://www.freedomscientific.com/products/software/jaws)  JAWS provides speech and [Braille](https://www.youtube.com/watch?v=CY0XxUhFAAQ) output for the most popular computer applications on your PC. You will be able to navigate the Internet, write a document, read an email and create presentations from your office, remote desktop, or from home.
 
@@ -62,7 +63,7 @@ Some of the new success criteria in [WCAG 2.2](https://www.w3.org/TR/WCAG22/) in
 
 [top5accessibility](https://top5accessibility.com/top-5-accessibility-testing-tools/)
 
-[UserWay.org] (https://userway.org/) Security ISO 27001, Customer Service – 24/7, Languages – 50+, WCAG Criteria – A, AA, AAA. Pricing: Medium size Site $1490.
+[UserWay.org](https://userway.org/) Security ISO 27001, Customer Service – 24/7, Languages – 50+, WCAG Criteria – A, AA, AAA. Pricing: Medium size Site $1490.
 
 
 
