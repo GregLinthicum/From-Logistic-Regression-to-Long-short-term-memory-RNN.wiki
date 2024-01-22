@@ -3,7 +3,7 @@
 [www.aoda.ca](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiU98jSzfGDAxWoF1kFHRKDCAAQFnoECC8QAQ&url=https%3A%2F%2Fwww.aoda.ca%2F&usg=AOvVaw2x-NRYXXL3wNLercnsELyt&opi=89978449)
 
 
-TOOLS:
+# TOOLS:
 
 [NVDA](https://www.nvaccess.org/) Donation #xx expected for software. And Manuals are sold for one time price below $250 USD. NVDA (NonVisual Desktop Access), on the other hand, is a free and open-source screen reader developed by NV Access. It is comparable to paid software such as JAWS and offers essential features like strong braille display and OCR support12. NVDA is becoming increasingly popular among individual users and small organizations.
 
@@ -26,3 +26,8 @@ TOOLS:
 [DubBot](https://dubbot.com/index.html) Check for WCAG 2.1 A, AA, and AAA accessibility requirements, at a minimum, and help ensure legal compliance. Pricing is a mystery, but [ratings](https://www.g2.com/products/dubbot/reviews#survey-response-5000327) are good.
 
 [axe from Deque Systems](https://www.deque.com/axe/) Basic free forever. Pro $45 per month. Enterprise mystery.
+
+
+# **Other ratings:**
+
+[JAWS-NVDA-Narrator](https://www.goa2jtech.com/post/choosing-the-right-screen-reader-a-comparison-of-jaws-nvda-and-narrator)
