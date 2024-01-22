@@ -27,7 +27,7 @@
 
 [axe from Deque Systems](https://www.deque.com/axe/) Basic free forever. Pro $45 per month. Enterprise mystery.
 
-[JAWS](https://www.freedomscientific.com/products/software/jaws)  JAWS provides speech and Braille output for the most popular computer applications on your PC. You will be able to navigate the Internet, write a document, read an email and create presentations from your office, remote desktop, or from home.
+[JAWS](https://www.freedomscientific.com/products/software/jaws)  JAWS provides speech and [Braille](https://www.youtube.com/watch?v=CY0XxUhFAAQ) output for the most popular computer applications on your PC. You will be able to navigate the Internet, write a document, read an email and create presentations from your office, remote desktop, or from home.
 
 # **Other ratings:**
 
