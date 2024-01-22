@@ -34,7 +34,7 @@
 
 ## WCAG 2.2 
 
-Some of the new success criteria in WCAG 2.2 include:
+Some of the new success criteria in [WCAG 2.2](https://www.w3.org/TR/WCAG22/) include:
 
 2.4.11 Focus Not Obscured (Minimum) (AA): Ensure that when an item gets keyboard focus, it is at least partially visible.
 
