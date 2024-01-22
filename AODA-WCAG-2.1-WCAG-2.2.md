@@ -68,10 +68,5 @@ Some of the new success criteria in [WCAG 2.2](https://www.w3.org/TR/WCAG22/) in
 
 [top5accessibility](https://top5accessibility.com/top-5-accessibility-testing-tools/)
 
-[UserWay.org](https://userway.org/) Security ISO 27001, Customer Service – 24/7, Languages – 50+, WCAG Criteria – A, AA, AAA. Pricing: Medium size Site $1490.
-
-
-
-
-/ year
+[UserWay.org](https://userway.org/) Security ISO 27001, Customer Service – 24/7, Languages – 50+, WCAG Criteria – A, AA, AAA. Pricing: Medium size Site $1490 / year.
 
