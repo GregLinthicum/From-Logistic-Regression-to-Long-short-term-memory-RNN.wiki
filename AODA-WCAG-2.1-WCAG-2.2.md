@@ -2,10 +2,12 @@
 
 [www.aoda.ca](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiU98jSzfGDAxWoF1kFHRKDCAAQFnoECC8QAQ&url=https%3A%2F%2Fwww.aoda.ca%2F&usg=AOvVaw2x-NRYXXL3wNLercnsELyt&opi=89978449)
 
+[Braille rendering terminal](https://www.youtube.com/watch?v=LMfQNkRR9N0)
+
 
 # TOOLS:
 
-[NVDA](https://www.nvaccess.org/) Donation #xx expected for software. And Manuals are sold for one time price below $250 USD. NVDA (NonVisual Desktop Access), on the other hand, is a free and open-source screen reader developed by NV Access. It is comparable to paid software such as JAWS and offers essential features like strong braille display and OCR support12. NVDA is becoming increasingly popular among individual users and small organizations.
+[NVDA](https://www.nvaccess.org/) Donation #xx expected for software. And Manuals are sold for one time price below $250 USD. NVDA (NonVisual Desktop Access), on the other hand, is a free and open-source screen reader developed by NV Access. It is comparable to paid software such as JAWS and offers essential features like strong braille display and OCR support. NVDA is becoming increasingly popular among individual users and small organizations.
 
 [Pa11y](https://pa11y.org/) A command-line interface which loads web pages and highlights any accessibility issues it finds. Useful for when you want to run a one-off test against a web page.
 
