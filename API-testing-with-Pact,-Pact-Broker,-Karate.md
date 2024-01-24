@@ -21,7 +21,7 @@ Otherwise you expose your work to end up as a deprecated version of JSON Pact, t
 [Remove-Duplicated-JSON.py](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/Remove-Duplicated-JSON.py)
 
 
-## IntelliJ + Java + Gradle + Pact Broker on local Windows 10 Pro ( 2024-01 )
+# IntelliJ + Java + Gradle + Pact Broker on local Windows 10 Pro ( 2024-01 )
 Make sure that you have Windows 10 Pro ( might cost you $100 to upgrade from Home) , or Windows 11.
 
 1. Download **Community** version of IDEA [IntelliJ IDEA](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC), install it.
@@ -78,7 +78,7 @@ PS C:\Users\Greg>
 
 
 
-## JetBrains Rider + C# + Pact Broker + netcoreapp3.1 + Microsoft.NET.Test.Sdk16.6.0 ( 2024-01 )
+# JetBrains Rider + C# + Pact Broker + netcoreapp3.1 + Microsoft.NET.Test.Sdk16.6.0 ( 2024-01 )
 
 [PactFoundation example](https://github.com/pact-foundation/pact-workshop-dotnet-core-v1)
 
