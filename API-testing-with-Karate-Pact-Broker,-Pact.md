@@ -100,7 +100,7 @@ Some compositions might fail. you need to debug. But overall they work for me. L
 
 # Karate
 
-[Karate DLS (Domain Specific Language) complete reference](https://github.com/karatelabs/karate) Karate provided true writing test scenarios in **Gherkin**. I mean, contrary to what you do in other frameworks, that is write code in Java, C# or whatever language of your choice and only invoke your functions from Gherkin lines ( that improves readability, but only readability) , in Karate you actually do NOT code to implement Gherkin. In Karate you use a second layer of keywords, specialized in API testing, bat already implemented for you. This approach falls into category of DSL, Domain Specific Language.
+[Karate DLS complete reference](https://github.com/karatelabs/karate) Karate provided true writing test scenarios in **Gherkin**. I mean, contrary to what you do in other frameworks, that is write code in Java, C# or whatever language of your choice and only invoke your functions from Gherkin lines ( that improves readability, but only readability) , in Karate you actually do NOT code to implement Gherkin. In Karate you use a second layer of keywords, specialized in API testing, bat already implemented for you. This approach falls into category of DSL, Domain Specific Language.
 
 
-[Karate DLS (Domain Specific Language) complete reference](https://github.com/karatelabs/karate)
+[Karate DLS Gherkin and standard test result report](https://github.com/karatelabs/karate)
