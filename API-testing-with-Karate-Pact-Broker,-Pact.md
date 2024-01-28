@@ -105,3 +105,7 @@ Karate provides the true writing test scenarios in **Gherkin**. I mean, contrary
 [Karate DLS complete reference](https://github.com/karatelabs/karate) 
 
 ![Karate DLS Gherkin and standard test result report](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/VSCode_syntax_highlighter%2Bindividual_runs%2Bstd_report.JPG)
+
+
+[I do not hesitate to recommend this course](https://www.udemy.com/share/103A4s3@PITY-fZ0B9XOeDoZIpg1DN2tbWhaSLyk1Dtm-BgSiwedWVOAhFTFweDxU0P7eRwH8Q==/)
+
