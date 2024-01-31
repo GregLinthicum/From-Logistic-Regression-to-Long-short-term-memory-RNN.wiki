@@ -111,3 +111,4 @@ Karate provides the true writing test scenarios in **Gherkin**. I mean, contrary
 
 The instructor dives into Docker and Performance testing with Gatling -- [mvn clean test-compile gatling:test](https://github.com/karatelabs/karate/tree/master/karate-gatling)  -- just my cheat sheet for syntax. Note as well, that karate is polyglotal, as most modern Frameworks; that is one can directly invoke JS or Java functions directly from Gherkin, but as well via plugins Karate project can benefit from other languages, for example from Scala when integrated with Gatling.
 
+[Gatling sample run](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Gatling%20only%20after%20-mvn%20clean%20test-compile%20gatling~test.JPG)
