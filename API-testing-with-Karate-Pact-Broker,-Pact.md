@@ -109,3 +109,5 @@ Karate provides the true writing test scenarios in **Gherkin**. I mean, contrary
 
 [I do not hesitate to recommend this course](https://www.udemy.com/share/103A4s3@PITY-fZ0B9XOeDoZIpg1DN2tbWhaSLyk1Dtm-BgSiwedWVOAhFTFweDxU0P7eRwH8Q==/) Performance tests are recommended to be performed by [Gatling](https://gatling.io/docs/gatling/reference/current/core/injection/#open-model) 
 
+The instructor dives into Docker and Performance testing with Gatling ( [mvn clean test-compile gatling:test](https://github.com/karatelabs/karate/tree/master/karate-gatling) - just a cheat sheet for syntax)
+
