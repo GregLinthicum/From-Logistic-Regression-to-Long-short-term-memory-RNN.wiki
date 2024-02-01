@@ -132,4 +132,8 @@ Multiple ramping schedules within one **performance test** execution allow to qu
 ![Response times vs. status ](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Number%20of%20responses%20per%20second%20and%20Delay%20vs%20Pass-FAIL.JPG)
 
 
+# Shift Left - Pipelines - GitOPS  - CI/CD
+
+[just starting](https://www.udemy.com/course/shift-left-accelerating-quality-and-efficiency)
+
 
