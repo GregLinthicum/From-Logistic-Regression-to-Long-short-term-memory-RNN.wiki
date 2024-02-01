@@ -127,8 +127,9 @@ The instructor dives into Docker and Performance testing with Gatling -- [mvn cl
         ).protocols(protocol)
 ```
 
+Multiple ramping schedules within one **performance test** execution allow to quickly diagnose dependencies between number of users, user activity velocity and non-failure abilities of the server under test.
 
-![](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/A%20number%20but%20not%20all%20Docker%20Images%20were%20created%2C%20some%20started%20but%20not%20all.JPG)
+![Response times vs. status ](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Number%20of%20responses%20per%20second%20and%20Delay%20vs%20Pass-FAIL.JPG)
 
 
 
