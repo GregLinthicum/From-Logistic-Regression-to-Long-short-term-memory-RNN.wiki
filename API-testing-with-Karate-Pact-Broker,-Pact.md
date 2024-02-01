@@ -134,6 +134,6 @@ Multiple ramping schedules within one **performance test** execution allow to qu
 
 # Shift Left - Pipelines - GitOPS  - CI/CD
 
-[just starting](https://www.udemy.com/course/shift-left-accelerating-quality-and-efficiency)
+[... to be continued](https://www.udemy.com/course/shift-left-accelerating-quality-and-efficiency)
 
 
