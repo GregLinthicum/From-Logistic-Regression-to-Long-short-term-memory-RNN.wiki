@@ -134,6 +134,13 @@ Multiple ramping schedules within one **performance test** execution allow to qu
 
 # Shift Left - Pipelines - GitOPS  - CI/CD
 
-[... to be continued](https://www.udemy.com/course/shift-left-accelerating-quality-and-efficiency)
+The term “Shift Left” was first coined by Dan Ashby in 2011.
+
+Not even 9 minutes to do build, deploy, test
 
 ![not even 9 minutes to do it all](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Disposable%20environments%20-%20only%208.7%20minutes%20to%20do%20all%20this.JPG)
+
+
+[... to be continued](https://www.udemy.com/course/shift-left-accelerating-quality-and-efficiency)
+
+
