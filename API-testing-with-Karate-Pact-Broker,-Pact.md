@@ -132,7 +132,7 @@ Multiple ramping schedules within one **performance test** execution allow to qu
 ![Response times vs. status ](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Number%20of%20responses%20per%20second%20and%20Delay%20vs%20Pass-FAIL.JPG)
 
 
-# Shift Left - Pipelines - GitOPS  - CI/CD
+# Shift Left - Pipelines - GitOPS  - CI/CD, Recommended Pipelines for [DevOps Quality Engineering](https://en.wikipedia.org/wiki/Quality_engineering)
 
 The term “Shift Left” was first coined by Dan Ashby in 2011.
 
