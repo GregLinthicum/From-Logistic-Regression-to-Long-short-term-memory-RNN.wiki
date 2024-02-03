@@ -76,6 +76,8 @@ Some of the new success criteria in [WCAG 2.2](https://www.w3.org/TR/WCAG22/) in
 
 
 Before you spend any money simply see what tour browser shows you already:
-![Service Alberta all]()
-![Service Alberta detail]()
+
+
 ![Amazon details](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/AODA%20-%20Amazon%20detail.JPG)
+
+![Service Alberta detail](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/AODA%20-%20Services%20Alberta.JPG)
