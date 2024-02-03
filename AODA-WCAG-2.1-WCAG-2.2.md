@@ -73,3 +73,9 @@ Some of the new success criteria in [WCAG 2.2](https://www.w3.org/TR/WCAG22/) in
 
 
 ![Forrester - Digital Accessibility Platforms](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/The%20Forrester%20-%20Digital%20Accessibility%20Platforms.JPG)
+
+
+Before you spend any money simply see what tour browser shows you already:
+![Service Alberta all]()
+![Service Alberta detail]()
+![Amazon]()
