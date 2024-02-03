@@ -75,9 +75,11 @@ Some of the new success criteria in [WCAG 2.2](https://www.w3.org/TR/WCAG22/) in
 ![Forrester - Digital Accessibility Platforms](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/The%20Forrester%20-%20Digital%20Accessibility%20Platforms.JPG)
 
 
-## Before you spend any money simply see what your browser shows you already:
+## Before you spend any money simply see what your browser shows you already.
 
+If you like to access Lighouse from the code, simply execute a command on your machine: **npm install –g lighthouse**
 
+But you 
 ![Amazon details](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/AODA%20-%20Amazon%20detail.JPG)
 
 ![Service Alberta detail](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/AODA%20-%20Services%20Alberta.JPG)
