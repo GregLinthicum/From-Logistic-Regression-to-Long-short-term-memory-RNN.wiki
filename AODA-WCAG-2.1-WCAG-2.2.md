@@ -83,3 +83,5 @@ But you can have a first look just by browsing and consulting the developer pane
 ![Amazon details](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/AODA%20-%20Amazon%20detail.JPG)
 
 ![Service Alberta detail](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/AODA%20-%20Services%20Alberta.JPG)
+
+You can define a Lighthouse Performance (or Accessibility) Test in yml file, that equates to defining a job within a DevOps Workflow and trigger this Workflow as a DevOps Action from the code push or pull performed by the developer.
