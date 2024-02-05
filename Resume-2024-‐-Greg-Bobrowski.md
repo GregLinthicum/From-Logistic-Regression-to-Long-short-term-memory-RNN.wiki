@@ -18,14 +18,14 @@ PROFESSIONAL EXPERIENCE
 - **Agency:** Fx Innovations
 - **Integrator:** iA Industrial Alliance, Quebec, Canada
 - **Role:** QA Analyst
-- **Duration:** March 1, 2022 – present
+- **Duration:** Mar 1 – Dec 2023
    - Provides Analysis, Test Case Writing and Execution on behalf on iA for two projects integrated by Accenture, PWC and KPMG. Framework for CRM is Salesforce. Process tool: Miro and Azure DevOps. Responsibilities: acceptance of Java+ Selenium based Test Automation provided by Accenture. Porting Automation from Eclipse to Visual Studio. Writing extended reporting for data in Azure DevOps using the Azure DevOps REST API and C#. Integration Testing based on Kafka. Testing the integration of OpenText Content Server with Salesforce.
 
 **PROJECT: Digital Transformation**
 - **Agency:** Cofomo
 - **Integrator:** Ministry of the Family, Quebec, Canada
 - **Role:** PySpark developer
-- **Duration:** Nov 1, 2021 – February 2022
+- **Duration:** Nov 2021 – Feb 2022
    - Responsible for porting stored procedures from Oracle SQL to AWS Glue PySpark
    - Tools: JIRA, Confluence, MS Teams, Oracle, Toad, Spark, PySpark, Jupyter Notebook, Glue Studio, curl.
 
@@ -33,7 +33,7 @@ PROFESSIONAL EXPERIENCE
 - **Agency:** CGI
 - **Integrator:** Desjardins Movement, Montreal, Quebec
 - **Role:** QA Analyst
-- **Duration:** Jan 18, 2021 – Oct 2021
+- **Duration:** Jan 2021 – Oct 2021
    - Responsible for preparing data and test cases for testing of the daily intake of data from third parties to Actimize. Technically ETL Testing one stage at a time.
    - Tools: JIRA, Confluence, MS Teams, Jenkins, scripting, Oracle, Toad.
 
@@ -41,7 +41,7 @@ PROFESSIONAL EXPERIENCE
 - **Client:** State of Maryland, Department of Human Services, DHS
 - **Integrator:** eSystems and the State of Maryland Information Technology Department
 - **Role:** Computer System Analyst, SDET
-- **Duration:** Jul 1, 2019 – Jan 16, 2021
+- **Duration:** Jul 2019 – Jan 2021
    - Responsible for testing interfaces (referrals, New Hires, SDU, Credit Bureau.)
    - Provided TestNG /Java/Maven based Automation for regression and data generation.
    - Tested rules hosted in Corticon Rules Engine.
@@ -53,7 +53,7 @@ PROFESSIONAL EXPERIENCE
 - **Client:** State of South Carolina, Department of Human Services, SCDHHS
 - **Integrator:** eSystems and IBM
 - **Role:** Computer System Analyst
-- **Duration:** August 13, 2018 – May 3, 2019
+- **Duration:** Aug 2018 – May 2019
    - Wrote and executed Test Cases for traditional Medicaid Determination Aged, Blind and Disabled (SLMB, QI, QDWI, Pickle ABD-1977, 1619(B), Early Widower, Adult Child, …).
    - Wrote scripts (Java) to facilitate and streamline bulk uploads of issues in Excel to JIRA.
    - Automated extracting of bodies of requirements from MS Word and uploading them to JIRA. Automated uploading TC from Excel to JIRA including creating building traceability matrix in three level hierarchies (VBA, regex).
@@ -63,7 +63,7 @@ PROFESSIONAL EXPERIENCE
 - **Client:** State of Arkansas, Department of Human Services, Healthcare Eligibility Determination.
 - **Integrator:** eSystems Inc.
 - **Role:** Computer System Analyst
-- **Duration:** April 2015 – August 12, 2018
+- **Duration:** Apr 2015 – Aug 12, 2018
    - Involved mainly in FFM/CMS interface, Person Match, Legacy Systems migration, Supervisors Dashboard (BI), as well as, exchange of eligibility segments with MMIS.
    - Wrote EBCDIC to ASCII converters for Mainframe interface testing. DB2 hosted.
    - Maintained library of FFM XML payloads for traffic/emulation with/of Federal Hub.
@@ -80,7 +80,8 @@ PROFESSIONAL EXPERIENCE
 - **Client:** State of New Jersey, Department of Human Services
 - **Integrator:** HP
 - **Role:** Computer System Analyst, eSystems Inc.
-- **Duration:** September 2011 – December 2012, January 2014 – November 2014
+- **Duration:** Sep 2011 – Dec 2012
+-  AND  Jan 2014  – Nov 2014
    - QA Analyst part of the CASS initiative used by 8500 social workers, which managed 60 assistance programs for 1.5 million recipients. The main programs were: TANF, SNAP, Child Care, Medicaid and NJ Family Care with interface to MMIS. NJ CASS is built on IBM’s framework.
    - Mainly responsible for testing the Disbursements and Overpayments functionalities within Rules Engine based Eligibility System which disbursed around one billion dollars per month.
    - Overpayment management included recoupment and recovery (tax interception and referral to collection agencies).
@@ -95,7 +96,7 @@ PROFESSIONAL EXPERIENCE
 - **Client:** BSFI, Free City-State of Hamburg’s Department of Child and Family
 - **Integrator:** IBM
 - **Role:** Computer System Analyst, IBM
-- **Duration:** January 2013 - December 2013
+- **Duration:** Jan 2013 - Dec 2013
    - Conducted migration of project artifacts from HP QC to IBM’s RQM.
    - Used DB2 queries to identify Cases that satisfy Test Data preconditions or other suitable data sets for analysis needed.
    - Conducted batch execution analyses and error logs scanning for defect supporting details.
@@ -111,7 +112,7 @@ PROFESSIONAL EXPERIENCE
 - **Client:** Government of Saskatchewan, MSS, ITO, Regina, SK4
 - **Integrator:** Government and SAIC
 - **Role:** Computer System Analyst, eSystems Inc.
-- **Duration:** September 2010 – August 2011
+- **Duration:** Sep 2010 – Aug 2011
    - Performed Functional Testing of the large confidential records keeping system for Child Protection Software System (Legal, Investigation and Placement information).
    - Identified defects in the system and prioritized them according to severity and priority.
    - Coordinated with developers to traverse defect life cycles in minimal time.
@@ -125,7 +126,7 @@ PROFESSIONAL EXPERIENCE
 **PROJECT: Web Publishing**
 - **Employer:** TSAVO/Moxy Media, Guelph, ON.
 - **Role:** Computer System Analyst, PROCOM
-- **Duration:** December 2008 – July 2010
+- **Duration:** Dec 2008 – Jul 2010
    - Performed Exploratory Testing and Designed Functional Tests.
    - Provided QA work for 5 developers.
    - Conducted Technical analysis and implemented test tools based on Visual Studio 2008/2010/ TFS [in C#], SQL Server 2005/2008, T-SQL, C#
@@ -142,7 +143,7 @@ PROFESSIONAL EXPERIENCE
 - **Client:** Royal Bank of Canada (RBC), Toronto, ON
 - **Integrator:** Royal Bank
 - **Role:** Eligibility Models Tester, Modis
-- **Duration:** December 2007 – October 2008
+- **Duration:** Dec 2007 – Oct 2008
    - Wrote and executed functional test cases in HP/MQC for the Basel II compliant Borrower’s Risk Rating business models and application, FACT.
    - Performed T-SQL Unit Testing to support data migration to SQL Server 2000 on Enterprise Watch List (application designed to trace and report on Single Names and Borrowers).
    - Unit Testing in ETL and data staging.
@@ -156,7 +157,7 @@ PROFESSIONAL EXPERIENCE
 **FULL TIME:** Computer Integrated Manufacturing, Automotive
    - **Employer:** CIMTEK, Burlington, ON.
    - **Role:** Software Integrator, Developer
-   - **Duration:** September 1999 – August 2007
+   - **Duration:** Sep 1999 – Aug 2007
       - Elicited requirement clarifications from the client
       - Designed and integrated software; facilitated customer training; wrote user manuals.
       - Conducted commissioning.
