@@ -165,15 +165,16 @@ PROFESSIONAL EXPERIENCE
    - **Clients:** Bendix Heavy Vehicle, Acuna Mexico; Lear, Detroit, Michigan; Ford, Palmela, Portugal; Jaguar, England.
 
 
-   - **EDUCATION**
+
+**EDUCATION**
       - **COMPUTER SCIENCE GRADUATE DIPLOMA,** Concordia University, Montreal, QC
          - Studied Oracle, Data Base Design, Data Mining, Solaris, Unix, JavaScript, Java
       - **M.SC./B.SC.,** Technology Polytechnic, Gdansk, Poland
          - Electronics Technology, Semiconductor Manufacturing, Analog Active Filters
 
-   - **CERTIFICATIONS**
-      - Karate DSL, Udemy 2024
-      - IBM – Watson Health – Cúram V7.X– BA certification 2021
+**CERTIFICATIONS**
+      - [Karate DSL, Udemy                                  2024](https://www.udemy.com/certificate/UC-99a2a784-3bf5-48ca-8447-d86f033f7467)
+      - [IBM – Watson Health – Cúram V7.X– BA certification 2021](.)
       - AWS Certified Solutions Architect – Associate 2020
       - Oracle Certified Professional Programmer Java 7 SE 2017
       - IBM – Watson Health – Cúram V6.05 – BA certification 2016
