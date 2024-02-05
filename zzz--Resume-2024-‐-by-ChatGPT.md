@@ -167,20 +167,22 @@ PROFESSIONAL EXPERIENCE
 
 
 **EDUCATION**
-      - **COMPUTER SCIENCE GRADUATE DIPLOMA,** Concordia University, Montreal, QC
+- **COMPUTER SCIENCE GRADUATE DIPLOMA,** Concordia University, Montreal, QC
          - Studied Oracle, Data Base Design, Data Mining, Solaris, Unix, JavaScript, Java
-      - **M.SC./B.SC.,** Technology Polytechnic, Gdansk, Poland
+- **M.SC./B.SC.,** Technology Polytechnic, Gdansk, Poland
          - Electronics Technology, Semiconductor Manufacturing, Analog Active Filters
 
 **CERTIFICATIONS**
 - [Karate DSL, Udemy                                  2024](https://www.udemy.com/certificate/UC-99a2a784-3bf5-48ca-8447-d86f033f7467)
 - [IBM – Watson Health – Cúram V7.X– BA certification 2021](.)
-- AWS Certified Solutions Architect – Associate 2020
-      - Oracle Certified Professional Programmer Java 7 SE 2017
-      - IBM – Watson Health – Cúram V6.05 – BA certification 2016
-      - IBM – Smarter Cities – Cúram V6- BA certification 2012
-      - ISTQB: Advanced Level Certification: CTAL-TTA 2009
-      - ISTQB: Foundation Level Certification: CTAL 2008
-   - **LANGUAGES**
-      - English, French, Spanish, and Polish (native).
+- [AWS Certified Solutions Architect – Associate      2020]
+- Oracle Certified Professional Programmer Java 7 SE 2017
+- IBM – Watson Health – Cúram V6.05 – BA certification 2016
+- IBM – Smarter Cities – Cúram V6- BA certification 2012
+- ISTQB: Advanced Level Certification: CTAL-TTA 2009
+- "ISTQB: Foundation Level Certification: CTAL       2008"
+
+
+**LANGUAGES**
+- English, French, Spanish, and Polish (native).
 
