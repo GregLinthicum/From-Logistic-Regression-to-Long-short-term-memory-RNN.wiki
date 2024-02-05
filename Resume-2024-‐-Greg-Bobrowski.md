@@ -174,14 +174,14 @@ PROFESSIONAL EXPERIENCE
          - Electronics Technology, Semiconductor Manufacturing, Analog Active Filters
 
 **CERTIFICATIONS**
-- [Karate DSL, Udemy _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _2024](https://www.udemy.com/certificate/UC-99a2a784-3bf5-48ca-8447-d86f033f7467)
+- [Karate DSL, Udemy _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 2024](https://www.udemy.com/certificate/UC-99a2a784-3bf5-48ca-8447-d86f033f7467)
 - IBM – Watson Health – Cúram V7.X– BA certification _ _ _2021
-- AWS Certified Solutions Architect – Associate........2020
-- Oracle Certified Professional Programmer Java 7 SE...2017
+- AWS Certified Solutions Architect – Associate _ _ _ _ _ _2020
+- Oracle Certified Professional Programmer Java 7 SE _ _ _2017
 - IBM – Watson Health – Cúram V6.05 – BA certification 2016
-- IBM – Smarter Cities – Cúram V6- BA certification....2012
-- ISTQB: Advanced Level Certification: CTAL-TTA........2009
-- ISTQB: Foundation Level Certification: CTA...........2008
+- IBM – Smarter Cities – Cúram V6- BA certification _ _ _2012
+- ISTQB: Advanced Level Certification: CTAL-TTA _ _ _ _ _ _2009
+- ISTQB: Foundation Level Certification: CTA _ _ _ _ _ _ _ _ _2008
 
 
 **LANGUAGES**
