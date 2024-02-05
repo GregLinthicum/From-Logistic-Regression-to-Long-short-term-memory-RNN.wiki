@@ -152,7 +152,8 @@ PROFESSIONAL EXPERIENCE
    - Passed ongoing tests on Anti Money Laundering (AML) and other mandatory trainings.
    - Exclusively UAT testing of loan eligibility determination system of European vendor on behalf of the Canadian bank.
    - **Tools:** HP/MQC, Excel
-   - **INDUSTRY:** Computer Integrated Manufacturing, Automotive
+
+**FULL TIME:** Computer Integrated Manufacturing, Automotive
    - **Employer:** CIMTEK, Burlington, ON.
    - **Role:** Software Integrator, Developer
    - **Duration:** September 1999 – August 2007
@@ -173,7 +174,7 @@ PROFESSIONAL EXPERIENCE
          - Electronics Technology, Semiconductor Manufacturing, Analog Active Filters
 
 **CERTIFICATIONS**
-- [Karate DSL, Udemy                                   2024](https://www.udemy.com/certificate/UC-99a2a784-3bf5-48ca-8447-d86f033f7467)
+- [Karate DSL, Udemy_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _2024](https://www.udemy.com/certificate/UC-99a2a784-3bf5-48ca-8447-d86f033f7467)
 - IBM – Watson Health – Cúram V7.X– BA certification   2021
 - AWS Certified Solutions Architect – Associate        2020
 - Oracle Certified Professional Programmer Java 7 SE   2017
