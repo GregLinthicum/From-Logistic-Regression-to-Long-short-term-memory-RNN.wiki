@@ -142,5 +142,5 @@ Not even 9 minutes to do build, deploy, test
 
 
 [... to be continued](https://www.udemy.com/course/shift-left-accelerating-quality-and-efficiency)
-
+[DevSecOps: OWSAP scanners, linters, Bard driven](https://www.udemy.com/certificate/UC-7f8f0f16-8178-4632-85b6-50028bfbde53)
 
