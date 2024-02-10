@@ -179,5 +179,5 @@ o	Disable Token Auth: Disable checking of tokens with the Docker index (you can 
 4.	S3 Options: If you choose S3 storage, you can configure the following options:
 o	s3_access_key: S3 access key.
 o	s3_secret_key: S3 secret key.
-To set up your own Docker Registry using Catalyst, follow the provided configuration guidelines and choose the appropriate flavor for your use case. You can find the full source code for Catalyst on [GitHub](https://github.com/catalyst-zero/docker-registry)[1](https://github.com/catalyst-zero/docker-registry)
+To set up your own Docker Registry using Catalyst, follow the provided configuration guidelines and choose the appropriate flavor for your use case. You can find the full source code for Catalyst on [GitHub/catalyst-zero](https://github.com/catalyst-zero/docker-registry)
 >
