@@ -175,7 +175,7 @@ PROFESSIONAL EXPERIENCE
          - Electronics Technology, Semiconductor Manufacturing, Analog Active Filters
 
 **CERTIFICATIONS**
-- [Shift Left CI/CD, Udemy _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 2024](https://www.udemy.com/certificate/UC-ac500733-3d97-4d9c-9852-98d65ab76ad3/)
+- [Shift Left CI/CD, Udemy _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 2024](https://www.udemy.com/certificate/UC-ac500733-3d97-4d9c-9852-98d65ab76ad3/)
 - [Karate DSL, Gatling, Udemy _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 2024](https://www.udemy.com/certificate/UC-99a2a784-3bf5-48ca-8447-d86f033f7467)
 - IBM – Watson Health – Cúram V7.X– BA certification _ _ _ 2021
 - AWS Certified Solutions Architect – Associate _ _ _ _ _ _ _ _2020
