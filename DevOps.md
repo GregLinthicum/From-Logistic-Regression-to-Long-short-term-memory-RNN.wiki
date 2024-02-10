@@ -157,4 +157,27 @@ ECS also integrates with X-Ray for request tracing—useful for distributed syst
 [Docker vs VM](https://stackoverflow.com/questions/16047306/how-is-docker-different-from-a-virtual-machine)
 
 ## gossip
+
 Salesforce officially owns Slack (July 2021). Microsoft Teams was born as a competitor to Slack.
+
+## Catalyst - Docker Registry System
+
+Docker Registry System, Catalyst is an open-source project that allows you to store and distribute container images. The Catalyst Docker Registry can run in different flavors, such as development, production, or custom modes. You can configure it using a YAML file, and it supports various storage options, including local storage and integration with Amazon S3. 
+<
+Here are some key details:
+1.	Configuration: The Docker Registry comes with a sample configuration file called config_sample.yml. You can copy this to config.yml and customize it according to your needs. The configuration file defines settings like log levels, storage options, and authentication methods.
+2.	Flavors: The registry can run in different flavors, including:
+o	Common: Used by all other flavors as base settings.
+o	Dev: For development purposes (debug mode).
+o	Prod: For production deployments.
+o	Test: Used by unit tests.
+o	OpenStack: To integrate with OpenStack.
+3.	Authentication Options:
+o	Standalone: Run the server in stand-alone mode, without using the Index service on index.docker.io.
+o	Index Endpoint: Configure the hostname of the Index endpoint (defaults to index.docker.io).
+o	Disable Token Auth: Disable checking of tokens with the Docker index (you can provide your own authentication method).
+4.	S3 Options: If you choose S3 storage, you can configure the following options:
+o	s3_access_key: S3 access key.
+o	s3_secret_key: S3 secret key.
+To set up your own Docker Registry using Catalyst, follow the provided configuration guidelines and choose the appropriate flavor for your use case. You can find the full source code for Catalyst on [GitHub](https://github.com/catalyst-zero/docker-registry)[1](https://github.com/catalyst-zero/docker-registry)
+>
