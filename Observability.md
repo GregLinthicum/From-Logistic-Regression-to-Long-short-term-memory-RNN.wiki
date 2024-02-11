@@ -22,9 +22,9 @@ AWS:
  # Above Kubernetes
 
 
-Helm: Helm is a package manager for Kubernetes that helps users define, install, and manage Kubernetes applications and their dependencies using "charts" - which are packages of pre-configured Kubernetes resources.
+Helm: Helm is a package manager for Kubernetes that helps users define, install, and manage Kubernetes applications and their dependencies using "charts" - which are packages of pre-configured Kubernetes resources. [Helm by Nana](https://www.youtube.com/watch?v=-ykwb1d0DXU)
 
-Istio: Istio is a service mesh platform that provides capabilities for traffic management, security, observability, and policy enforcement for microservices running on Kubernetes. [Istio by (Nana)](https://www.youtube.com/watch?v=16fgzklcF7Y)
+Istio: Istio is a service mesh platform that provides capabilities for traffic management, security, observability, and policy enforcement for microservices running on Kubernetes. [Istio by Nana](https://www.youtube.com/watch?v=16fgzklcF7Y)
 
 Knative: Knative is a platform for building, deploying, and managing serverless workloads on Kubernetes. It provides abstractions for autoscaling, eventing, and building containerized applications without needing to manage the underlying infrastructure directly.
 
