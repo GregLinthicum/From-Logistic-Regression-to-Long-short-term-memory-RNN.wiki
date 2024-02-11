@@ -15,7 +15,7 @@ PROFESSIONAL SUMMARY
 PROFESSIONAL EXPERIENCE
 
 **PROJECT: B2B2C – Salesforce + OpenText based CRM**
-- **Agency:** Fx Innovations
+- **Agency:** Fx Innovation (FxInnovation)
 - **Integrator:** iA Industrial Alliance, Quebec, Canada
 - **Role:** QA Analyst
 - **Duration:** Mar 2022 – Dec 2023
@@ -146,7 +146,7 @@ PROFESSIONAL EXPERIENCE
 - **Duration:** Dec 2007 – Oct 2008
    - Wrote and executed functional test cases in HP/MQC for the Basel II compliant Borrower’s Risk Rating business models and application, FACT.
    - Performed T-SQL Unit Testing to support data migration to SQL Server 2000 on Enterprise Watch List (application designed to trace and report on Single Names and Borrowers).
-   - Unit Testing in ETL and data staging.
+   - SQL Unit Testing in ETL and data staging.
    - Interacted with the client to understand the application to develop functional test plans and scripts.
    - Identified and documented defects and prioritized them based on client input.
    - Performed Functional Testing on the Model Copier utility (for BvDEP’s FACT) and on the Rating Models themselves.
