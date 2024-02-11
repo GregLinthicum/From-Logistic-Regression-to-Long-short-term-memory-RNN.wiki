@@ -19,3 +19,5 @@ AWS:
             b. 1. If you are not using the Amazon ECS-optimized AMI, you will have to edit the /etc/ecs/ecs.config file and add ECS_AVAILABLE_LOGGING_DRIVERS=["json-file","awslogs"] to specify that the awslogs logging driver is available on the container instance.
 
 
+ # Above Kubernetes
+[Service Mesh - Istio (Nana)](https://www.youtube.com/watch?v=16fgzklcF7Y)
