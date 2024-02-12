@@ -189,3 +189,5 @@ PROFESSIONAL EXPERIENCE
 **LANGUAGES**
 - English, French, Spanish, and Polish (native).
 
+
+- [Kubernetes (in progress)](https://www.udemy.com/course/docker-kubernetes-the-practical-guide/)
