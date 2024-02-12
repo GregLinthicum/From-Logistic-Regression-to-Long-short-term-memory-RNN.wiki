@@ -22,14 +22,14 @@ AWS:
  # Above Kubernetes
 
 
-Helm: Helm is a package manager for Kubernetes that helps users define, install, and manage Kubernetes applications and their dependencies using "charts" - which are packages of pre-configured Kubernetes resources. [Helm by Nana](https://www.youtube.com/watch?v=-ykwb1d0DXU)
+Helm: Helm is a **package manager for Kubernetes** that helps users define, install, and manage Kubernetes applications and their dependencies using "charts" - which are packages of pre-configured Kubernetes resources. [Helm by Nana](https://www.youtube.com/watch?v=-ykwb1d0DXU)
 
-Istio: Istio is a service mesh platform that provides capabilities for traffic management, security, observability, and policy enforcement for microservices running on Kubernetes. [Istio by Nana](https://www.youtube.com/watch?v=16fgzklcF7Y)
+Istio: Istio is a service mesh platform that provides capabilities for **traffic management, security, observability**, and policy enforcement for microservices running on Kubernetes. [Istio by Nana](https://www.youtube.com/watch?v=16fgzklcF7Y)
 
-Knative: Knative is a platform for building, deploying, and managing serverless workloads on Kubernetes. It provides abstractions for autoscaling, eventing, and building containerized applications without needing to manage the underlying infrastructure directly.
+Knative: Knative is a platform for building, deploying, and** managing serverless workloads **on Kubernetes. It provides abstractions for autoscaling, eventing, and building containerized applications without needing to manage the underlying infrastructure directly.
 
-Prometheus: Prometheus is a monitoring and alerting toolkit designed for Kubernetes and other containerized environments. It collects metrics from applications and infrastructure, stores them in a time-series database, and provides querying and visualization capabilities.
+Prometheus: Prometheus is a** monitoring and alerting** toolkit designed for Kubernetes and other containerized environments. It collects metrics from applications and infrastructure, stores them in a time-series database, and provides **querying and visualization capabilities**.
 
-KubeFlow: KubeFlow is an open-source platform for machine learning (ML) workflows on Kubernetes. It provides components and abstractions for building, deploying, and managing ML models and pipelines at scale.
+KubeFlow: KubeFlow is an open-source platform for **machine learning** (ML) workflows on Kubernetes. It provides components and abstractions for building, deploying, and managing ML models and pipelines at scale.
 
-Rancher: Rancher is a complete Kubernetes management platform that provides features for cluster provisioning, monitoring, alerting, logging, and multi-cluster management.
+Rancher: Rancher is a complete Kubernetes management platform that provides features for cluster **provisioning, monitoring, alerting**, logging, and multi-cluster management.
