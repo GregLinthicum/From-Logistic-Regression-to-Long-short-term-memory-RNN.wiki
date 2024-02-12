@@ -10,7 +10,7 @@ PROFESSIONAL SUMMARY
 • Over 8 years of experience with the USA:s Health and Human Services implementing Integrated Eligibility Systems with Cúram and Amazon using Kubernetes.
 • QA Financial software based on Microservices, AWS.
 • Cúram 6 and Cúram 7 certified BA, AWS certified.
-• Recent skills: Python. Salesforce SOQL, OpenText.
+• Recent skills: Python. Salesforce SOQL, OpenText, AzureDevOps, Git.
 
 PROFESSIONAL EXPERIENCE
 
@@ -19,7 +19,7 @@ PROFESSIONAL EXPERIENCE
 - **Integrator:** iA Industrial Alliance, Quebec, Canada
 - **Role:** QA Analyst
 - **Duration:** Mar 2022 – Dec 2023
-   - Provides Analysis, Test Case Writing and Execution on behalf on iA for two projects integrated by Accenture, PWC and KPMG. Framework for CRM is Salesforce. Process tool: Miro and Azure DevOps. Responsibilities: acceptance of Java+ Selenium based Test Automation provided by Accenture. Porting Automation from Eclipse to Visual Studio. Writing extended reporting for data in Azure DevOps using the Azure DevOps REST API and C#. Integration Testing based on Kafka. Testing the integration of OpenText Content Server with Salesforce.
+   - Provides Analysis, Test Case Writing and Execution on behalf on iA for two projects integrated by Accenture, PWC and KPMG. Framework for CRM is Salesforce. Process tool: Miro and Azure DevOps. Responsibilities: acceptance of Java+ Selenium based Test Automation provided by Accenture. Porting Automation from Eclipse to Visual Studio. Writing extended reporting for data in Azure DevOps using the REST API, Git and C# . Integration Testing based on Kafka. Testing the integration of OpenText Content Server with Salesforce.
 
 **PROJECT: Digital Transformation**
 - **Agency:** Cofomo
