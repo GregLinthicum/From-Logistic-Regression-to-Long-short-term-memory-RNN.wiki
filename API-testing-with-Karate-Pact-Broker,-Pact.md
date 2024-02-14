@@ -146,7 +146,6 @@ Not even 9 minutes to do build, deploy, test
 
 - [Shift Left, DevOps Workflows, Quality Engineering (certif)](https://www.udemy.com/certificate/UC-ac500733-3d97-4d9c-9852-98d65ab76ad3/)
 
-- [DevSecOps: OWSAP scanners, linters, Bard driven (certif)](https://www.udemy.com/certificate/UC-7f8f0f16-8178-4632-85b6-50028bfbde53)
+- [DevSecOps: OWSAP scanners, linters, Bard Genaratibe AI in Testing (certif)](https://www.udemy.com/certificate/UC-7f8f0f16-8178-4632-85b6-50028bfbde53)
 
 - [Kubernetes (in progress)](https://www.udemy.com/course/docker-kubernetes-the-practical-guide/)
-
