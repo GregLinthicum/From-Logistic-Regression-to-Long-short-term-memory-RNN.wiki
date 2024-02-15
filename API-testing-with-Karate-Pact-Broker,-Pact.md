@@ -151,6 +151,12 @@ Not even 9 minutes to do build, deploy, test
 
 ### Kubernetes
 
-![lesson #188 Running Kubernetes Cluster on Desktop PC](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_188_Runing_Kubernetes_on_the_Desktop.JPG)
+![Lesson #188 Running Kubernetes Cluster on Desktop PC](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_188_Runing_Kubernetes_on_the_Desktop.JPG)
+
+![Lesson #191 got access via Cluster's Load Balancer IP](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_191_got_acces_via_Cluster's_Load_Balancer_IP.JPG)
+
+..
+
+
 
 - [Kubernetes (in progress)](https://www.udemy.com/course/docker-kubernetes-the-practical-guide/)
