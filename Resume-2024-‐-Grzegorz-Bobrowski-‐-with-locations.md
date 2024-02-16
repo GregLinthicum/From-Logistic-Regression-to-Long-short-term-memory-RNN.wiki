@@ -42,7 +42,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 - **Role Description: Lutte Contre Blanchiment d’Argent. (AML, Anti-Money Laundering)**
    - Responsible for preparing data and test cases for testing of the daily intake of data from third parties to Actimize. Technically ETL Testing one stage at a time.
    - Tools: JIRA, Confluence, MS Teams, Jenkins, scripting, Oracle, Toad.
-
+- **COTS:** NICE Actimize
 
 
 **Job Title:** Computer System Analyst, SDET
