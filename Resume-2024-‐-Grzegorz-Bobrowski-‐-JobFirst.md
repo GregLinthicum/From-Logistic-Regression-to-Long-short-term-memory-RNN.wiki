@@ -21,7 +21,7 @@ PROFESSIONAL EXPERIENCE
    - Provides Analysis, Test Case Writing and Execution on behalf on iA for two projects integrated by Accenture, PWC and KPMG. Framework for CRM is Salesforce. Process tool: Miro and Azure DevOps. Responsibilities: acceptance of Java+ Selenium based Test Automation provided by Accenture. Porting Automation from Eclipse to Visual Studio. VSCode, Cucumber, SpecFlow. Writing extended reporting for data in Azure DevOps using the REST API, Git and C# . Integration Testing based on Kafka. Testing the integration of OpenText Content Server with Salesforce.
 
 
-#**Job Title:** PySpark developer
+**Job Title:** PySpark developer
 - **Compamy:** Ministry of the Family -Quebec, Cofomo
 - **From:** Nov 2021 **To:**  Feb 2022
 -- **Role Descriptopn: Digital Transformation**
@@ -32,7 +32,7 @@ PROFESSIONAL EXPERIENCE
 **Job Title:** QA Analyst
 - **Company:** Desjardins Movement, Montreal, CGI
 - **From:** Jan 2021 *To:** Oct 2021
-**Role Descriptopn: Lutte Contre Blanchiment d’Argent. (AML, Anti-Money Laundering)**
+- **Role Descriptopn: Lutte Contre Blanchiment d’Argent. (AML, Anti-Money Laundering)**
    - Responsible for preparing data and test cases for testing of the daily intake of data from third parties to Actimize. Technically ETL Testing one stage at a time.
    - Tools: JIRA, Confluence, MS Teams, Jenkins, scripting, Oracle, Toad.
 
