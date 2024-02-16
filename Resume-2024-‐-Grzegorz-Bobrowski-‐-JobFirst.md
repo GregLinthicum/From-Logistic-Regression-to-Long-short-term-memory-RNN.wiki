@@ -187,7 +187,7 @@ PROFESSIONAL EXPERIENCE
       - Conducted commissioning.
       - Migrated two multi-station production and quality control systems – data and stored procedures on the active manufacturing line for breaks for tracks. Target DB: Oracle
       - Developed interfaces using WinSock programming, instrumentation and robot system interfacing – C++
-   - **Tools:** Borland C++ Compiler, Inter Base, and Oracle 9
+   - **Tools:** Borland C++ Compiler, Inter Base, and Oracle 9, CAN (CANAlyzer)
    - **Clients:** Bendix Heavy Vehicle, Acuna Mexico; Lear, Detroit, Michigan; Ford, Palmela, Portugal; Jaguar, England.
 
 
