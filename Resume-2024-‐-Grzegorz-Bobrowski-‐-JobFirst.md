@@ -180,7 +180,7 @@ PROFESSIONAL EXPERIENCE
 **Job Title:** Software Integrator, Developer (C++) 
 - **Company:** CIMTEK, Burlington, ON.
 - **From:** Sep 1999 **To:** Aug 2007
-**Role Description:** FULL TIME: Computer Integrated Manufacturing, Automotive
+- **Role Description:** FULL TIME: Computer Integrated Manufacturing, Automotive
       - Elicited requirement clarifications from the client
       - Designed and integrated software; facilitated customer training; wrote user manuals.
       - Conducted commissioning.
