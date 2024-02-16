@@ -26,24 +26,24 @@ PROFESSIONAL EXPERIENCE
 **Job Title:** PySpark developer
 - **Compamy:** Ministry of the Family -Quebec, Cofomo
 - **From:** Nov 2021 **To:**  Feb 2022
-- **Role Descriptopn: Digital Transformation**
+- **Role Description: Digital Transformation**
    - Responsible for porting stored procedures from Oracle SQL to AWS Glue PySpark
    - Tools: JIRA, Confluence, MS Teams, Oracle, Toad, Spark, PySpark, Jupyter Notebook, Glue Studio, curl.
 
 
 **Job Title:** QA Analyst
 - **Company:** Desjardins Movement, Montreal, CGI
-- **From:** Jan 2021 *To:** Oct 2021
-- **Role Descriptopn: Lutte Contre Blanchiment d’Argent. (AML, Anti-Money Laundering)**
+- **From:** Jan 2021 **To:** Oct 2021
+- **Role Description: Lutte Contre Blanchiment d’Argent. (AML, Anti-Money Laundering)**
    - Responsible for preparing data and test cases for testing of the daily intake of data from third parties to Actimize. Technically ETL Testing one stage at a time.
    - Tools: JIRA, Confluence, MS Teams, Jenkins, scripting, Oracle, Toad.
 
 
 
 **Job Title:** Computer System Analyst, SDET
-- **Company:** State of Maryland, Department of Human Services (DHS), eSystems
+- **Company:** State of Maryland, Department of Human Services (DHS), eSystems Inc.
 - **From:** Jul 2019 **To:** Jan 2021
-**Role Descriptopn: MDThink – On AWS based consortium of systems that is built following SAFe methodology acts within CSA, Child Support Administration Financial team.**
+- **Role Description: MDThink – On AWS based consortium of systems that is built following SAFe methodology acts within CSA, Child Support Administration Financial team.**
    - Responsible for testing interfaces (referrals, New Hires, SDU, Credit Bureau.)
    - Provided TestNG /Java/Maven based Automation for regression and data generation.
    - Tested rules hosted in Corticon Rules Engine.
@@ -54,21 +54,19 @@ PROFESSIONAL EXPERIENCE
 
 
 **Job Title:** Computer System Analyst
-- **Client:** State of South Carolina, Department of Human Services, SCDHHS
-- **Integrator:** eSystems and IBM
-- **Role:** Computer System Analyst
-- **Duration:** Aug 2018 – May 2019
-**Role Descriptopn: Member Management Replacement Project (MMRP) –Traditional Non-MAGI Healthcare Eligibility Determination System for Aged, Blind and Disabled**
+- **Company:** State of South Carolina, Department of Human Services, (SCDHHS), eSystems Inc. and IBM
+- **From:** Aug 2018 **To:** May 2019
+**Role Description: Member Management Replacement Project (MMRP) –Traditional Non-MAGI Healthcare Eligibility Determination System for Aged, Blind and Disabled**
    - Wrote and executed Test Cases for traditional Medicaid Determination Aged, Blind and Disabled (SLMB, QI, QDWI, Pickle ABD-1977, 1619(B), Early Widower, Adult Child, …).
    - Wrote scripts (Java) to facilitate and streamline bulk uploads of issues in Excel to JIRA.
    - Automated extracting of bodies of requirements from MS Word and uploading them to JIRA. Automated uploading TC from Excel to JIRA including creating building traceability matrix in three level hierarchies (VBA, regex).
    - Reviewed and executed UAT scripts before transmittal to UAT team.
 
-**Role Descriptopn: EEF – Eligibility and Enrollment Framework, Medicaid**
-- **Client:** State of Arkansas, Department of Human Services, Healthcare Eligibility Determination.
-- **Integrator:** eSystems Inc.
-- **Role:** Computer System Analyst
-- **Duration:** Apr 2015 – Aug 12, 2018
+
+**Job Title:** Computer System Analyst
+- **Company:** State of Arkansas, Department of Human Services, eSystems Inc.
+- **From:** Apr 2015 **To:**  Aug 12, 2018
+- **Role Description: EEF – Eligibility and Enrollment Framework, Medicaid**
    - Involved mainly in FFM/CMS interface, Person Match, Legacy Systems migration, Supervisors Dashboard (BI), as well as, exchange of eligibility segments with MMIS.
    - Wrote EBCDIC to ASCII converters for Mainframe interface testing. DB2 hosted.
    - Maintained library of FFM XML payloads for traffic/emulation with/of Federal Hub.
@@ -81,12 +79,12 @@ PROFESSIONAL EXPERIENCE
    - Tools used: IBM Data Studio, JIRA 6.0/101 on Atlassian Confluence 5.7.3., SoapUI, JAMA, Eclipse/Java 7/8, Jenkins, Selenium, curl, WSDL, and command line scripting, Jenkins.
    - Methodology: Agile-scrum, Web Service API testing, XML/XSL, SOAP, JSON
 
-**Role Descriptopn: CASS - Consolidated Assistance and Support Services – CGIS**
-- **Client:** State of New Jersey, Department of Human Services
-- **Integrator:** HP
-- **Role:** Computer System Analyst, eSystems Inc.
-- **Duration:** Sep 2011 – Dec 2012
--  AND  Jan 2014  – Nov 2014
+
+
+**Job Title:** Computer System Analyst
+- **Company:** State of New Jersey, Department of Human Services, HP, eSystems Inc.
+- **From:** Jan 2014 **To:**  Nov 2014
+- **Role Description: CASS - Consolidated Assistance and Support Services – CGIS**
    - QA Analyst part of the CASS initiative used by 8500 social workers, which managed 60 assistance programs for 1.5 million recipients. The main programs were: TANF, SNAP, Child Care, Medicaid and NJ Family Care with interface to MMIS. NJ CASS is built on IBM’s framework.
    - Mainly responsible for testing the Disbursements and Overpayments functionalities within Rules Engine based Eligibility System which disbursed around one billion dollars per month.
    - Overpayment management included recoupment and recovery (tax interception and referral to collection agencies).
@@ -97,11 +95,12 @@ PROFESSIONAL EXPERIENCE
    - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
    - **Methodology:** Agile-scrum
 
-**Role Descriptopn: JUS-IT (type: SACWIS)**
-- **Client:** BSFI, Free City-State of Hamburg’s Department of Child and Family
-- **Integrator:** IBM
-- **Role:** Computer System Analyst, IBM
-- **Duration:** Jan 2013 - Dec 2013
+
+
+**Job Title:** Computer System Analyst
+- **Company:** BSFI, Free City-State of Hamburg’s Department of Child and Family, IBM, Hays
+- **From:** Jan 2013 - Dec 2013
+- **Role Description: JUS-IT (type: SACWIS)**
    - Conducted migration of project artifacts from HP QC to IBM’s RQM.
    - Used DB2 queries to identify Cases that satisfy Test Data preconditions or other suitable data sets for analysis needed.
    - Conducted batch execution analyses and error logs scanning for defect supporting details.
@@ -113,11 +112,28 @@ PROFESSIONAL EXPERIENCE
    - **Tools:** HP QC, RQM, and Selenium.
    - **Methodology:** Agile-scrum
 
-**Role Descriptopn: Linkin Child Protection and Benefit Eligibility System**
-- **Client:** Government of Saskatchewan, MSS, ITO, Regina, SK4
-- **Integrator:** Government and SAIC
-- **Role:** Computer System Analyst, eSystems Inc.
-- **Duration:** Sep 2010 – Aug 2011
+
+**Job Title:** Computer System Analyst
+- **Company:** State of New Jersey, Department of Human Services, HP, eSystems Inc.
+- **From:** Sep 2011 **To:**  Dec 2012
+- **Role Description: CASS - Consolidated Assistance and Support Services – CGIS**
+   - QA Analyst part of the CASS initiative used by 8500 social workers, which managed 60 assistance programs for 1.5 million recipients. The main programs were: TANF, SNAP, Child Care, Medicaid and NJ Family Care with interface to MMIS. NJ CASS is built on IBM’s framework.
+   - Mainly responsible for testing the Disbursements and Overpayments functionalities within Rules Engine based Eligibility System which disbursed around one billion dollars per month.
+   - Overpayment management included recoupment and recovery (tax interception and referral to collection agencies).
+   - Conducted Analysis of Change Requests to design minimal sets of Test Cases.
+   - Updated the Financial High-Level Design and Financial Detailed Design for payment and overpayment functionalities included in Change Requests.
+   - Designed Manual Test Scripts and Test Suites for the benefit Disbursement and Overpayment recovery subsystems.
+   - Qualified scripts for transfer to UAT as starting flows for further versioning
+   - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
+   - **Methodology:** Agile-scrum
+
+
+
+
+**Job Title:** Computer System Analyst
+- **Company:** Government of Saskatchewan (MSS), SAIC, eSystems Inc.
+- **From:** Sep 2010 **To:**  Aug 2011
+- **Role Description: Linkin Child Protection and Benefit Eligibility System**
    - Performed Functional Testing of the large confidential records keeping system for Child Protection Software System (Legal, Investigation and Placement information).
    - Identified defects in the system and prioritized them according to severity and priority.
    - Coordinated with developers to traverse defect life cycles in minimal time.
@@ -128,10 +144,11 @@ PROFESSIONAL EXPERIENCE
    - **Tools:** QTP, TeamStar, and SAP Payments Systems
    - **Methodology:** Agile-scrum
 
-**Role Descriptopn: Web Publishing**
-- **Employer:** TSAVO/Moxy Media, Guelph, ON.
-- **Role:** Computer System Analyst, PROCOM
-- **Duration:** Dec 2008 – Jul 2010
+
+**Job Title:** QA Analyst, Tester
+- **Company:** TSAVO/Moxy Media, PROCOM
+- **From:** Dec 2008 **To:** Jul 2010
+- **Role Description: FULL TIME: Web Publishing**
    - Performed Exploratory Testing and Designed Functional Tests.
    - Provided QA work for 5 developers.
    - Conducted Technical analysis and implemented test tools based on Visual Studio 2008/2010/ TFS [in C#], SQL Server 2005/2008, T-SQL, C#
@@ -144,11 +161,11 @@ PROFESSIONAL EXPERIENCE
    - **Tools:** Visual Studio 2008/2010 Microsoft Team Foundation Server (TFS), SQL Server 2005/2008, Excel, and Selenium in C#, Coverity.
    - **Methodology:** Agile-scrum
 
-**Role Descriptopn: BvDEP FACT’s model migration tool, and ETL for Watch List**
-- **Client:** Royal Bank of Canada (RBC), Toronto, ON
-- **Integrator:** Royal Bank
-- **Role:** Eligibility Models Tester, Modis
-- **Duration:** Dec 2007 – Oct 2008
+
+**Job Title:** QA Analyst, Tester
+- **Company:** Royal Bank of Canada (RBC), Modis
+- **From:** Dec 2007 **To:** Oct 2008
+- **Role Description: BvDEP FACT’s model migration tool, and ETL for Watch List**
    - Wrote and executed functional test cases in HP/MQC for the Basel II compliant Borrower’s Risk Rating business models and application, FACT.
    - Performed T-SQL Unit Testing to support data migration to SQL Server 2000 on Enterprise Watch List (application designed to trace and report on Single Names and Borrowers).
    - SQL Unit Testing in ETL and data staging.
@@ -160,10 +177,10 @@ PROFESSIONAL EXPERIENCE
    - **Tools:** HP/MQC, Excel
 
 
-**FULL TIME:: Role Descriptopn:** Computer Integrated Manufacturing, Automotive
-   - **Employer:** CIMTEK, Burlington, ON.
-   - **Role:** Software Integrator, Developer
-   - **Duration:** Sep 1999 – Aug 2007
+**Job Title:** Software Integrator, Developer (C++) 
+- **Company:** CIMTEK, Burlington, ON.
+- **From:** Sep 1999 **To:** Aug 2007
+**Role Description:** FULL TIME: Computer Integrated Manufacturing, Automotive
       - Elicited requirement clarifications from the client
       - Designed and integrated software; facilitated customer training; wrote user manuals.
       - Conducted commissioning.
