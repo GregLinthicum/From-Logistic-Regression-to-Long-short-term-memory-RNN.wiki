@@ -1,4 +1,5 @@
-Greg Bobrowski, M.Sc. / B.Sc.
+### Greg Bobrowski, M.Sc. / B.Sc.
+
 Land Line: (905)-517-0835 (messages only)
 grzegorz.v.bobrowski@gmail.com
 Canada
@@ -18,6 +19,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** QA Analyst / UAT Lead
 - **Company:** iA Industrial Alliance, Quebec, Canada, Fx Innovation (FxInnovation)
 - **From:** Mar 2022  **To:** Dec 2023
+- **Location:** Quebec City (Remote)
 - **Role Description: B2B2C – Salesforce + OpenText based CRM**
    - Provides Analysis, Test Case Writing and Execution on behalf on iA for two projects integrated by Accenture, PWC and KPMG. Framework for CRM is Salesforce. Process tool: Miro and Azure DevOps. Responsibilities: acceptance of Java+ Selenium based Test Automation provided by Accenture. Porting Automation from Eclipse to Visual Studio. VSCode, Cucumber, SpecFlow. Writing extended reporting for data in Azure DevOps using the REST API, Git and C# . Integration Testing based on Kafka. Testing the integration of OpenText Content Server with Salesforce.
 
@@ -26,6 +28,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** PySpark developer
 - **Compamy:** Ministry of the Family -Quebec, Cofomo
 - **From:** Nov 2021 **To:**  Feb 2022
+- **Location:** Montreal (Remote)
 - **Role Description: Digital Transformation**
    - Responsible for porting stored procedures from Oracle SQL to AWS Glue PySpark
    - Tools: JIRA, Confluence, MS Teams, Oracle, Toad, Spark, PySpark, Jupyter Notebook, Glue Studio, curl.
@@ -34,6 +37,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** QA Analyst
 - **Company:** Desjardins Movement, Montreal, CGI
 - **From:** Jan 2021 **To:** Oct 2021
+- **Location:** Montreal (Remote)
 - **Role Description: Lutte Contre Blanchiment d’Argent. (AML, Anti-Money Laundering)**
    - Responsible for preparing data and test cases for testing of the daily intake of data from third parties to Actimize. Technically ETL Testing one stage at a time.
    - Tools: JIRA, Confluence, MS Teams, Jenkins, scripting, Oracle, Toad.
@@ -43,6 +47,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** Computer System Analyst, SDET
 - **Company:** State of Maryland, Department of Human Services (DHS), eSystems Inc.
 - **From:** Jul 2019 **To:** Jan 2021
+- **Location:** Linthicum Heights, MD (Onsite)
 - **Role Description: MDThink – On AWS based consortium of systems that is built following SAFe methodology acts within CSA, Child Support Administration Financial team.**
    - Responsible for testing interfaces (referrals, New Hires, SDU, Credit Bureau.)
    - Provided TestNG /Java/Maven based Automation for regression and data generation.
@@ -56,6 +61,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** Computer System Analyst
 - **Company:** State of South Carolina, Department of Human Services, (SCDHHS), eSystems Inc. and IBM
 - **From:** Aug 2018 **To:** May 2019
+- **Location:** Columbia, SC (Onsite)
 **Role Description: Member Management Replacement Project (MMRP) –Traditional Non-MAGI Healthcare Eligibility Determination System for Aged, Blind and Disabled**
    - Wrote and executed Test Cases for traditional Medicaid Determination Aged, Blind and Disabled (SLMB, QI, QDWI, Pickle ABD-1977, 1619(B), Early Widower, Adult Child, …).
    - Wrote scripts (Java) to facilitate and streamline bulk uploads of issues in Excel to JIRA.
@@ -66,6 +72,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** Computer System Analyst
 - **Company:** State of Arkansas, Department of Human Services, eSystems Inc.
 - **From:** Apr 2015 **To:**  Aug 12, 2018
+- **Location:** Little Rock, AR (Onsite)
 - **Role Description: EEF – Eligibility and Enrollment Framework, Medicaid**
    - Involved mainly in FFM/CMS interface, Person Match, Legacy Systems migration, Supervisors Dashboard (BI), as well as, exchange of eligibility segments with MMIS.
    - Wrote EBCDIC to ASCII converters for Mainframe interface testing. DB2 hosted.
@@ -84,6 +91,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** Computer System Analyst
 - **Company:** State of New Jersey, Department of Human Services, HP, eSystems Inc.
 - **From:** Jan 2014 **To:**  Nov 2014
+- **Location:** Mount Laurel, NJ (Onsite)
 - **Role Description: CASS - Consolidated Assistance and Support Services – CGIS**
    - QA Analyst part of the CASS initiative used by 8500 social workers, which managed 60 assistance programs for 1.5 million recipients. The main programs were: TANF, SNAP, Child Care, Medicaid and NJ Family Care with interface to MMIS. NJ CASS is built on IBM’s framework.
    - Mainly responsible for testing the Disbursements and Overpayments functionalities within Rules Engine based Eligibility System which disbursed around one billion dollars per month.
@@ -100,6 +108,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** Computer System Analyst
 - **Company:** BSFI, Free City-State of Hamburg’s Department of Child and Family, IBM, Hays
 - **From:** Jan 2013 - Dec 2013
+- **Location:** Hamburg, Germany (Onsite)
 - **Role Description: JUS-IT (type: SACWIS)**
    - Conducted migration of project artifacts from HP QC to IBM’s RQM.
    - Used DB2 queries to identify Cases that satisfy Test Data preconditions or other suitable data sets for analysis needed.
@@ -116,6 +125,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** Computer System Analyst
 - **Company:** State of New Jersey, Department of Human Services, HP, eSystems Inc.
 - **From:** Sep 2011 **To:**  Dec 2012
+- **Location:** Mount Laurel, NJ (Onsite)
 - **Role Description: CASS - Consolidated Assistance and Support Services – CGIS**
    - QA Analyst part of the CASS initiative used by 8500 social workers, which managed 60 assistance programs for 1.5 million recipients. The main programs were: TANF, SNAP, Child Care, Medicaid and NJ Family Care with interface to MMIS. NJ CASS is built on IBM’s framework.
    - Mainly responsible for testing the Disbursements and Overpayments functionalities within Rules Engine based Eligibility System which disbursed around one billion dollars per month.
@@ -133,6 +143,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** Computer System Analyst
 - **Company:** Government of Saskatchewan (MSS), SAIC, eSystems Inc.
 - **From:** Sep 2010 **To:**  Aug 2011
+- **Location:** Regina, SK (Onsite)
 - **Role Description: Linkin Child Protection and Benefit Eligibility System**
    - Performed Functional Testing of the large confidential records keeping system for Child Protection Software System (Legal, Investigation and Placement information).
    - Identified defects in the system and prioritized them according to severity and priority.
@@ -148,6 +159,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** QA Analyst, Tester
 - **Company:** TSAVO/Moxy Media, PROCOM
 - **From:** Dec 2008 **To:** Jul 2010
+- **Location:** Guelph, ON (Onsite)
 - **Role Description: FULL TIME: Web Publishing**
    - Performed Exploratory Testing and Designed Functional Tests.
    - Provided QA work for 5 developers.
@@ -165,6 +177,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** QA Analyst, Tester
 - **Company:** Royal Bank of Canada (RBC), Modis
 - **From:** Dec 2007 **To:** Oct 2008
+- **Location:** Toronto, ON (Onsite)
 - **Role Description: BvDEP FACT’s model migration tool, and ETL for Watch List**
    - Wrote and executed functional test cases in HP/MQC for the Basel II compliant Borrower’s Risk Rating business models and application, FACT.
    - Performed T-SQL Unit Testing to support data migration to SQL Server 2000 on Enterprise Watch List (application designed to trace and report on Single Names and Borrowers).
@@ -180,7 +193,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** Software Integrator, Developer (C++) 
 - **Company:** Computer Integrated Manufacturing (CIMTEK)
 - **From:** Sep 1999 **To:** Aug 2007
-- **Location:** Burlington, ON
+- **Location:** Burlington, ON (Onsite)
 - **Role Description:** FULL TIME: Computer Integrated Manufacturing, Automotive
       - Elicited requirement clarifications from the client
       - Designed and integrated software; facilitated customer training; wrote user manuals.
