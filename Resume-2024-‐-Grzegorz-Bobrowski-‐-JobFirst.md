@@ -14,20 +14,19 @@ PROFESSIONAL SUMMARY
 
 PROFESSIONAL EXPERIENCE
 
-**PROJECT: B2B2C – Salesforce + OpenText based CRM**
-- **Agency:** Fx Innovation (FxInnovation)
-- **Integrator:** iA Industrial Alliance, Quebec, Canada
-- **Role:** QA Analyst
-- **Duration:** Mar 2022 – Dec 2023
+**Role:** QA Analyst / UAT Lead
+- **Company:** iA Industrial Alliance, Quebec, Canada, Fx Innovation (FxInnovation)
+- **From:** Mar 2022  **To:** Dec 2023
+**Role Description: B2B2C – Salesforce + OpenText based CRM**
    - Provides Analysis, Test Case Writing and Execution on behalf on iA for two projects integrated by Accenture, PWC and KPMG. Framework for CRM is Salesforce. Process tool: Miro and Azure DevOps. Responsibilities: acceptance of Java+ Selenium based Test Automation provided by Accenture. Porting Automation from Eclipse to Visual Studio. VSCode, Cucumber, SpecFlow. Writing extended reporting for data in Azure DevOps using the REST API, Git and C# . Integration Testing based on Kafka. Testing the integration of OpenText Content Server with Salesforce.
 
-**PROJECT: Digital Transformation**
-- **Agency:** Cofomo
-- **Integrator:** Ministry of the Family, Quebec, Canada
-- **Role:** PySpark developer
-- **Duration:** Nov 2021 – Feb 2022
+**Job Title:** PySpark developer
+- **Compamy:** Ministry of the Family -Quebec, Cofomo
+- **From:** Nov 2021 **To:**  Feb 2022
+-- **Role Descriptopn: Digital Transformation**
    - Responsible for porting stored procedures from Oracle SQL to AWS Glue PySpark
    - Tools: JIRA, Confluence, MS Teams, Oracle, Toad, Spark, PySpark, Jupyter Notebook, Glue Studio, curl.
+
 
 **PROJECT: Lutte Contre Blanchiment d’Argent. (AML, Anti-Money Laundering)**
 - **Agency:** CGI
