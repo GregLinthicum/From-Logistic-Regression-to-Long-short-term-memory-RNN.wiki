@@ -5,7 +5,7 @@ Canada
 
 Computer System Analyst able to lead and contribute significantly at every SDLC phase from interface testing to UAT and post-production. Focused on project goals and strategies set by the organization.
 
-## PROFESSIONAL SUMMARY
+### PROFESSIONAL SUMMARY
 
 • Over 20 years of extensive experience in Analyzing large, fast-paced application delivery engagements using full Software Development Lifecycle (SDLC) processes and implemented Agile methodologies with continuous integration.
 • Over 8 years of experience with the USA:s Health and Human Services implementing Integrated Eligibility Systems with Cúram and Amazon using Kubernetes and RDBMS.
@@ -13,7 +13,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 • Cúram 6 and Cúram 7 certified BA, AWS certified.
 • Recent skills: Python. Salesforce SOQL, OpenText, AzureDevOps, Git.
 
-## PROFESSIONAL EXPERIENCE
+### PROFESSIONAL EXPERIENCE
 
 **Job Title:** QA Analyst / UAT Lead
 - **Company:** iA Industrial Alliance, Quebec, Canada, Fx Innovation (FxInnovation)
