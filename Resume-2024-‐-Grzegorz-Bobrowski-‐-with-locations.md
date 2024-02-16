@@ -19,25 +19,25 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 **Job Title:** QA Analyst / UAT Lead
 - **Company:** iA Industrial Alliance, Quebec, Canada, Fx Innovation (FxInnovation)
 - **From:** Mar 2022  **To:** Dec 2023
-- **Location:** Quebec City (Remote)
+- **Location:** Quebec City, PQ (Remote)
 - **Role Description: B2B2C – Salesforce + OpenText based CRM**
    - Provides Analysis, Test Case Writing and Execution on behalf on iA for two projects integrated by Accenture, PWC and KPMG. Framework for CRM is Salesforce. Process tool: Miro and Azure DevOps. Responsibilities: acceptance of Java+ Selenium based Test Automation provided by Accenture. Porting Automation from Eclipse to Visual Studio. VSCode, Cucumber, SpecFlow. Writing extended reporting for data in Azure DevOps using the REST API, Git and C# . Integration Testing based on Kafka. Testing the integration of OpenText Content Server with Salesforce.
-
+- **Cloud:** Azure
 
 
 **Job Title:** PySpark developer
 - **Compamy:** Ministry of the Family -Quebec, Cofomo
 - **From:** Nov 2021 **To:**  Feb 2022
-- **Location:** Montreal (Remote)
+- **Location:** Montreal, PQ (Remote)
 - **Role Description: Digital Transformation**
    - Responsible for porting stored procedures from Oracle SQL to AWS Glue PySpark
    - Tools: JIRA, Confluence, MS Teams, Oracle, Toad, Spark, PySpark, Jupyter Notebook, Glue Studio, curl.
-
+- **Cloud:** AWS
 
 **Job Title:** QA Analyst
 - **Company:** Desjardins Movement, Montreal, CGI
 - **From:** Jan 2021 **To:** Oct 2021
-- **Location:** Montreal (Remote)
+- **Location:** Montreal, PQ (Remote)
 - **Role Description: Lutte Contre Blanchiment d’Argent. (AML, Anti-Money Laundering)**
    - Responsible for preparing data and test cases for testing of the daily intake of data from third parties to Actimize. Technically ETL Testing one stage at a time.
    - Tools: JIRA, Confluence, MS Teams, Jenkins, scripting, Oracle, Toad.
@@ -55,7 +55,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Testing functionalities during migration from Amazon Elastic Container System (ECS) to Kubernetes based service (EKS).
    - Testing responses to Microservices via RESTful API calls using Postman (mainly POST).
    - Tools: Postman, Unix Bash, WinSCP, Git, VersionOne, TestNG/Selenium, JIRA, Splunk
-
+- **Cloud:** AWS
 
 
 **Job Title:** Computer System Analyst
@@ -67,6 +67,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Wrote scripts (Java) to facilitate and streamline bulk uploads of issues in Excel to JIRA.
    - Automated extracting of bodies of requirements from MS Word and uploading them to JIRA. Automated uploading TC from Excel to JIRA including creating building traceability matrix in three level hierarchies (VBA, regex).
    - Reviewed and executed UAT scripts before transmittal to UAT team.
+- **COTS:** Cúram ( Curam )
 
 
 **Job Title:** Computer System Analyst
@@ -85,7 +86,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Assisted UAT testers with technicalities. Performed selected UAT tests.
    - Tools used: IBM Data Studio, JIRA 6.0/101 on Atlassian Confluence 5.7.3., SoapUI, JAMA, Eclipse/Java 7/8, Jenkins, Selenium, curl, WSDL, and command line scripting, Jenkins.
    - Methodology: Agile-scrum, Web Service API testing, XML/XSL, SOAP, JSON
-
+- **COTS:** Cúram ( Curam )
 
 
 **Job Title:** Computer System Analyst
@@ -102,7 +103,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Qualified scripts for transfer to UAT as starting flows for further versioning
    - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
    - **Methodology:** Agile-scrum
-
+- **COTS:** Cúram ( Curam )
 
 
 **Job Title:** Computer System Analyst
@@ -120,6 +121,8 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Post-production UAT testing in direct cooperation with Client’s BA(s) and SME(s)
    - **Tools:** HP QC, RQM, and Selenium.
    - **Methodology:** Agile-scrum
+- **COTS:** Cúram ( Curam )
+
 
 
 **Job Title:** Computer System Analyst
@@ -136,7 +139,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Qualified scripts for transfer to UAT as starting flows for further versioning
    - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
    - **Methodology:** Agile-scrum
-
+- **COTS:** Cúram ( Curam )
 
 
 
@@ -154,6 +157,8 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Directly performed UAT testing in cooperation with SME(s) and government’s BA(s).
    - **Tools:** QTP, TeamStar, and SAP Payments Systems
    - **Methodology:** Agile-scrum
+- **COTS:** Cúram ( Curam )
+
 
 
 **Job Title:** QA Analyst, Tester
@@ -172,6 +177,8 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Post-production UAT testing of business intelligence and performance monitoring subsystems (internal UAT)
    - **Tools:** Visual Studio 2008/2010 Microsoft Team Foundation Server (TFS), SQL Server 2005/2008, Excel, and Selenium in C#, Coverity.
    - **Methodology:** Agile-scrum
+
+
 
 
 **Job Title:** QA Analyst, Tester
