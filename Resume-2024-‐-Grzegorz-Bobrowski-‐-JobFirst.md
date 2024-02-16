@@ -14,6 +14,7 @@ PROFESSIONAL SUMMARY
 
 PROFESSIONAL EXPERIENCE
 
+
 **Job Title:** QA Analyst / UAT Lead
 - **Company:** iA Industrial Alliance, Quebec, Canada, Fx Innovation (FxInnovation)
 - **From:** Mar 2022  **To:** Dec 2023
@@ -21,10 +22,11 @@ PROFESSIONAL EXPERIENCE
    - Provides Analysis, Test Case Writing and Execution on behalf on iA for two projects integrated by Accenture, PWC and KPMG. Framework for CRM is Salesforce. Process tool: Miro and Azure DevOps. Responsibilities: acceptance of Java+ Selenium based Test Automation provided by Accenture. Porting Automation from Eclipse to Visual Studio. VSCode, Cucumber, SpecFlow. Writing extended reporting for data in Azure DevOps using the REST API, Git and C# . Integration Testing based on Kafka. Testing the integration of OpenText Content Server with Salesforce.
 
 
+
 **Job Title:** PySpark developer
 - **Compamy:** Ministry of the Family -Quebec, Cofomo
 - **From:** Nov 2021 **To:**  Feb 2022
--- **Role Descriptopn: Digital Transformation**
+- **Role Descriptopn: Digital Transformation**
    - Responsible for porting stored procedures from Oracle SQL to AWS Glue PySpark
    - Tools: JIRA, Confluence, MS Teams, Oracle, Toad, Spark, PySpark, Jupyter Notebook, Glue Studio, curl.
 
@@ -37,6 +39,7 @@ PROFESSIONAL EXPERIENCE
    - Tools: JIRA, Confluence, MS Teams, Jenkins, scripting, Oracle, Toad.
 
 
+
 **Job Title:** Computer System Analyst, SDET
 - **Company:** State of Maryland, Department of Human Services (DHS), eSystems
 - **From:** Jul 2019 **To:** Jan 2021
@@ -47,6 +50,7 @@ PROFESSIONAL EXPERIENCE
    - Testing functionalities during migration from Amazon Elastic Container System (ECS) to Kubernetes based service (EKS).
    - Testing responses to Microservices via RESTful API calls using Postman (mainly POST).
    - Tools: Postman, Unix Bash, WinSCP, Git, VersionOne, TestNG/Selenium, JIRA, Splunk
+
 
 
 **Job Title:** Computer System Analyst
