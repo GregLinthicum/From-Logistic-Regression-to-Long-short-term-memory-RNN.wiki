@@ -87,6 +87,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Assisted UAT testers with technicalities. Performed selected UAT tests.
    - Tools used: IBM Data Studio, JIRA 6.0/101 on Atlassian Confluence 5.7.3., SoapUI, JAMA, Eclipse/Java 7/8, Jenkins, Selenium, curl, WSDL, and command line scripting, Jenkins.
    - Methodology: Agile-scrum, Web Service API testing, XML/XSL, SOAP, JSON
+- **Modules:** Eligibility and features Evidence, Web Services, CER (Cúram Express Rules), CitizenPortal (Citizen Self-Service)
 - **COTS:** Cúram ( Curam )
 
 
@@ -104,6 +105,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Qualified scripts for transfer to UAT as starting flows for further versioning
    - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
    - **Methodology:** Agile-scrum
+   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CER (Cúram Express Rules)
 - **COTS:** Cúram ( Curam )
 
 
@@ -122,6 +124,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Post-production UAT testing in direct cooperation with Client’s BA(s) and SME(s)
    - **Tools:** HP QC, RQM, and Selenium.
    - **Methodology:** Agile-scrum
+   - **Modules:** Child Welfare, Financials and features Evidence, Service Plans, Web Services, CER (Cúram Express Rules)
 - **COTS:** Cúram ( Curam )
 
 
@@ -140,6 +143,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Qualified scripts for transfer to UAT as starting flows for further versioning
    - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
    - **Methodology:** Agile-scrum
+   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CER
 - **COTS:** Cúram ( Curam )
 
 
@@ -158,6 +162,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Directly performed UAT testing in cooperation with SME(s) and government’s BA(s).
    - **Tools:** QTP, TeamStar, and SAP Payments Systems
    - **Methodology:** Agile-scrum
+   - **Modules:** Child Welfare, Child Protection, Provider Management and features IEG, Evidence, Service Plans, Web Services, CER
 - **COTS:** Cúram ( Curam )
 
 
