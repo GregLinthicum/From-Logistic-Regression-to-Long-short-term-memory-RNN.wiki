@@ -26,6 +26,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 - **COTS:** Salesforce
 
 
+
 **Job Title:** PySpark developer
 - **Compamy:** Ministry of the Family -Quebec, Cofomo
 - **From:** Nov 2021 **To:**  Feb 2022
@@ -34,6 +35,8 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Responsible for porting stored procedures from Oracle SQL to AWS Glue PySpark
    - Tools: JIRA, Confluence, MS Teams, Oracle, Toad, Spark, PySpark, Jupyter Notebook, Glue Studio, curl.
 - **Cloud:** AWS
+
+
 
 **Job Title:** QA Analyst
 - **Company:** Desjardins Movement, Montreal, CGI
@@ -56,7 +59,10 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Testing functionalities during migration from Amazon Elastic Container System (ECS) to Kubernetes based service (EKS).
    - Testing responses to Microservices via RESTful API calls using Postman (mainly POST).
    - Tools: Postman, Unix Bash, WinSCP, Git, VersionOne, TestNG/Selenium, JIRA, Splunk
+- **Modules:** Child Support Enforcement
 - **Cloud:** AWS
+
+
 
 
 **Job Title:** Computer System Analyst
@@ -68,7 +74,9 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Wrote scripts (Java) to facilitate and streamline bulk uploads of issues in Excel to JIRA.
    - Automated extracting of bodies of requirements from MS Word and uploading them to JIRA. Automated uploading TC from Excel to JIRA including creating building traceability matrix in three level hierarchies (VBA, regex).
    - Reviewed and executed UAT scripts before transmittal to UAT team.
+- **Modules:** Eligibility and features Evidence
 - **COTS:** Cúram ( Curam )
+
 
 
 **Job Title:** Computer System Analyst
@@ -143,7 +151,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Qualified scripts for transfer to UAT as starting flows for further versioning
    - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
    - **Methodology:** Agile-scrum
-   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CER
+   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CERCER (Cúram Express Rules)
 - **COTS:** Cúram ( Curam )
 
 
