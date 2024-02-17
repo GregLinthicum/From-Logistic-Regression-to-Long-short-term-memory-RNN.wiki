@@ -157,7 +157,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Qualified scripts for transfer to UAT as starting flows for further versioning
    - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
    - **Methodology:** Agile-scrum
-   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CERCER (Cúram Express Rules)
+   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CER (Cúram Express Rules)
 - **COTS:** Cúram ( Curam )
 
 
@@ -177,7 +177,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Directly performed UAT testing in cooperation with SME(s) and government’s BA(s).
    - **Tools:** QTP, TeamStar, and SAP Payments Systems
    - **Methodology:** Agile-scrum
-   - **Modules:** Child Welfare, Child Protection, Provider Management and features IEG, Evidence, Service Plans, Web Services, CER
+   - **Modules:** Child Welfare, Child Protection, Provider Management and features IEG (Intelligent Evidence Gathering), Evidence, Service Plans, Web Services, CER (Cúram Express Rules)
 - **COTS:** Cúram ( Curam )
 
 
