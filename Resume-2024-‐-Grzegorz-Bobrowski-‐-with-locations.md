@@ -116,7 +116,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Qualified scripts for transfer to UAT as starting flows for further versioning
    - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
    - **Methodology:** Agile-scrum
-   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CER (Cúram Express Rules), Curam Eligibility Engine, Case Management
+   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CER (Cúram Express Rules), Curam Eligibility Engine, Case Management, Payment Processing, Reporting and Analytics
 - **COTS:** Cúram ( Curam )
 
 
@@ -157,7 +157,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Qualified scripts for transfer to UAT as starting flows for further versioning
    - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
    - **Methodology:** Agile-scrum
-   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CER (Cúram Express Rules), Curam Eligibility Engine, Case Management
+   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CER (Cúram Express Rules), Curam Eligibility Engine, Case Management, Payment Processing, Reporting and Analytics
 - **COTS:** Cúram ( Curam )
 
 
