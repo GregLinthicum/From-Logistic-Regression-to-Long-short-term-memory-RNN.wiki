@@ -47,6 +47,8 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Tools: JIRA, Confluence, MS Teams, Jenkins, scripting, Oracle, Toad.
 - **COTS:** NICE Actimize
 
+  
+
 
 **Job Title:** Computer System Analyst, SDET
 - **Company:** State of Maryland, Department of Human Services (DHS), eSystems Inc.
@@ -76,6 +78,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Reviewed and executed UAT scripts before transmittal to UAT team.
 - **Modules:** Eligibility and features Evidence
 - **COTS:** Cúram ( Curam )
+
 
 
 
@@ -117,6 +120,8 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 - **COTS:** Cúram ( Curam )
 
 
+
+
 **Job Title:** Computer System Analyst
 - **Company:** BSFI, Free City-State of Hamburg’s Department of Child and Family, IBM, Hays
 - **From:** Jan 2013 - Dec 2013
@@ -137,6 +142,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 
 
 
+
 **Job Title:** Computer System Analyst
 - **Company:** State of New Jersey, Department of Human Services, HP, eSystems Inc.
 - **From:** Sep 2011 **To:**  Dec 2012
@@ -153,6 +159,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - **Methodology:** Agile-scrum
    - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CERCER (Cúram Express Rules)
 - **COTS:** Cúram ( Curam )
+
 
 
 
@@ -211,6 +218,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - **Tools:** HP/MQC, Excel
 
 
+
 **Job Title:** Software Integrator, Developer (C++) 
 - **Company:** Computer Integrated Manufacturing (CIMTEK)
 - **From:** Sep 1999 **To:** Aug 2007
@@ -232,6 +240,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
          - Studied Oracle, Data Base Design, Data Mining, Solaris, Unix, JavaScript, Java
 - **M.SC./B.SC.,** Technology Polytechnic, Gdansk, Poland
          - Electronics Technology, Semiconductor Manufacturing, Analog Active Filters
+
 
 **CERTIFICATIONS**
 - [Shift Left CI/CD, Udemy _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 2024](https://www.udemy.com/certificate/UC-ac500733-3d97-4d9c-9852-98d65ab76ad3/)
