@@ -10,7 +10,7 @@ PROFESSIONAL SUMMARY
 • Over 8 years of experience with the USA:s Health and Human Services implementing Integrated Eligibility Systems with Cúram and Amazon using Kubernetes and RDBMS.
 • QA Financial software based on Microservices, AWS.
 • Cúram 6 and Cúram 7 certified BA, AWS certified.
-• Recent skills: Python. Salesforce SOQL, OpenText, AzureDevOps, Git.
+• Recent skills: Python. Salesforce SOQL, OpenText, AzureDevOps, Git, Docker.
 
 PROFESSIONAL EXPERIENCE
 
@@ -37,6 +37,7 @@ PROFESSIONAL EXPERIENCE
    - Responsible for preparing data and test cases for testing of the daily intake of data from third parties to Actimize. Technically ETL Testing one stage at a time.
    - Tools: JIRA, Confluence, MS Teams, Jenkins, scripting, Oracle, Toad.
 
+
 **PROJECT: MDThink – On AWS based consortium of systems that is built following SAFe methodology acts within CSA, Child Support Administration Financial team.**
 - **Client:** State of Maryland, Department of Human Services, DHS
 - **Integrator:** eSystems and the State of Maryland Information Technology Department
@@ -47,7 +48,8 @@ PROFESSIONAL EXPERIENCE
    - Tested rules hosted in Corticon Rules Engine.
    - Testing functionalities during migration from Amazon Elastic Container System (ECS) to Kubernetes based service (EKS).
    - Testing responses to Microservices via RESTful API calls using Postman (mainly POST).
-   - Tools: Postman, Unix Bash, WinSCP, Git, VersionOne, TestNG/Selenium, JIRA, Splunk
+   - Tools: Postman, Unix Bash, WinSCP, Git, VersionOne, TestNG/Selenium, JIRA, Splunk, Docker.
+
 
 **PROJECT: Member Management Replacement Project (MMRP) –Traditional Non-MAGI Healthcare Eligibility Determination System for Aged, Blind and Disabled**
 - **Client:** State of South Carolina, Department of Human Services, SCDHHS
@@ -58,6 +60,7 @@ PROFESSIONAL EXPERIENCE
    - Wrote scripts (Java) to facilitate and streamline bulk uploads of issues in Excel to JIRA.
    - Automated extracting of bodies of requirements from MS Word and uploading them to JIRA. Automated uploading TC from Excel to JIRA including creating building traceability matrix in three level hierarchies (VBA, regex).
    - Reviewed and executed UAT scripts before transmittal to UAT team.
+
 
 **PROJECT: EEF – Eligibility and Enrollment Framework, Medicaid**
 - **Client:** State of Arkansas, Department of Human Services, Healthcare Eligibility Determination.
@@ -75,6 +78,7 @@ PROFESSIONAL EXPERIENCE
    - Assisted UAT testers with technicalities. Performed selected UAT tests.
    - Tools used: IBM Data Studio, JIRA 6.0/101 on Atlassian Confluence 5.7.3., SoapUI, JAMA, Eclipse/Java 7/8, Jenkins, Selenium, curl, WSDL, and command line scripting, Jenkins.
    - Methodology: Agile-scrum, Web Service API testing, XML/XSL, SOAP, JSON
+
 
 **PROJECT: CASS - Consolidated Assistance and Support Services – CGIS**
 - **Client:** State of New Jersey, Department of Human Services
