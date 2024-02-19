@@ -12,7 +12,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 • Over 8 years of experience with the USA:s Health and Human Services implementing Integrated Eligibility Systems with Cúram and Amazon using Kubernetes and RDBMS.
 • QA Financial software based on Microservices, AWS.
 • Cúram 6 and Cúram 7 certified BA, AWS certified.
-• Recent skills: Python. Salesforce SOQL, OpenText, AzureDevOps, Git.
+• Recent skills: Python. Salesforce SOQL, OpenText, AzureDevOps, Git, Docker.
 
 ### PROFESSIONAL EXPERIENCE
 
@@ -60,7 +60,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Tested rules hosted in Corticon Rules Engine.
    - Testing functionalities during migration from Amazon Elastic Container System (ECS) to Kubernetes based service (EKS).
    - Testing responses to Microservices via RESTful API calls using Postman (mainly POST).
-   - Tools: Postman, Unix Bash, WinSCP, Git, VersionOne, TestNG/Selenium, JIRA, Splunk
+   - Tools: Postman, Unix Bash, WinSCP, Git, VersionOne, TestNG/Selenium, JIRA, Splunk, Docker.
 - **Modules:** Child Support Enforcement
 - **Cloud:** AWS
 
