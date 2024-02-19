@@ -157,6 +157,9 @@ Not even 9 minutes to do build, deploy, test
 
 ![Lesson_199_Declarative deployment from deployment.yaml file](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_199_Declarative%20deployment%20from%20deployment.yaml%20file.JPG)
 
+![Lesson_199_Declarative deployment from deployment.yaml file](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_199_Declarative%20deployment%20from%20deployment.yaml%20file.JPG)
+
+
 
 ..
 
