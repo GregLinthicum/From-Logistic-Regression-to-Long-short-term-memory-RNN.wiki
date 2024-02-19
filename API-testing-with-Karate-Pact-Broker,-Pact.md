@@ -155,9 +155,9 @@ Not even 9 minutes to do build, deploy, test
 
 ![Lesson #191 got access via Cluster's Load Balancer IP](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_191_got_acces_via_Cluster's_Load_Balancer_IP.JPG)
 
-![Lesson_199_Declarative deployment from deployment.yaml file](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_199_Declarative%20deployment%20from%20deployment.yaml%20file.JPG)
+![Lesson #199 Declarative deployment from deployment.yaml file](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_199_Declarative%20deployment%20from%20deployment.yaml%20file.JPG)
 
-![Lesson_199_Declarative deployment from deployment.yaml file](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_199_Declarative%20deployment%20from%20deployment.yaml%20file.JPG)
+![Lesson #234 splitting a Pod into two Pods_within the same_Cluster](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_234_splitting_a_Pod_to_two_Pods_within_the_same_Cluster.JPG)
 
 
 
