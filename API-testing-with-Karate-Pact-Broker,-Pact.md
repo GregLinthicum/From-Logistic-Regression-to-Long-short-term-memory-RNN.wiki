@@ -159,7 +159,7 @@ Not even 9 minutes to do build, deploy, test
 
 ![Lesson #234 splitting a Pod into two Pods_within the same_Cluster](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_234_splitting_a_Pod_to_two_Pods_within_the_same_Cluster.JPG)
 
-
+![Lesson #234 new external IP requested from minikube and POSTMAN is happy](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_234_new_external_IP_requested-from_minikube_and_POSTMAN_is_happy.JPG)
 
 ..
 
