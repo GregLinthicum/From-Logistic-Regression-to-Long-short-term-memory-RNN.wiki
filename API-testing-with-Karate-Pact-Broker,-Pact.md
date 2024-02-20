@@ -151,17 +151,27 @@ Not even 9 minutes to do build, deploy, test
 
 ### Kubernetes
 
+
+Lesson #188 Running Kubernetes Cluster on Desktop PC
 ![Lesson #188 Running Kubernetes Cluster on Desktop PC](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_188_Runing_Kubernetes_on_the_Desktop.JPG)
 
+
+Lesson #191 got access via Cluster's Load Balancer IP
 ![Lesson #191 got access via Cluster's Load Balancer IP](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_191_got_acces_via_Cluster's_Load_Balancer_IP.JPG)
 
+
+Lesson #199 Declarative deployment from deployment.yaml file
 ![Lesson #199 Declarative deployment from deployment.yaml file](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_199_Declarative%20deployment%20from%20deployment.yaml%20file.JPG)
 
+
+Lesson #234 splitting a Pod into two Pods_within the same_Cluster
 ![Lesson #234 splitting a Pod into two Pods_within the same_Cluster](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_234_splitting_a_Pod_to_two_Pods_within_the_same_Cluster.JPG)
 
-![Lesson #234 new external IP requested from minikube and POSTMAN is happy](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_234_new_external_IP_requested-from_minikube_and_POSTMAN_is_happy.JPG)
 
+Lesson #234 new external IP requested from the Minikube and POSTMAN is happy
+![Lesson #234 new external IP requested from the Minikube and POSTMAN is happy](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_234_new_external_IP_requested-from_minikube_and_POSTMAN_is_happy.JPG)
 
+Lesson 237 React pplication runs in the Docker, still not in the Minicube
 ![Lesson 237 React pplication runs in the Docker, still not in the Minicube](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_237_React%20application%20runs%20in%20the%20Docker%3B%20still%20not%20in%20the%20Minicube.JPG)
 ..
 
