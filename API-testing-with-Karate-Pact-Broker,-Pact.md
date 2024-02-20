@@ -161,6 +161,8 @@ Not even 9 minutes to do build, deploy, test
 
 ![Lesson #234 new external IP requested from minikube and POSTMAN is happy](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_234_new_external_IP_requested-from_minikube_and_POSTMAN_is_happy.JPG)
 
+
+![Lesson 237 React pplication runs in the Docker, still not in the Minicube](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Lesson_237_React%20application%20runs%20in%20the%20Docker%3B%20still%20not%20in%20the%20Minicube.JPG)
 ..
 
 
