@@ -88,3 +88,18 @@ You can define a Lighthouse Performance (or Accessibility) Test in yml file, tha
 
 [Certification 2024](https://www.udemy.com/certificate/UC-ac500733-3d97-4d9c-9852-98d65ab76ad3/)
 
+## Other Referenced
+
+[github.com/dequelabs/axe-core](https://github.com/dequelabs/axe-core)
+
+[github.com/dequelabs/axe-core-gems](https://github.com/dequelabs/axe-core-gems)
+
+[axe Accessibility Linter](https://marketplace.visualstudio.com/items?itemName=deque-systems.vscode-axe-linter)
+
+[Starting your Automated Accessibility Testing with Axe-Core and Test Evolve](https://youtu.be/dtEOZ91zFz4)
+
+
+
+
+
+
