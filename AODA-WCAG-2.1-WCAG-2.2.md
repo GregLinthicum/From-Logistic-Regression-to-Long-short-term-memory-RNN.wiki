@@ -108,4 +108,5 @@ You can define a Lighthouse Performance (or Accessibility) Test in yml file, tha
 
 [IBM Equal Access Accessibility Checker](https://chromewebstore.google.com/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp?pli=1)
 
+[IBM Equal Access Accessibility Checker got more errors than Lighthouse](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/IBM%20Equal%20Access%20Accessibility%20Checker%20Ontario.JPG)
 
