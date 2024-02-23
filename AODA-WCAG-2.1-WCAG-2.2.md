@@ -106,6 +106,6 @@ You can define a Lighthouse Performance (or Accessibility) Test in yml file, tha
 
 [IBM Accessibility Design Kit for Sketch and Figma](https://www.ibm.com/able/guidelines/ci162/web_61.html?mhsrc=ibmsearch_a&mhq=WCAG%20Testing)
 
-
+[IBM Equal Access Accessibility Checker](https://chromewebstore.google.com/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp?pli=1)
 
 
