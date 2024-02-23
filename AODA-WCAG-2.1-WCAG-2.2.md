@@ -98,8 +98,14 @@ You can define a Lighthouse Performance (or Accessibility) Test in yml file, tha
 
 [Starting your Automated Accessibility Testing with Axe-Core and Test Evolve](https://youtu.be/dtEOZ91zFz4)
 
-
 [Quick Win 3: Use prefers-reduced-motion](https://css-tricks.com/tag/accessibility/)
+
+[Salesforce's recommendation for Accessibility Test Tools](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/accessibility.htm)
+
+[Salesforce's Other Accessibility Automation Tools](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/accessibility.htm)
+
+
+
 
 
 
