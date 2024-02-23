@@ -110,4 +110,4 @@ You can define a Lighthouse Performance (or Accessibility) Test in yml file, tha
 
 ![IBM Equal Access Accessibility Checker got more errors than Lighthouse](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/IBM%20Equal%20Access%20Accessibility%20Checker%20Ontario.JPG)
 
-[One tool might exagerate](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Lighouse-vs-IBM-Accessibility-scan-results)
+[One tool might exagerate](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/Lighthouse-vs-IBM-Accessibility-scan-results) ![See Accessibility tool](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/clicS%C3%89Qur%20-%20IBM%20Equal%20Access%20Accesibility%20Checker.PNG)
