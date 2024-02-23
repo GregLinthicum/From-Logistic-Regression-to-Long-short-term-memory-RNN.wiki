@@ -104,7 +104,7 @@ You can define a Lighthouse Performance (or Accessibility) Test in yml file, tha
 
 [Salesforce's Other Accessibility Automation Tools](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/accessibility.htm)
 
-
+[IBM Accessibility Design Kit for Sketch and Figma](https://www.ibm.com/able/guidelines/ci162/web_61.html?mhsrc=ibmsearch_a&mhq=WCAG%20Testing)
 
 
 
