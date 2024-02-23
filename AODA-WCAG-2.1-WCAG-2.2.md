@@ -99,7 +99,7 @@ You can define a Lighthouse Performance (or Accessibility) Test in yml file, tha
 [Starting your Automated Accessibility Testing with Axe-Core and Test Evolve](https://youtu.be/dtEOZ91zFz4)
 
 
-
+[Quick Win 3: Use prefers-reduced-motion](https://css-tricks.com/tag/accessibility/)
 
 
 
