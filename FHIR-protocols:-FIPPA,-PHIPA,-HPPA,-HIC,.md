@@ -43,7 +43,7 @@
 
 
 ## Health Information Custodian (HIC) requirements 
-
+[Health information custodian](https://www.ontario.ca/laws/statute/04p03?search=Health+Information+Custodian#BK4)
 
 [Health Information Custodians and Non-Health Information Custodians](https://support.cognisantmd.com/hc/en-us/articles/360020640672-What-is-the-difference-between-Health-Information-Custodians-and-Non-Health-Information-Custodians)
 
