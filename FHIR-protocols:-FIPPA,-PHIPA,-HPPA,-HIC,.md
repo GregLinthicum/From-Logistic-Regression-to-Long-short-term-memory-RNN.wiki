@@ -7,4 +7,8 @@
 
 
 
-[*FIPPA*](https://www.ontario.ca/laws/statute/90f31)
+[**FIPPA**](https://www.ontario.ca/laws/statute/90f31)
+
+[Ontario eReferral HL7® FHIR® Implementation Guide and message definitions](https://simplifier.net/guide/ca-on-eReferral-r4-iguide-v0.10.1/Introduction?version=current)
+
+[Ontario Patient Summary – HL7® FHIR® Implementation Guide (Release 1)](https://ehealthontario.on.ca/en/standards/ontario-patient-summary-hl7-fhir-implementation-guide-release-1)
