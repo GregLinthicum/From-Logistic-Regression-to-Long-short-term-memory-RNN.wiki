@@ -11,4 +11,28 @@
 
 [Ontario eReferral HL7® FHIR® Implementation Guide and message definitions](https://simplifier.net/guide/ca-on-eReferral-r4-iguide-v0.10.1/Introduction?version=current)
 
+**FHIR Artifacts**
+* MessageDefinition: ServiceRequest Bundle
+* MessageDefinition: Task Bundle
+* MessageDefinition: Appointment Bundle
+* MessageDefinition: Communication Bundle
+* StructureDefinition: Bundle Profile
+* StructureDefinition: MessageHeader Profile
+* StructureDefinition: OperationOutcome Profile
+* StructureDefinition: ServiceRequest Profile
+* StructureDefinition: Task Profile
+* StructureDefinition: Appointment Profile
+* StructureDefinition: Communication Profile
+* StructureDefinition: Patient Profile
+* StructureDefinition: PractitionerRole Profile
+* StructureDefinition: Practitioner Profile
+* StructureDefinition: Organization Profile
+* StructureDefinition: Location Profile
+* StructureDefinition: AllergyIntolerance Profile
+* StructureDefinition: Condition Profile
+* StructureDefinition: Consent Profile
+* StructureDefinition: DocumentReference Profile
+* StructureDefinition: QuestionnaireResponse Profile
+
+
 [Ontario Patient Summary – HL7® FHIR® Implementation Guide (Release 1)](https://ehealthontario.on.ca/en/standards/ontario-patient-summary-hl7-fhir-implementation-guide-release-1)
