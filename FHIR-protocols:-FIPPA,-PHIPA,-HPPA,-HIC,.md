@@ -43,15 +43,16 @@
 
 
 ## Health Information Custodian (HIC) requirements 
-[Health information custodian](https://www.ontario.ca/laws/statute/04p03?search=Health+Information+Custodian#BK4)
+* [Health information custodian](https://www.ontario.ca/laws/statute/04p03?search=Health+Information+Custodian#BK4)
 
-[Health Information Custodians and Non-Health Information Custodians](https://support.cognisantmd.com/hc/en-us/articles/360020640672-What-is-the-difference-between-Health-Information-Custodians-and-Non-Health-Information-Custodians)
+* [Health Information Custodians and Non-Health Information Custodians](https://support.cognisantmd.com/hc/en-us/articles/360020640672-What-is-the-difference-between-Health-Information-Custodians-and-Non-Health-Information-Custodians)
 
 
 ## PHIPA
-[Guide to PHIPA](https://www.ipc.on.ca/wp-content/uploads/Resources/hguide-e.pdf)
+* [Guide to PHIPA](https://www.ipc.on.ca/wp-content/uploads/Resources/hguide-e.pdf)
 
 
 ## FIPPA
 
-[Freedom of Information and Protection of Privacy Act (FIPPA)](https://www.ontario.ca/laws/statute/90f31)
+* [Freedom of Information and Protection of Privacy Act (FIPPA)](https://www.ontario.ca/laws/statute/90f31)
+* [FIPPA manual](https://www.ontario.ca/document/freedom-information-and-protection-privacy-manual)
