@@ -36,3 +36,4 @@
 
 
 [Ontario Patient Summary – HL7® FHIR® Implementation Guide (Release 1)](https://ehealthontario.on.ca/en/standards/ontario-patient-summary-hl7-fhir-implementation-guide-release-1)
+* [Conformance Rules](https://simplifier.net/guide/ca-on-ps-r4-iguide/Table-of-Contents/ImplementationGuidance/ConformanceRules?version=0.11.0)
