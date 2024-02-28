@@ -30,7 +30,7 @@
 * StructureDefinition: Location Profile
 * StructureDefinition: AllergyIntolerance Profile
 * StructureDefinition: Condition Profile
-* StructureDefinition: Consent Profile
+* [StructureDefinition:](https://simplifier.net/guide/ca-on-eReferral-r4-iguide-v0.10.1/Consent?version=current) Consent Profile
 * StructureDefinition: DocumentReference Profile
 * StructureDefinition: QuestionnaireResponse Profile
 
