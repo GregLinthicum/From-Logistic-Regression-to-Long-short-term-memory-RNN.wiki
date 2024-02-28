@@ -59,7 +59,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
    - Provided TestNG /Java/Maven based Automation for regression and data generation.
    - Tested rules hosted in Corticon Rules Engine.
    - Testing functionalities during migration from Amazon Elastic Container System (ECS) to Kubernetes based service (EKS).
-   - Testing responses to Microservices via RESTful API calls using Postman (mainly POST).
+   - Testing responses to Microservices via RESTful API calls using Postman (mainly POST), populating PostgreSQL tables with data require by rules
    - Tools: Postman, Unix Bash, WinSCP, Git, VersionOne, TestNG/Selenium, JIRA, Splunk, Docker.
 - **Modules:** Child Support Enforcement
 - **Cloud:** AWS
