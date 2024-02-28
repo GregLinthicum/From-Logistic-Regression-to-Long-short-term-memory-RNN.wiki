@@ -58,5 +58,5 @@
 * [.. disclosure](https://www.oic-ci.gc.ca/en/information-commissioners-guidance/exemption-disclosure-personal-information)
 
 
-# HPPA
+## HPPA
 * [Health Protection and Promotion Act](https://www.canlii.org/en/on/laws/stat/rso-1990-c-h7/latest/rso-1990-c-h7.html)
