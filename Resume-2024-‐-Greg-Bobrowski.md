@@ -45,7 +45,7 @@ PROFESSIONAL EXPERIENCE
 - **Duration:** Jul 2019 – Jan 2021
    - Responsible for testing interfaces (referrals, New Hires, SDU, Credit Bureau.)
    - Provided TestNG /Java/Maven based Automation for regression and data generation.
-   - Tested rules hosted in Corticon Rules Engine.
+   - Tested rules hosted in Corticon Rules Engine; , populating PostgreSQL tables with data require by rules
    - Testing functionalities during migration from Amazon Elastic Container System (ECS) to Kubernetes based service (EKS).
    - Testing responses to Microservices via RESTful API calls using Postman (mainly POST).
    - Tools: Postman, Unix Bash, WinSCP, Git, VersionOne, TestNG/Selenium, JIRA, Splunk, Docker.
