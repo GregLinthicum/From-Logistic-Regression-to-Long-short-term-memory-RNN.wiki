@@ -55,3 +55,4 @@
 ## FIPPA
 * [Freedom of Information and Protection of Privacy Act (FIPPA)](https://www.ontario.ca/laws/statute/90f31)
 * [FIPPA manual](https://www.ontario.ca/document/freedom-information-and-protection-privacy-manual)
+* [.. disclosure](https://www.oic-ci.gc.ca/en/information-commissioners-guidance/exemption-disclosure-personal-information)
