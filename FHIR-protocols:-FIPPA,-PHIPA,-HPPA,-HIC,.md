@@ -50,3 +50,8 @@
 
 ## PHIPA
 [Guide to PHIPA](https://www.ipc.on.ca/wp-content/uploads/Resources/hguide-e.pdf)
+
+
+## FIPPA
+
+[Freedom of Information and Protection of Privacy Act (FIPPA)](https://www.ontario.ca/laws/statute/90f31)
