@@ -40,3 +40,9 @@
 * [Conformance Rules](https://simplifier.net/guide/ca-on-ps-r4-iguide/Table-of-Contents/ImplementationGuidance/ConformanceRules?version=0.11.0)
 * [Data Consumer Responsibility](https://simplifier.net/guide/ca-on-ps-r4-iguide/Table-of-Contents/ImplementationGuidance/DataConsumerResponsibility?version=0.11.0)
 * [Use Cases](https://simplifier.net/guide/ca-on-ps-r4-iguide/Table-of-Contents/BusinessContext/Use-Cases?version=0.11.0)
+
+
+## Health Information Custodian (HIC) requirements 
+
+
+[Health Information Custodians and Non-Health Information Custodians](https://support.cognisantmd.com/hc/en-us/articles/360020640672-What-is-the-difference-between-Health-Information-Custodians-and-Non-Health-Information-Custodians)
