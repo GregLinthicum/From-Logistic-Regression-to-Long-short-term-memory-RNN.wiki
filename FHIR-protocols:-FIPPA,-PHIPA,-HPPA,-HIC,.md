@@ -47,4 +47,6 @@
 
 [Health Information Custodians and Non-Health Information Custodians](https://support.cognisantmd.com/hc/en-us/articles/360020640672-What-is-the-difference-between-Health-Information-Custodians-and-Non-Health-Information-Custodians)
 
+
+## PHIPA
 [Guide to PHIPA](https://www.ipc.on.ca/wp-content/uploads/Resources/hguide-e.pdf)
