@@ -1,4 +1,25 @@
+## Cryptocurrency Taxonomy
 
+**Here's a proposed taxonomy for cryptocurrencies by Gemini:**
+
+### Level 1: Purpose
+
+* Payment: Cryptocurrencies designed primarily for transactional purposes, aiming to be a medium of exchange (e.g., Bitcoin, Litecoin).
+* Store of Value: Cryptocurrencies intended primarily as an investment or hedge against inflation (e.g., Bitcoin, Ethereum).
+* Smart Contracts: Cryptocurrencies designed to facilitate the execution of self-verifying contracts on a blockchain platform (e.g., Ethereum, Cardano).
+* Privacy: Cryptocurrencies focused on anonymity and transaction privacy (e.g., Monero, Zcash).
+* Utility: Cryptocurrencies used to access specific services or functionalities within a particular ecosystem (e.g., BNB Coin for Binance exchange, BAT token for Brave browser).
+* Governance: Cryptocurrencies used for voting rights and decision-making within a decentralized network (e.g., AAVE token for Aave lending protocol).
+
+
+### Level 2: Technology
+
+* Proof of Work (PoW): Consensus mechanism based on miners solving complex mathematical problems to validate transactions (e.g., Bitcoin, Ethereum (formerly)).
+* Proof of Stake (PoS): Consensus mechanism where validators are chosen based on their stake in the cryptocurrency (e.g., Cardano, Ethereum (currently)).
+* Proof-of-Authority (PoA): Consensus mechanism where only pre-chosen validators can validate transactions (e.g., Ripple).
+* Directed Acyclic Graph (DAG): Alternative structure to blockchain used for faster transaction processing (e.g., IOTA). 
+
+## Delay
 
 On average, the time it takes for a transaction to be confirmed and included in a mined block on the blockchain varies depending on the specific cryptocurrency network. Here are some approximate average confirmation times for different blockchains as of now:
 
