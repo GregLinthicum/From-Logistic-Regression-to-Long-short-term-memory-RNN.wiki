@@ -35,6 +35,11 @@ On average, the time it takes for a transaction to be confirmed and included in 
 * [Dash (DASH): Takes 15 minutes on average](https://blog.tezro.com/cryptocurrency-transaction-speeds/).
 
 
+## Cryptocurrencies stock report 
+
+[coinmarketcap](https://coinmarketcap.com/)
+
+## Comparisons
 
 [Bitcoin vs. Ethereum](https://www.investopedia.com/articles/investing/031416/bitcoin-vs-ethereum-driven-different-purposes.asp)
 
