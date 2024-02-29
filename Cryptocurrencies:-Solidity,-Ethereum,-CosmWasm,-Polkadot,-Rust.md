@@ -2,8 +2,8 @@
 
 On average, the time it takes for a transaction to be confirmed and included in a mined block on the blockchain varies depending on the specific cryptocurrency network. Here are some approximate average confirmation times for different blockchains as of now:
 
-* [Bitcoin: Around 10 minutes](https://robots.net/ai/how-long-does-it-take-blockchain-to-confirm-transaction/)[1](https://robots.net/ai/how-long-does-it-take-blockchain-to-confirm-transaction/)[2](https://www.coincarp.com/learn/how-long-does-blockchain-pending-take-a-complete-guide-to-understanding-blockchain-transactions/).
-* [Ethereum: Approximately 15 seconds](https://p2pb2b.com/blog/who-wants-to-wait-forever-essentials-about-transaction-time-in-blockchain/)(https://p2pb2b.com/blog/who-wants-to-wait-forever-essentials-about-transaction-time-in-blockchain/).
+* [Bitcoin: Around 10 minutes](https://robots.net/ai/how-long-does-it-take-blockchain-to-confirm-transaction/).
+* [Ethereum: Approximately 15 seconds](https://p2pb2b.com/blog/who-wants-to-wait-forever-essentials-about-transaction-time-in-blockchain/).
 * [Litecoin: About 2 minutes](https://www.coincarp.com/learn/how-long-does-blockchain-pending-take-a-complete-guide-to-understanding-blockchain-transactions/).
 * [Bitcoin Cash: Around 10 minutes](https://www.coincarp.com/learn/how-long-does-blockchain-pending-take-a-complete-guide-to-understanding-blockchain-transactions/).
 * [Dogecoin: Approximately 1 minute](https://www.coincarp.com/learn/how-long-does-blockchain-pending-take-a-complete-guide-to-understanding-blockchain-transactions/).
