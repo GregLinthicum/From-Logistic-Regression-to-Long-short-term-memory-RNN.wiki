@@ -39,6 +39,8 @@ On average, the time it takes for a transaction to be confirmed and included in 
 
 * [coinMarketCap](https://coinmarketcap.com/)
 * [CoinGecko](https://www.coingecko.com/)
+* [CryptoCompare](https://www.cryptocompare.com/)
+* [Messari](https://messari.io/)
 
 ## Comparisons
 
