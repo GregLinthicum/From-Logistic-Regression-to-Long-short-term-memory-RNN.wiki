@@ -37,7 +37,7 @@ On average, the time it takes for a transaction to be confirmed and included in 
 
 ## Cryptocurrencies stock report 
 
-* [coinMarketCap](https://coinmarketcap.com/)
+* [CoinMarketCap](https://coinmarketcap.com/)
 * [CoinGecko](https://www.coingecko.com/)
 * [CryptoCompare](https://www.cryptocompare.com/)
 * [Messari](https://messari.io/)
