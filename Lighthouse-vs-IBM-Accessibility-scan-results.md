@@ -18,6 +18,6 @@
   </tr>
 </table>
 <br>
-<a href="https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/AODA-WCAG-2.1-WCAG-2.2">Back<\a>
+<a href="https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/AODA-WCAG-2.1-WCAG-2.2">Back</a>
 </body>
 </html>
