@@ -17,6 +17,7 @@
     <td><img src="https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/lickS%C3%89Qur%20-%20Lighthouse.PNG" alt="Lighthouse Picture"></td>
   </tr>
 </table>
-
+<br>
+<a>Back<href="https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/AODA-WCAG-2.1-WCAG-2.2">
 </body>
 </html>
