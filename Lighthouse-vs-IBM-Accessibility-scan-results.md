@@ -29,7 +29,7 @@ Lighthouse assessment of  ClicSéQUR express
 <br>
 <img src="https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/lickS%C3%89Qur%20-%20IBM%20Equal%20Access%20Accesibility%20Checker.PNG" alt="IBM Picture">
 IBM assessment of ClicSéQUR express
-
 <a href="https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/AODA-WCAG-2.1-WCAG-2.2">Back</a>
+<br>
 </body>
 </html>
