@@ -102,7 +102,7 @@ Documentation Links
 
 ***
 
-* Microsoft Azure API for FHIR
+* Microsoft [Azure API for FHIR](https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=FHIR&page=1) (71 offerings)
 * Google Cloud Healthcare API
 * AWS HealthLake
 
