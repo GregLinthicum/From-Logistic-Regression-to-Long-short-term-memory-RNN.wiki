@@ -94,5 +94,5 @@ Documentation Links
 ***
 ## Libraries, Implementations
 * [Developer tool for SMART apps](https://docs.smarthealthit.org/)
-
+* [FHIR Validator](https://confluence.hl7.org/display/FHIR/Using+the+FHIR+Validator)
 
