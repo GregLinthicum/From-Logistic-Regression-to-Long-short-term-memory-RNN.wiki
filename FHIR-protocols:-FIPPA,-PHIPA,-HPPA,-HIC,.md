@@ -14,9 +14,6 @@ Documentation Links
 * Link to [FHIR R4 (v4.0.1)](http://hl7.org/fhir/R4/)
 * Access the [GitHub Repository for CA Baseline](https://github.com/HL7-Canada/ca-baseline)
 
-
-[**FIPPA**](https://www.ontario.ca/laws/statute/90f31)
-
 [Ontario eReferral HL7® FHIR® Implementation Guide and message definitions](https://simplifier.net/guide/ca-on-eReferral-r4-iguide-v0.10.1/Introduction?version=current)
 
 **FHIR Artifacts**
