@@ -140,6 +140,9 @@ Ontario is committed to creating a provincial immunization system where individu
 
 
 ***
+* [L’interopérabilité pancanadienne](https://www.infoway-inforoute.ca/fr/component/edocman/6445-vous-connecter-a-des-soins-de-sante-modernes-feuille-de-route-commune-de-l-interoperabilite-pancanadienne/view-document?Itemid=107)
+
+***
 Glossary:
 * Loi sur l'accès à l'information et la protection de la vie privée (LAIPVP)==Freedom of Information and Protection of Privacy Act (FIPPA)
 * Ressources d'interopérabilité rapide des soins de santé (FHIR) == Fast Healthcare Interoperability Resources (FHIR)
