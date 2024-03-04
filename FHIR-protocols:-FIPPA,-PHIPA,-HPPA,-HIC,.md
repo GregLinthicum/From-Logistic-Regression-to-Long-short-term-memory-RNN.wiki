@@ -14,6 +14,8 @@ Documentation Links
 * Link to [FHIR R4 (v4.0.1)](http://hl7.org/fhir/R4/)
 * Access the [GitHub Repository for CA Baseline](https://github.com/HL7-Canada/ca-baseline)
 
+[FHIR implementation challenges in the USA](https://www.caqh.org/news/3-challenges-and-lessons-learned-fhir-implementations)
+
 [Ontario eReferral HL7® FHIR® Implementation Guide and message definitions](https://simplifier.net/guide/ca-on-eReferral-r4-iguide-v0.10.1/Introduction?version=current)
 
 **FHIR Artifacts** (sample only)
