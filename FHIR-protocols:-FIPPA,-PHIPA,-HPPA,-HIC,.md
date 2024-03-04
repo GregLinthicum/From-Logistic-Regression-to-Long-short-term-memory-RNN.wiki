@@ -81,3 +81,8 @@ Documentation Links
 * [The Ontario Patient Summary Implementation Guide](https://ehealthontario.on.ca/en/standards/ontario-patient-summary-hl7-fhir-implementation-guide-release-1)
 * [PSON-example-Bundle-01](https://simplifier.net/packages/ca.on.oh.patient-summary/0.11.3/files/2219655)
 
+
+
+***
+
+* [[Archana Dhaka](https://www.linkedin.com/in/archanadhaka) and [Swetha Raman Chakravarthy](https://www.linkedin.com/in/swetha-rc), MHI Program, IHPME, University of Toronto](https://digitalhealthcanada.com/fhir-a-choice-or-a-necessity/)
