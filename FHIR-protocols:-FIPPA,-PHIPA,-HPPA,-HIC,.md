@@ -105,7 +105,7 @@ Documentation Links
 * Microsoft [Azure API for FHIR](https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=FHIR&page=1) (71 offerings); **SaaS** (56/756 offerings)
 * Google Cloud Healthcare API (87) [FHIR](https://console.cloud.google.com/marketplace/browse?q=FHIR) (5 offerings); **SaaS** (2/79 offerings)
 * AWS HealthLake [FHIR](https://aws.amazon.com/marketplace/search/results?searchTerms=FHIR) (79 offerings); **SaaS** (7/28 offerings)
-* Oracle Marketplace [FHIR](https://cloudmarketplace.oracle.com/)( 3 offerings)
+* Oracle Marketplace [FHIR](https://cloudmarketplace.oracle.com/)( 3 offerings) Healthcare (101 offerings)
 
 
 ***
