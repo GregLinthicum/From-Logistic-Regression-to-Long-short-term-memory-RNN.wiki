@@ -84,5 +84,5 @@ Documentation Links
 
 
 ***
-
-* [[Archana Dhaka](https://www.linkedin.com/in/archanadhaka) and [Swetha Raman Chakravarthy](https://www.linkedin.com/in/swetha-rc), MHI Program, IHPME, University of Toronto](https://digitalhealthcanada.com/fhir-a-choice-or-a-necessity/)
+## 
+* [Archana Dhaka](https://www.linkedin.com/in/archanadhaka) and [Swetha Raman Chakravarthy](https://www.linkedin.com/in/swetha-rc), [MHI Program, IHPME, University of Toronto](https://digitalhealthcanada.com/fhir-a-choice-or-a-necessity/)
