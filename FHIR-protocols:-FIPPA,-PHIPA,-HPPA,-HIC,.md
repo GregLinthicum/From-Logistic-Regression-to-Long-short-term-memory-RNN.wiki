@@ -117,7 +117,7 @@ As of June 29th, registered users of the Innovation Lab can explore integration 
 Ontario is committed to creating a provincial immunization system where individuals, health care providers, and public health have real-time access to comprehensive, accurate, and timely immunization records. The Digital Health Immunization Repository (DHIR) serves as a centralized repository for standardized electronic immunization data. Through the DHIR Consumer Access FHIR, authorized health care providers can retrieve and contribute immunization data, supporting clinical practice and empowering individuals to manage their health actively
 
 ![Is PIA needed](https://www.priv.gc.ca/media/5096/graphic1_flowchart_eng.png)
-[https://www.priv.gc.ca/en/privacy-topics/privacy-impact-assessments/gd_exp_202003/](https://www.priv.gc.ca/en/privacy-topics/privacy-impact-assessments/gd_exp_202003/)
+[https://www.priv.gc.ca/en/privacy-topics/privacy-impact-assessments/gd_exp_202003/](https://www.priv.gc.ca/en/privacy-topics/privacy-impact-assessments/gd_exp_202003/)  ( [Justice Laws Website](https://laws-lois.justice.gc.ca/eng/acts/P-21/page-2.html#docCont))
 
 
 
