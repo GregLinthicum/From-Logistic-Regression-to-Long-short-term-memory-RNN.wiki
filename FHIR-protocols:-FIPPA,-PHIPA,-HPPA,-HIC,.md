@@ -138,5 +138,12 @@ Ontario is committed to creating a provincial immunization system where individu
 [https://www.priv.gc.ca/en/privacy-topics/privacy-impact-assessments/gd_exp_202003/](https://www.priv.gc.ca/en/privacy-topics/privacy-impact-assessments/gd_exp_202003/)  ( [Justice Laws Website](https://laws-lois.justice.gc.ca/eng/acts/P-21/page-2.html#docCont))
 
 
+***
+Glossary:
+* Loi sur l'accès à l'information et la protection de la vie privée (LAIPVP)==Freedom of Information and Protection of Privacy Act (FIPPA)
+* Ressources d'interopérabilité rapide des soins de santé (FHIR) == Fast Healthcare Interoperability Resources (FHIR)
+
+
+
 
 
