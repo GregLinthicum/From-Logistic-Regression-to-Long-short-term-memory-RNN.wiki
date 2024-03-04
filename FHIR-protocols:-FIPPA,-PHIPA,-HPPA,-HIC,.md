@@ -73,3 +73,8 @@ Documentation Links
 
 ## SERIS
 * [The Ontario Surgical Efficiency Reporting Information System (“SERIS”) HL7® FHIR® Implementation Guide (IG)](https://ehealthontario.on.ca/en/standards/ontario-surgical-efficiency-reporting-information-system-hl7-fhir-implementation-guide)
+
+## EHR/DHDR
+* [The Electronic Health Record (EHR), the Digital Health Drug Repository (DHDR)](https://ehealthontario.on.ca/en/standards/ontario-digital-health-drug-repository-hl7-fhir-implementation-guide
+
+)
