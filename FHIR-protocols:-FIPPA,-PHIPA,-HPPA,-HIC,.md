@@ -110,7 +110,7 @@ The Ontario Ministry of Health has launched an innovative FHIR sandbox environme
 
 
 **OLIS FHIR Integration in the Innovation Lab:**
-As of June 29th, registered users of the Innovation Lab can explore integration with OLIS using the draft FHIR specification. FHIR, as a next-generation standards framework, facilitates the exchange of health care information electronically. This initiative aims to enhance data sharing and interoperability within the Ontario health system.
+As of June 29th, registered users of the Innovation Lab can explore integration with OLIS using the draft FHIR specification. FHIR, as a next-generation standards framework, facilitates the exchange of health care information electronically. This initiative aims to enhance data sharing and interoperability within the Ontario health system. OLIS [automation and security](https://www.ontariohealth.ca/sites/ontariohealth/files/2022-03/MORE-FAQ-Security.pdf) 
 
 
 **Digital Health Immunization Repository Consumer Access Specification – FHIR:**
