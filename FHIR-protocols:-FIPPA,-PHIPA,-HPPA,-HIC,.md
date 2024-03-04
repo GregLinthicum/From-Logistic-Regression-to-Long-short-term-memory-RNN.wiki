@@ -97,6 +97,7 @@ Documentation Links
 
 * [How 4 EHR Vendors Are Leveraging Generative AI in Clinical Workflows](https://www.techtarget.com/searchhealthit/feature/How-4-EHR-Vendors-Are-Leveraging-Generative-AI-in-Clinical-Workflows) - DECEMBER 1, 2023
 
+* [FHIR wird europaweiter Standard](https://www.aerzteblatt.de/nachrichten/142159/Gesundheitsdaten-FHIR-wird-europaweiter-Standard)
 
 
 ***
@@ -112,7 +113,7 @@ Documentation Links
 
 
 ***
-
+## Marketplaces
 * Microsoft [Azure API for FHIR](https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=FHIR&page=1) (71 offerings); **SaaS** (56/756 offerings)
 * Google Cloud Healthcare API (87) [FHIR](https://console.cloud.google.com/marketplace/browse?q=FHIR) (5 offerings); **SaaS** (2/79 offerings)
 * AWS HealthLake [FHIR](https://aws.amazon.com/marketplace/search/results?searchTerms=FHIR) (79 offerings); **SaaS** (7/28 offerings)
