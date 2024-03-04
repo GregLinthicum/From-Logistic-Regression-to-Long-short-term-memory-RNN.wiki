@@ -69,3 +69,7 @@ Documentation Links
 
 ## HPPA
 * [Health Protection and Promotion Act](https://www.canlii.org/en/on/laws/stat/rso-1990-c-h7/latest/rso-1990-c-h7.html)
+
+
+## SERIS
+* [The Ontario Surgical Efficiency Reporting Information System (“SERIS”) HL7® FHIR® Implementation Guide (IG)](https://ehealthontario.on.ca/en/standards/ontario-surgical-efficiency-reporting-information-system-hl7-fhir-implementation-guide)
