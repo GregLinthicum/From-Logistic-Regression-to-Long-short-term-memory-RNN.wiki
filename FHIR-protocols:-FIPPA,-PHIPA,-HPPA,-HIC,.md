@@ -6,7 +6,13 @@
 * XML: A widely used format for structured data.
 * RDF (Resource Description Framework): A format for representing information about resources in a graph form.
 
+Documentation Links
 
+Access the [Canadian HL7 FHIR Baseline Implementation Guide](http://build.fhir.org/ig/HL7-Canada/ca-baseline/branches/master/index.html)
+Access the [Canadian FHIR Baseline Profiles](http://build.fhir.org/ig/HL7-Canada/ca-baseline/branches/master/allartifacts.html)
+Access the [Canadian Baseline Artifact List](http://build.fhir.org/ig/HL7-Canada/ca-baseline/branches/master/artifacts.html)
+Link to [FHIR R4 (v4.0.1)](http://hl7.org/fhir/R4/)
+Access the [GitHub Repository for CA Baseline](https://github.com/HL7-Canada/ca-baseline)
 
 
 [**FIPPA**](https://www.ontario.ca/laws/statute/90f31)
