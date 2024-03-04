@@ -76,3 +76,8 @@ Documentation Links
 
 ## EHR/DHDR
 * [The Electronic Health Record (EHR), the Digital Health Drug Repository (DHDR)](https://ehealthontario.on.ca/en/standards/ontario-digital-health-drug-repository-hl7-fhir-implementation-guide)
+
+## Patient Summary Submission Bundle
+* [The Ontario Patient Summary Implementation Guide](https://ehealthontario.on.ca/en/standards/ontario-patient-summary-hl7-fhir-implementation-guide-release-1)
+* [PSON-example-Bundle-01](https://simplifier.net/packages/ca.on.oh.patient-summary/0.11.3/files/2219655)
+
