@@ -16,7 +16,7 @@ Documentation Links
 
 [Ontario eReferral HL7® FHIR® Implementation Guide and message definitions](https://simplifier.net/guide/ca-on-eReferral-r4-iguide-v0.10.1/Introduction?version=current)
 
-**FHIR Artifacts**
+**FHIR Artifacts** (sample only)
 * MessageDefinition: ServiceRequest Bundle
 * MessageDefinition: Task Bundle
 * MessageDefinition: Appointment Bundle
