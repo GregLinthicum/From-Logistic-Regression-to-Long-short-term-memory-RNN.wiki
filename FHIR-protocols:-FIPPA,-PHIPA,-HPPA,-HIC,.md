@@ -102,9 +102,9 @@ Documentation Links
 
 ***
 
-Microsoft Azure API for FHIR
-Google Cloud Healthcare API
-AWS HealthLake
+* Microsoft Azure API for FHIR
+* Google Cloud Healthcare API
+* AWS HealthLake
 
 ***
 ## Echoes
