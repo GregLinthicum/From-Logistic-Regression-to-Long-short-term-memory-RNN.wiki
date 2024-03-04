@@ -105,6 +105,7 @@ Documentation Links
 * [FHIR Validator](https://confluence.hl7.org/display/FHIR/Using+the+FHIR+Validator)
 * [binariks](https://binariks.com/blog/fhir-explained/)
 * [Emorphis](https://blogs.emorphis.com/guide-on-fhir-implementation/)
+* [OpenText](https://www.opentext.com/fr-fr/solutions/interoperabilite-des-soins-de-sante)
 
 ***
 
