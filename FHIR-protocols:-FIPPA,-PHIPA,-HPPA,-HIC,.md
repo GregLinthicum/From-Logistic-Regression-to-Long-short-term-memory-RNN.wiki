@@ -94,9 +94,17 @@ Documentation Links
 
 
 ***
-## Libraries, Implementations
+## Libraries, Implementations, integrators
 * [Developer tool for SMART apps](https://docs.smarthealthit.org/)
 * [FHIR Validator](https://confluence.hl7.org/display/FHIR/Using+the+FHIR+Validator)
+* [binariks](https://binariks.com/blog/fhir-explained/)
+* [Emorphis](https://blogs.emorphis.com/guide-on-fhir-implementation/)
+
+***
+
+Microsoft Azure API for FHIR
+Google Cloud Healthcare API
+AWS HealthLake
 
 ***
 ## Echoes
