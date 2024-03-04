@@ -16,6 +16,8 @@ Documentation Links
 
 [FHIR implementation challenges in the USA](https://www.caqh.org/news/3-challenges-and-lessons-learned-fhir-implementations)
 
+[FHIR® Implementations in Canada](https://infocentral.infoway-inforoute.ca/en/collaboration/wg/fhir-implementations)
+
 [Ontario eReferral HL7® FHIR® Implementation Guide and message definitions](https://simplifier.net/guide/ca-on-eReferral-r4-iguide-v0.10.1/Introduction?version=current)
 
 **FHIR Artifacts** (sample only)
