@@ -105,6 +105,15 @@ In a groundbreaking move, several European countries have ramped up their adopti
 **Ontario’s FHIR Sandbox Revolutionizes Health App Development:**
 The Ontario Ministry of Health has launched an innovative FHIR sandbox environment for developers. This platform allows app creators to test and refine their health-related applications using real-world data while adhering to FHIR standards. By fostering collaboration between developers, healthcare providers, and patients, Ontario aims to spur the development of cutting-edge health apps that enhance patient engagement and data sharing.
 
+**Hamilton Health Sciences (HHS) Adopts FHIR for Instant Lab Results:**
+HHS, a prominent hospital system in Ontario, has become the first in the province to utilize cutting-edge FHIR technology for instant lab results. With the implementation of FHIR, lab results from the Ontario Laboratories Information System (OLIS) are now available instantly to HHS physicians. This achievement is made possible through HHS’ new hospital information system, Epic. The integration allows seamless access to lab test orders and results across the province, eliminating delays and improving patient care.
 
+
+**OLIS FHIR Integration in the Innovation Lab:**
+As of June 29th, registered users of the Innovation Lab can explore integration with OLIS using the draft FHIR specification. FHIR, as a next-generation standards framework, facilitates the exchange of health care information electronically. This initiative aims to enhance data sharing and interoperability within the Ontario health system.
+
+
+**Digital Health Immunization Repository Consumer Access Specification – FHIR:**
+Ontario is committed to creating a provincial immunization system where individuals, health care providers, and public health have real-time access to comprehensive, accurate, and timely immunization records. The Digital Health Immunization Repository (DHIR) serves as a centralized repository for standardized electronic immunization data. Through the DHIR Consumer Access FHIR, authorized health care providers can retrieve and contribute immunization data, supporting clinical practice and empowering individuals to manage their health actively
 
 
