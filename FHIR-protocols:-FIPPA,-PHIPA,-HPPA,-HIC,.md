@@ -107,6 +107,7 @@ Documentation Links
 * [Emorphis](https://blogs.emorphis.com/guide-on-fhir-implementation/)
 * [OpenText](https://www.opentext.com/fr-fr/solutions/interoperabilite-des-soins-de-sante)
 * [Oracle](https://www.oracle.com/ca-fr/health/interoperability/interoperability/)
+* [Siemens](https://xcelerator.siemens.com/global/en/industries/healthcare/documents-resources/smart-hospital-digital-transformation-whitepaper.html)
 
 ***
 
