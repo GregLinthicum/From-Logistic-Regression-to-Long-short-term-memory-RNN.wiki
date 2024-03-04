@@ -87,4 +87,4 @@ Documentation Links
 ## News
 * [Archana Dhaka](https://www.linkedin.com/in/archanadhaka) and [Swetha Raman Chakravarthy](https://www.linkedin.com/in/swetha-rc), [MHI Program, IHPME, University of Toronto](https://digitalhealthcanada.com/fhir-a-choice-or-a-necessity/) -  JANUARY 27, 2023
 
-* [How 4 EHR Vendors Are Leveraging Generative AI in Clinical Workflows](https://www.techtarget.com/searchhealthit/feature/How-4-EHR-Vendors-Are-Leveraging-Generative-AI-in-Clinical-Workflows)
+* [How 4 EHR Vendors Are Leveraging Generative AI in Clinical Workflows](https://www.techtarget.com/searchhealthit/feature/How-4-EHR-Vendors-Are-Leveraging-Generative-AI-in-Clinical-Workflows) - DECEMBER 1, 2023
