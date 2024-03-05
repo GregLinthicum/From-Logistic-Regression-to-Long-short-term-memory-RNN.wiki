@@ -173,7 +173,7 @@ Glossary:
 ***
 EUROPE
 * [Joint Action on eHealth (JAseHN)](https://jasehn.eu/)
-* [- Proposal on adopting a European eHealth Reference Architecture](http://ehaction.eu/wp-content/uploads/2021/06/eHAction-D8.2.3-Proposal-on-adopting-a-European-eHealth-Reference-Architecture-_-for-adoption_19th-eHN.pdf)
+* [Proposal on adopting a European eHealth Reference Architecture](http://ehaction.eu/wp-content/uploads/2021/06/eHAction-D8.2.3-Proposal-on-adopting-a-European-eHealth-Reference-Architecture-_-for-adoption_19th-eHN.pdf)
 
 
 
