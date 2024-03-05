@@ -1,3 +1,7 @@
+[State-of-the-Art and New Challenges in 5G Networks with Blockchain Technology](https://www.mdpi.com/2079-9292/13/5/974)
+
+***
+
 ## Cryptocurrency Taxonomy
 
 **Here's a proposed taxonomy for cryptocurrencies by Gemini:**
