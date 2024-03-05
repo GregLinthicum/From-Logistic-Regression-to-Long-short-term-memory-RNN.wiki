@@ -153,6 +153,13 @@ Glossary:
 * Ressources d'interopérabilité rapide des soins de santé (FHIR) == Fast Healthcare Interoperability Resources (FHIR)
 
 
+***
+* ## Open source
 
+* HAPI FHIR (Java): Developed by James Agnew and the University Health Network, HAPI FHIR provides a comprehensive Java library for creating FHIR servers and clients. It’s designed to quickly add FHIR capabilities to existing applications, supporting all resource types, most operations, and both XML and JSON encodings. [You can find it on GitHub ](https://github.com/jamesagnew/hapi-fhir)[here](https://github.com/jamesagnew/hapi-fhir)[1](https://confluence.hl7.org/display/FHIR/Open+Source+Implementations).
+* Firely .NET SDK (C#): Firely’s .NET SDK offers object models, parsers/serializers, utilities, and a client for FHIR. It supports all resource types, searches, validation, FhirPath, and basic terminology server implementation. [You can explore it on GitHub ](https://github.com/FirelyTeam/firely-net-sdk)[here](https://github.com/FirelyTeam/firely-net-sdk)[1](https://confluence.hl7.org/display/FHIR/Open+Source+Implementations).
+* Spark (C#): Spark is a reference server built in parallel with Grahame’s to test the FHIR specification. It supports all resource types, searches, and many operations. Built in .NET with the .NET reference implementation, it uses WebApi 2.0 library and MongoDB for storage and search. [Check it out on GitHub ](https://github.com/FirelyTeam/spark)[here](https://github.com/FirelyTeam/spark)[1](https://confluence.hl7.org/display/FHIR/Open+Source+Implementations).
+* SMART on FHIR (Java): SMART on FHIR is an open-source reference implementation of the SMART on FHIR stack in Java and MySQL. It incorporates synthetic and de-identified data sets for DSTU2 and STU3, along with data management tools like the SMART Patient Browser and FRED FHIR Resource Editor. You can find more information at the [SMART on FHIR documentation](http://docs.smarthealthit.org/)[ and explore the code on GitHub ](https://confluence.hl7.org/display/FHIR/Open+Source+Implementations)[here](https://github.com/smart-on-fhir)[1](https://confluence.hl7.org/display/FHIR/Open+Source+Implementations).
+* Snow Owl (Java): Snow Owl is a terminology server that supports FHIR. It’s production-ready, scalable, and includes a CQL evaluation engine. [You can find it on GitHub here](https://confluence.hl7.org/display/FHIR/Open+Source+Implementations)
 
 
