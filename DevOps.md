@@ -13,6 +13,8 @@ aws ec2 describe-instances --instance-ids i-1234567890abcdef0
 
 [AWS Proton](https://www.youtube.com/watch?v=3wno4h_d4Is) AWS Proton is a fully managed delivery service for deploying container and serverless applications.  Proton is not like Beanstalk or App Runner with which one can start with code or an image and then get a running service. Proton solves a very different problem. It helps to set, update, and monitor all of that infra, deployments, and automation and allow others to self service. **Proton** sits on top of Fargate (or other AWS services like Lambda) and offers a broader scope. It simplifies the deployment and management of containerized and serverless applications by providing infrastructure provisioning, automated deployments, and centralized control.
 
+**ROSA**, Red Hat OpenShift Service on AWS (ROSA) is a managed Kubernetes service that combines the power of OpenShift with the scalability and reliability of Amazon Web Services (AWS).
+
 **App Runner** runs on top of AWS ECS and Fargate. Compared to them, App Runner is a lot easier to get into, but you lose some of the more fine-grained configuration options. Also, cost estimation for App Runner is far simpler — AWS changes a fixed CPU and Memory fee per second (Jun. 2, 2021).  App Runner doesn’t lock you in the Amazon ecosystem, as generated images will work with all cloud providers. 
 
 
