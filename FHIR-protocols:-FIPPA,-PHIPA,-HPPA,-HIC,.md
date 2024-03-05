@@ -1,4 +1,4 @@
-### Disclaimer: The author of notes has experience limited to data flow testing according to CMS protocols and content specifications in the USA.
+### Disclaimer: The author of notes has experience limited to three years of data flow testing according to CMS protocols and content specifications in the USA.
 ***
 
 ## FHIR
