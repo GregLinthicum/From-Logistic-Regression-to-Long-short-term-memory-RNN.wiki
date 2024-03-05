@@ -169,3 +169,7 @@ Glossary:
 * Snow Owl (Java): Snow Owl is a terminology server that supports FHIR. It’s production-ready, scalable, and includes a CQL evaluation engine. [You can find it on GitHub here](https://confluence.hl7.org/display/FHIR/Open+Source+Implementations)
 
 
+***
+***
+EUROPE
+[Joint Action on eHealth (JAseHN)](https://jasehn.eu/)
