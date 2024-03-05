@@ -1,3 +1,5 @@
+### Disclaimer: The author of notes has experience limited to data flow testing according to CMS protocols and content specifications in the USA.
+***
 
 ## FHIR
 **FHIR (Fast Healthcare Interoperability Resources)** was created by the standards development organization Health Level 7 **(HL7)** and was introduced in May **2012**.  **FHIR** started as a draft standard with 49 resources, but it has now expanded to 145 resources.
