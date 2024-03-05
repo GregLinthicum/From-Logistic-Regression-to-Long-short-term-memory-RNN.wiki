@@ -178,7 +178,7 @@ EUROPE
 * [eHAction: Policy document about technology report](http://ehaction.eu/wp-content/uploads/2021/06/eHAction-D8.2-Policy-document-about-technology-report-_-for-adoption_19th-eHN.pdf)
 * [... instructions for submitting tenders ...](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/sc1-dth-09-2019)
 * [Springer Link: eHDSI 2023 capability of cross-border health](https://link.springer.com/article/10.1007/s10916-023-01920-9)
-
+* [MyHealth@EU Monitoring Framework (KPIs)](https://webgate.ec.europa.eu/santegis/eHDSI/)
 
 
 ***
