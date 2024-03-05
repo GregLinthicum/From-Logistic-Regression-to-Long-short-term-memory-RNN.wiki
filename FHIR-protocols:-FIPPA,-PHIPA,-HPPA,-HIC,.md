@@ -172,4 +172,4 @@ Glossary:
 ***
 ***
 EUROPE
-[Joint Action on eHealth (JAseHN)](https://jasehn.eu/)
+* [Joint Action on eHealth (JAseHN)](https://jasehn.eu/)
