@@ -259,5 +259,5 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 - English, French, Spanish, and Polish (native).
 
 **PS**
-- [GitHub](https://github.com/GregLinthicum)
+- [GitHub](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki)
 - [Kubernetes (in progress)](https://www.udemy.com/course/docker-kubernetes-the-practical-guide/)
