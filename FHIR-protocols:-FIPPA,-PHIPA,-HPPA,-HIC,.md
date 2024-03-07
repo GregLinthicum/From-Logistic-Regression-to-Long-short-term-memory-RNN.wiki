@@ -56,6 +56,14 @@ Documentation Links
 * [Use Cases](https://simplifier.net/guide/ca-on-ps-r4-iguide/Table-of-Contents/BusinessContext/Use-Cases?version=0.11.0)
 
 
+## SMART on FHIR:
+**Substitutable Medical Applications and Reusable Technologies (SMART on FHIR)** takes FHIR to the next level.
+* It adds a security layer based on open standards, including OAuth2 and OpenID Connect.
+* With SMART on FHIR, applications can access clinical information through a data store, such as an Electronic Health Record (EHR) system.
+* Developers can create apps that work across different healthcare organizations, regardless of the specific EHR in use.
+* It’s all about making healthcare apps seamless, secure, and interoperable.
+
+
 ## Health Information Custodian (HIC) requirements 
 * [Health information custodian](https://www.ontario.ca/laws/statute/04p03?search=Health+Information+Custodian#BK4)
 
