@@ -194,6 +194,7 @@ EUROPE
 
 USA
 * [CMS](https://www.cms.gov/priorities/key-initiatives/e-health/records)
-
+* > [FHIR R4 Introduction](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/centers-for-medicare-tutorial-introduction)
+* > > [FHIR R4 Core Implementation Guide](https://www.hl7.org/fhir/us/core/index.html)
 
 
