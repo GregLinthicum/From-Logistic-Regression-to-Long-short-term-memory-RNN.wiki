@@ -195,6 +195,7 @@ EUROPE
 USA
 * [CMS](https://www.cms.gov/priorities/key-initiatives/e-health/records)
 * > [Authorization Final Rule CMS-0057-F](https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-and-prior-authorization-final-rule-cms-0057-f)
+* > [CMS: FHIR API(s)](https://www.cms.gov/priorities/key-initiatives/burden-reduction/implementation-guides-standards/application-programming-interfaces-apis-and-relevant-standards-and-implementation-guides-igs)
 
 * [Microsodt: FHIR R4 Introduction](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/centers-for-medicare-tutorial-introduction)
 * > [FHIR R4 Core Implementation Guide](https://www.hl7.org/fhir/us/core/index.html)
