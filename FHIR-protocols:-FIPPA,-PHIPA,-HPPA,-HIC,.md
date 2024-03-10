@@ -227,4 +227,4 @@ Here are some popular graphical visualization tools that fit these criteria and 
 * Microsoft Visio: While primarily a diagramming tool, Visio can also be used for mind mapping. Its strength lies in its ability to integrate with other Microsoft products.
 
 ## Mind mapping
-Mind Mapping specifically recommends to avoid using sterile, alike looking lines between entities and rather using color-coded, width-coded, meaning and purpose hinting interconnections. 
+Mind Mapping Technique specifically recommends to avoid using sterile, alike looking lines between entities and rather using color-coded, width-coded, meaning and purpose hinting interconnections. 
