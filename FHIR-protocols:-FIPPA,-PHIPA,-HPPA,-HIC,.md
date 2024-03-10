@@ -180,7 +180,7 @@ Glossary:
 
 ***
 ***
-EUROPE
+## EUROPE
 * [Joint Action on eHealth (JAseHN)](https://jasehn.eu/)
 * [Proposal on adopting a European eHealth Reference Architecture](http://ehaction.eu/wp-content/uploads/2021/06/eHAction-D8.2.3-Proposal-on-adopting-a-European-eHealth-Reference-Architecture-_-for-adoption_19th-eHN.pdf)
 * [eHAction: Policy document about technology report](http://ehaction.eu/wp-content/uploads/2021/06/eHAction-D8.2-Policy-document-about-technology-report-_-for-adoption_19th-eHN.pdf)
@@ -192,7 +192,7 @@ EUROPE
 ***
 ***
 
-USA
+## USA
 * [CMS](https://www.cms.gov/priorities/key-initiatives/e-health/records)
 * > [CMS: Authorization prior Final Rule CMS-0057-F](https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-and-prior-authorization-final-rule-cms-0057-f)
 * > [CMS: FHIR API(s)](https://www.cms.gov/priorities/key-initiatives/burden-reduction/implementation-guides-standards/application-programming-interfaces-apis-and-relevant-standards-and-implementation-guides-igs)
@@ -205,6 +205,8 @@ USA
 
 ***
 ***
+
+## Elicitation and Requirement Modeling
 
 [advanced-level-elicitation-handbook 2024-03](https://www.ireb.org/content/downloads/11-cpre-advanced-level-elicitation-handbook/advanced_level_elicitation_handbook_en_v2.1.pdf)
 
