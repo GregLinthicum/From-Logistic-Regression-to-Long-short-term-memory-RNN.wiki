@@ -206,4 +206,4 @@ USA
 ***
 ***
 
-[advanced-level-elicitation-handbook](https://www.ireb.org/content/downloads/11-cpre-advanced-level-elicitation-handbook/advanced_level_elicitation_handbook_en_v2.1.pd)
+[advanced-level-elicitation-handbook](https://www.ireb.org/content/downloads/11-cpre-advanced-level-elicitation-handbook/advanced_level_elicitation_handbook_en_v2.1.pdf)
