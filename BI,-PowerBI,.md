@@ -24,6 +24,9 @@ Sales This Year =
 CALCULATE(SUM(Sales[Amount]), 
     FILTER(Sales, Year(Sales[Date]) = EARLIER(Year(TODAY()))))
 
+Excel Code:
+
+Sales This Year = SUMIFS(Sales[Amount], Sales[Date], ">=" & DATE(YEAR(TODAY()), 1, 1), Sales[Date], "<=" & TODAY())
 
 * EARLIER function: Unlike PySpark where you can directly reference the current year within the expression, DAX uses the EARLIER function to navigate context transitions. EARLIER(Year(TODAY())) ensures the Year(Sales[Date]) comparison uses the year from the current context, even when the filter is evaluated.
 
@@ -37,7 +40,7 @@ Selected Product = VAR(CurrentProduct = SELECTEDVALUE(Products[Name]))
 RETURN
     IF(CurrentProduct = BLANK(), "All Products", CurrentProduct)
 
-Excel Code 
+Excel Code: 
 
 Selected Product = IF(ISBLANK(A1), "All Products", A1)
 
