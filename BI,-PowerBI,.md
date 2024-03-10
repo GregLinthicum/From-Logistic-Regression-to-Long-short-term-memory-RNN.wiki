@@ -37,6 +37,11 @@ Selected Product = VAR(CurrentProduct = SELECTEDVALUE(Products[Name]))
 RETURN
     IF(CurrentProduct = BLANK(), "All Products", CurrentProduct)
 
+Excel Code 
+
+Selected Product = IF(ISBLANK(A1), "All Products", A1)
+
+
 * VAR function: DAX allows variable declaration using VAR. This code stores the selected product name from the Products table's Name column in a variable named CurrentProduct. In PySpark, you might use a similar concept but likely achieve it within a User Defined Function (UDF).
 
 * SELECTEDVALUE function: This function retrieves the single value from a single column of the currently selected context in DAX. PySpark users might find this behavior specific to the slicer selections within the visualization tool and potentially require additional logic to handle selections in their Spark code.
