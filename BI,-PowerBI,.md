@@ -42,7 +42,7 @@ RETURN
 * SELECTEDVALUE function: This function retrieves the single value from a single column of the currently selected context in DAX. PySpark users might find this behavior specific to the slicer selections within the visualization tool and potentially require additional logic to handle selections in their Spark code.
 
 
-### Example #3. 
+### Example #3. SAMEPERIODLASTYEAR function and  SAMEPERIODLASTYEAR
 DAX Code:
 
 Previous Year Sales = 
