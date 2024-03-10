@@ -52,7 +52,7 @@ RETURN
 
 Excel Code:
 
-=SUMIFS(Sales[Amount], Sales[Date], DATE(YEAR([@Date])-1, MONTH([@Date]), DAY([@Date])))
+Previous Year Sales = SUMIFS(Sales[Amount], Sales[Date], DATE(YEAR([@Date])-1, MONTH([@Date]), DAY([@Date])))
 
 
 * SAMEPERIODLASTYEAR function: DAX offers time intelligence functions like SAMEPERIODLASTYEAR, which returns the date for the corresponding period in the previous year based on the current date context. PySpark users might achieve a similar result by manipulating the date column but wouldn't have a direct function for this specific scenario.
