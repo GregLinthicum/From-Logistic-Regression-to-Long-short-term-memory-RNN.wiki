@@ -203,4 +203,7 @@ USA
 * [Microsodt: FHIR R4 Introduction](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/centers-for-medicare-tutorial-introduction)
 * > [FHIR R4 Core Implementation Guide](https://www.hl7.org/fhir/us/core/index.html)
 
+***
+***
 
+[advanced-level-elicitation-handbook](https://www.ireb.org/content/downloads/11-cpre-advanced-level-elicitation-handbook/advanced_level_elicitation_handbook_en_v2.1.pd)
