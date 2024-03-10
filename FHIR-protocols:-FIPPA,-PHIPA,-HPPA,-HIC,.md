@@ -211,3 +211,5 @@ USA
 [advanced-level-requirements-modeling](https://www.ireb.org/content/downloads/19-handbook-cpre-advanced-level-requirements-modeling/ireb_cpre_handbook_requirements-modeling_advanced_level_en_v2.0.pdf)
 
 [Change Request and traceability to code](https://re-magazine.ireb.org/articles/tracing-change-requests)
+
+[Code Mining; Natural Language , ..](https://re-magazine.ireb.org/articles/automated-quality-assurance) 
