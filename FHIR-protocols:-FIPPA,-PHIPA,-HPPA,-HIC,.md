@@ -212,7 +212,8 @@ USA
 
 [Change Request and traceability to code](https://re-magazine.ireb.org/articles/tracing-change-requests)
 
+***
+**Elicitation Techniques: IREB vs BABOK**
 
-**Elicitation TechniquesIREB vs BABOK**
 
 ![ElicitationTechniques_IREB_vs_BABOK](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/ElicitationTechniques_IREB_vs_BABOK.JPG)
