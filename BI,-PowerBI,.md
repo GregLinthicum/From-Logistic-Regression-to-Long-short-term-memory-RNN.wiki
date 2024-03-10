@@ -50,6 +50,11 @@ VAR(PreviousDate = SAMEPERIODLASTYEAR(Sales[Date]))
 RETURN
     CALCULATE(SUM(Sales[Amount]), Sales[Date] = PreviousDate)
 
+Excel Code:
+
+=SUMIFS(Sales[Amount], Sales[Date], DATE(YEAR([@Date])-1, MONTH([@Date]), DAY([@Date])))
+
+
 * SAMEPERIODLASTYEAR function: DAX offers time intelligence functions like SAMEPERIODLASTYEAR, which returns the date for the corresponding period in the previous year based on the current date context. PySpark users might achieve a similar result by manipulating the date column but wouldn't have a direct function for this specific scenario.
 
 * RELATED function: DAX allows you to navigate relationships between tables. RELATED here ensures the PreviousDate calculated based on the current context in the Sales table is used when filtering for sales in the same period. PySpark users typically achieve relationship joins within their dataframes but might not encounter this context-specific behavior.
