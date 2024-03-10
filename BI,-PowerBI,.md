@@ -40,3 +40,19 @@ RETURN
 * VAR function: DAX allows variable declaration using VAR. This code stores the selected product name from the Products table's Name column in a variable named CurrentProduct. In PySpark, you might use a similar concept but likely achieve it within a User Defined Function (UDF).
 
 * SELECTEDVALUE function: This function retrieves the single value from a single column of the currently selected context in DAX. PySpark users might find this behavior specific to the slicer selections within the visualization tool and potentially require additional logic to handle selections in their Spark code.
+
+
+### Example #3. 
+DAX Code:
+
+Previous Year Sales = 
+VAR(PreviousDate = SAMEPERIODLASTYEAR(Sales[Date]))
+RETURN
+    CALCULATE(SUM(Sales[Amount]), Sales[Date] = PreviousDate)
+
+* SAMEPERIODLASTYEAR function: DAX offers time intelligence functions like SAMEPERIODLASTYEAR, which returns the date for the corresponding period in the previous year based on the current date context. PySpark users might achieve a similar result by manipulating the date column but wouldn't have a direct function for this specific scenario.
+
+* RELATED function: DAX allows you to navigate relationships between tables. RELATED here ensures the PreviousDate calculated based on the current context in the Sales table is used when filtering for sales in the same period. PySpark users typically achieve relationship joins within their dataframes but might not encounter this context-specific behavior.
+
+
+
