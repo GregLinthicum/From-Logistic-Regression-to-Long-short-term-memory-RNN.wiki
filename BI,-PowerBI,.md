@@ -28,3 +28,15 @@ CALCULATE(SUM(Sales[Amount]),
 * EARLIER function: Unlike PySpark where you can directly reference the current year within the expression, DAX uses the EARLIER function to navigate context transitions. EARLIER(Year(TODAY())) ensures the Year(Sales[Date]) comparison uses the year from the current context, even when the filter is evaluated.
 
 * CALCULATE with FILTER: This syntax might seem counter-intuitive for PySpark users coming from a dataframe manipulation background. CALCULATE applies the filter within the function, returning a new virtual table for calculating the sum of sales. In PySpark, you might achieve this with a filter transformation followed by an aggregation.
+
+
+### Example 2. VAR function and SELECTEDVALUE function
+DAX Code:
+
+Selected Product = VAR(CurrentProduct = SELECTEDVALUE(Products[Name]))
+RETURN
+    IF(CurrentProduct = BLANK(), "All Products", CurrentProduct)
+
+* VAR function: DAX allows variable declaration using VAR. This code stores the selected product name from the Products table's Name column in a variable named CurrentProduct. In PySpark, you might use a similar concept but likely achieve it within a User Defined Function (UDF).
+
+* SELECTEDVALUE function: This function retrieves the single value from a single column of the currently selected context in DAX. PySpark users might find this behavior specific to the slicer selections within the visualization tool and potentially require additional logic to handle selections in their Spark code.
