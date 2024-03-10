@@ -217,3 +217,14 @@ USA
 
 
 ![ElicitationTechniques_IREB_vs_BABOK](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/ElicitationTechniques_IREB_vs_BABOK.JPG)
+
+
+Here are some popular graphical visualization tools that fit these criteria and are commonly used by IREB or BABOK practitioners:
+
+* Miro: A collaborative whiteboard tool that excels at mind mapping with its real-time co-editing features and visually engaging interface.
+* XMind: An open-source mind mapping tool offering various layouts, themes, and brainstorming modes for efficient requirements capture.
+* MindMeister: A user-friendly mind mapping tool with a focus on clarity and ease of use, making it suitable for various stakeholders.
+* Microsoft Visio: While primarily a diagramming tool, Visio can also be used for mind mapping. Its strength lies in its ability to integrate with other Microsoft products.
+
+## Mind mapping
+Mind Mapping specifically recommends to avoid using sterile, alike looking lines between entities and rather using color-coded, width-coded, meaning and purpose hinting interconnections. 
