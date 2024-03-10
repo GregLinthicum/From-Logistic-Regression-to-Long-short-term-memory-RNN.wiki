@@ -14,10 +14,12 @@ Power BI has a steeper learning curve, especially for advanced features. However
 
 The main component contributing to the steeper learning curve when working with Power BI is the Data Analysis Expressions (DAX) language.
 
+***
 DAX would require some learning from PySpark Developer. For example:
 
-## EARLIER and CALCULATE with FILTER
+### Example 1. EARLIER and CALCULATE with FILTER
 DAX Code:
+
 Sales This Year = 
 CALCULATE(SUM(Sales[Amount]), 
     FILTER(Sales, Year(Sales[Date]) = EARLIER(Year(TODAY()))))
