@@ -214,6 +214,8 @@ Glossary:
 
 [Change Request and traceability to code](https://re-magazine.ireb.org/articles/tracing-change-requests)
 
+Note: in 2022: The IREB Advanced Level (AL) certification was replaced by the IREB Expert Level certification. 
+
 ***
 **Elicitation Techniques: IREB vs BABOK**
 
