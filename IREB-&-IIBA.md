@@ -7,7 +7,7 @@
 ![hans.vanloenhoud@taraxacum.nl](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Difference%20between%20IIBA%20and%20IREB.JPG)
 [CPRE FL 3.0  -- Hans van Loenhoud](https://youtu.be/uOP-4On_OLc?t=442)
 
-Nowadays, IT systems are developed according to an Agilelish approach. That means that a system evolves by iterations, based upon a 
+Nowadays (2016), IT systems are developed according to an Agilelish approach. That means that a system evolves by iterations, based upon a 
 mysterious, living thing, the backlog. This backlog is fed and tamed by a superman: The Product Owner. It contains all requirements as user 
 stories, nicely arranged by business value. 
 
