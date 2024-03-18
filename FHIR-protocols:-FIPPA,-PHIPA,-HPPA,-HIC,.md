@@ -236,5 +236,12 @@ Mind Mapping Technique specifically recommends to avoid using sterile, alike loo
 ***
 
 # Tools
-* Digital identity trust frameworks: PCTF, [eIDAS](https://digital-strategy.ec.europa.eu/en/library/european-digital-identity-architecture-and-reference-framework-outline) [eIDAS sectigo](https://www.sectigo.com/resource-library/what-is-eidas-regulation), [eIDAS toolkit](https://digital-strategy.ec.europa.eu/en/news/eidas-toolkit-businesses)
-* Digital Identity standards: NIST, FIDO, Open ID Connect, SAML
+* Digital identity trust frameworks: 
+* * [PCTF](https://diacc.ca/trust-framework/), 
+* * [eIDAS](https://digital-strategy.ec.europa.eu/en/library/european-digital-identity-architecture-and-reference-framework-outline) [eIDAS sectigo](https://www.sectigo.com/resource-library/what-is-eidas-regulation), [eIDAS toolkit](https://digital-strategy.ec.europa.eu/en/news/eidas-toolkit-businesses)
+
+* Digital Identity standards: 
+* * NIST, 
+* * FIDO, 
+* * Open ID Connect, 
+* * SAML
