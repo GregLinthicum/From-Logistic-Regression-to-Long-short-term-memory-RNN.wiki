@@ -196,4 +196,3 @@ PROFESSIONAL EXPERIENCE
 
 **PS**
 - [GitHub](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki)
-- [Kubernetes (in progress)](https://www.udemy.com/course/docker-kubernetes-the-practical-guide/)
