@@ -232,3 +232,10 @@ Here are some popular graphical visualization tools that fit these criteria and 
 
 ## Mind mapping
 Mind Mapping Technique specifically recommends to avoid using sterile, alike looking lines between entities and rather using color-coded, width-coded, meaning and purpose hinting interconnections. 
+
+***
+
+# Tools
+• Digital identity trust frameworks such as the PCTF, eIDAS
+
+• Digital Identity standards:NIST, FIDO, Open ID Connect, SAML
