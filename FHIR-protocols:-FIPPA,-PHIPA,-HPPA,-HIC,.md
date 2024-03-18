@@ -236,5 +236,5 @@ Mind Mapping Technique specifically recommends to avoid using sterile, alike loo
 ***
 
 # Tools
-• Digital identity trust frameworks: PCTF, eIDAS
-• Digital Identity standards: NIST, FIDO, Open ID Connect, SAML
+* Digital identity trust frameworks: PCTF, eIDAS
+* Digital Identity standards: NIST, FIDO, Open ID Connect, SAML
