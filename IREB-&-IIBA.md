@@ -20,3 +20,6 @@ And the users? They got used to it; that’s why they’re called users [...](ht
 
 #Elicitation
 [elicitation](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/FHIR-protocols:-FIPPA,-PHIPA,-HPPA,-HIC,#elicitation-and-requirement-modeling)
+
+# Syntax
+* Tom Gilb’s [Planguage](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2926/Specifying-Quality-Requirements-With-Planguage.aspx)
