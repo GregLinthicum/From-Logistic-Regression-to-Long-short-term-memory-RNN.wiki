@@ -23,3 +23,4 @@ And the users? They got used to it; that’s why they’re called users [...](ht
 
 # Syntax
 * Tom Gilb’s [Planguage](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2926/Specifying-Quality-Requirements-With-Planguage.aspx)
+* [Context Free Grammar](https://www.researchgate.net/publication/242653983_A_Context_Free_Grammar_for_Requirements_Modeling)
