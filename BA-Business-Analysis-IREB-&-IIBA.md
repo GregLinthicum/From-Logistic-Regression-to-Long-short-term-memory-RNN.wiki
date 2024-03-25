@@ -1,7 +1,7 @@
+# BA - Beauty is Accuracy
 
 
-
-# Requirements are the bridge in both IREB and in IIBA
+## Requirements are the bridge in both IREB and in IIBA
 
 
 ![hans.vanloenhoud@taraxacum.nl](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/Difference%20between%20IIBA%20and%20IREB.JPG)
