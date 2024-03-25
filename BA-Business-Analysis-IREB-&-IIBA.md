@@ -1,7 +1,7 @@
 # BA = Beauty is Accuracy
 
 
-[The Certified Professional for Requirements Engineering (CPRE)] certification, offered by the International Requirements Engineering Board (IREB), became available in 2007(https://www.ireb.org/en/about/basics/). Since then, more than 73,000 professionals across 100 countries have successfully passed the [CPRE Foundation Level examination](https://www.ireb.org/en/about/basics/)
+The Certified Professional for Requirements Engineering (CPRE) certification, offered by the International Requirements Engineering Board (IREB), became available in [2007](https://www.ireb.org/en/about/basics/). Since then, more than 73,000 professionals across 100 countries have successfully passed the [CPRE Foundation Level examination](https://www.ireb.org/en/about/basics/)
 
 
 ## Requirements are the bridge in both IREB and in IIBA
