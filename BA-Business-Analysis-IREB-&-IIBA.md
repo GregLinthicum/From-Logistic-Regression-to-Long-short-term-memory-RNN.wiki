@@ -1,9 +1,9 @@
 # BA = Beauty is Accuracy
 
 
-The Certification of Capability in Business Analysis (CCBA), offered by the International Institute for Business Analysis (IIBA), became available in [2003](https://www.iiba.org/about-iiba/the-history-of-iiba/). This certification is specifically designed for Business Analysis professionals with [2 to 3 years of experience in the field](https://www.iiba.org/globalassets/certification/ccba/files/ccba-handbook.pdf).
+The Certification of Capability in Business Analysis (**CCBA**), offered by the International Institute for Business Analysis (IIBA), became available in [2003](https://www.iiba.org/about-iiba/the-history-of-iiba/). This certification is specifically designed for Business Analysis professionals with [2 to 3 years of experience in the field](https://www.iiba.org/globalassets/certification/ccba/files/ccba-handbook.pdf).
 
-The Certified Professional for Requirements Engineering (CPRE) certification, offered by the International Requirements Engineering Board (IREB), became available in [2007](https://www.ireb.org/en/about/basics/). Since then, more than 73,000 professionals across 100 countries have successfully passed the [CPRE Foundation Level examination](https://www.ireb.org/en/about/basics/)
+The Certified Professional for Requirements Engineering (**CPRE**) certification, offered by the International Requirements Engineering Board (IREB), became available in [2007](https://www.ireb.org/en/about/basics/). Since then, more than 73,000 professionals across 100 countries have successfully passed the [CPRE Foundation Level examination](https://www.ireb.org/en/about/basics/)
 
 
 ## Requirements are the bridge in both IREB and in IIBA
