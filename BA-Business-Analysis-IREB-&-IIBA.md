@@ -1,4 +1,4 @@
-# BA - Beauty is Accuracy
+# BA = Beauty is Accuracy
 
 
 ## Requirements are the bridge in both IREB and in IIBA
