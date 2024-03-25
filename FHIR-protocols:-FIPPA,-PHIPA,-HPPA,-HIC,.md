@@ -241,6 +241,7 @@ Mind Mapping Technique specifically recommends to avoid using sterile, alike loo
 * * [eIDAS](https://digital-strategy.ec.europa.eu/en/library/european-digital-identity-architecture-and-reference-framework-outline) [eIDAS sectigo](https://www.sectigo.com/resource-library/what-is-eidas-regulation), [eIDAS toolkit](https://digital-strategy.ec.europa.eu/en/news/eidas-toolkit-businesses)
 * * A very flexible tool for BA became [Miro that offers a deep zooming, into artifacts](https://miro.com/integrations/zoom/)
 
+[back to BA](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki/BA-Business-Analysis-IREB-&-IIBA)
 ***
 
 * Digital Identity standards: 
