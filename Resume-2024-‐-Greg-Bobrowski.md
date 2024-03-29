@@ -15,7 +15,7 @@ PROFESSIONAL SUMMARY
 PROFESSIONAL EXPERIENCE
 
 **PROJECT: B2B, B2B2C – Salesforce + OpenText based CRM(s)**
-- **Agency:** Fx Innovation (FxInnovation)
+- **Agency:** [Fx Innovation](https://www.fxinnovation.com/en) (FxInnovation)
 - **Integrator:** [iA, Industrial Alliance](https://ia.ca), Quebec, Canada
 - **Role:** QA Analyst
 - **Duration:** Mar 2022 – Dec 2023
