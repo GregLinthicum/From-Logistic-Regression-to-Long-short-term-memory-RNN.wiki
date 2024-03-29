@@ -16,7 +16,7 @@ PROFESSIONAL EXPERIENCE
 
 **PROJECT: B2B, B2B2C – Salesforce + OpenText based CRM(s)**
 - **Agency:** Fx Innovation (FxInnovation)
-- **Integrator:** iA Industrial Alliance, Quebec, Canada
+- **Integrator:** [iA, Industrial Alliance](https://ia.ca), Quebec, Canada
 - **Role:** QA Analyst
 - **Duration:** Mar 2022 – Dec 2023
    - Provides Analysis, Test Case Writing and Execution on behalf on iA for two projects integrated by Accenture, PWC and KPMG. Framework for CRM is Salesforce. Process tool: Miro and Azure DevOps. Responsibilities: acceptance of Java+ Selenium based Test Automation provided by Accenture. Porting Automation from Eclipse to Visual Studio. VSCode, Cucumber, SpecFlow. Writing extended reporting for data in Azure DevOps using the REST API, Git and C# . Integration Testing based on Kafka. Testing the integration of OpenText Content Server with Salesforce.
