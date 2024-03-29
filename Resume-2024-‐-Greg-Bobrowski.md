@@ -32,7 +32,7 @@ PROFESSIONAL EXPERIENCE
 
 **PROJECT: Lutte Contre Blanchiment d’Argent. (AML, Anti-Money Laundering)**
 - **Agency:** CGI
-- **Integrator:** Desjardins Movement, Montreal, Quebec
+- **Integrator:** [Desjardins](https://www.desjardins.com/a-propos/index.jsp) Movement, Montreal, Quebec
 - **Role:** QA Analyst
 - **Duration:** Jan 2021 – Oct 2021
    - Responsible for preparing data and test cases for testing of the daily intake of data from third parties to Actimize. Technically ETL Testing one stage at a time.
