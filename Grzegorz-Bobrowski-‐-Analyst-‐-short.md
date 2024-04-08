@@ -50,7 +50,7 @@ Canada
   
 
 **Job Title:** Computer System Analyst
-- **Company:** eSystems Inc. ( contracts in SK,BJ, AR, MD, DE )
+- **Company:** eSystems Inc. ( province/state contracts in SK.Canada, (NJ, AR, SC, MD).USA)
 - **From:** Sept 2010 **To:** Jan 2021
 - **Methodology:** Modified Waterfall, Agile, SAFe
 - **Location:** Onsite
