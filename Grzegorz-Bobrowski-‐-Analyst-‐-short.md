@@ -127,7 +127,3 @@ Canada
 
 **LANGUAGES**
 - English, French, Spanish, and Polish (native).
-
-**PS**
-- [GitHub](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/wiki)
-
