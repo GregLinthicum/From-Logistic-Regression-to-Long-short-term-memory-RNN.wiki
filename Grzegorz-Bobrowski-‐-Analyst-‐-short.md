@@ -52,8 +52,9 @@ Canada
 **Job Title:** Computer System Analyst
 - **Company:** eSystems Inc. ( province/state contracts in SK.Canada, (NJ, AR, SC, MD).USA)
 - **From:** Sept 2010 **To:** Jan 2021
-- **Methodology:** Modified Waterfall, Agile, SAFe
 - **Location:** Onsite
+- **Role Description: All levels of Testing**
+- **Methodology:** Modified Waterfall, Agile, SAFe
 
 **Job Title:** QA Analyst, Tester
 - **Company:** TSAVO/Moxy Media, PROCOM
