@@ -52,6 +52,7 @@ Canada
 **Job Title:** Computer System Analyst
 - **Company:** eSystems Inc. ( contracts in SK,BJ, AR, MD, DE )
 - **From:** Sept 2010 **To:** Jan 2021
+- **Methodology:** Modified Waterfall, Agile, SAFe
 - **Location:** Onsite
 
 **Job Title:** QA Analyst, Tester
@@ -70,8 +71,6 @@ Canada
    - Post-production UAT testing of business intelligence and performance monitoring subsystems (internal UAT)
    - **Tools:** Visual Studio 2008/2010 Microsoft Team Foundation Server (TFS), SQL Server 2005/2008, Excel, and Selenium in C#, Coverity.
    - **Methodology:** Agile-scrum
-
-
 
 
 **Job Title:** QA Analyst, Tester
