@@ -5,8 +5,6 @@ Land Line: (905)-517-0835 (messages only)
 grzegorz.v.bobrowski@gmail.com
 Canada
 
-Computer System Analyst able to lead and contribute significantly at every SDLC phase from interface testing to UAT and post-production. Focused on project goals and strategies set by the organization.
-
 ### PROFESSIONAL SUMMARY
 
 • Over 20 years of extensive experience in Analyzing large, fast-paced application delivery engagements using full Software Development Lifecycle (SDLC) processes and implemented Agile methodologies with continuous integration.
@@ -36,7 +34,7 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 - **Role Description: Digital Transformation**
    - Responsible for porting stored procedures from Oracle SQL to AWS Glue PySpark
    - Tools: JIRA, Confluence, MS Teams, Oracle, Toad, Spark, PySpark, Jupyter Notebook, Glue Studio, curl.
-- **Cloud:** AWS
+- **COTS:** Curam
 
 
 
@@ -51,138 +49,10 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 
   
 
-
-**Job Title:** Computer System Analyst, SDET
-- **Company:** State of Maryland, Department of Human Services (DHS), eSystems Inc.
-- **From:** Jul 2019 **To:** Jan 2021
-- **Location:** Linthicum Heights, MD (Onsite)
-- **Role Description: MDThink – On AWS based consortium of systems that is built following SAFe methodology acts within CSA, Child Support Administration Financial team.**
-   - Responsible for testing interfaces (referrals, New Hires, SDU, Credit Bureau.)
-   - Provided TestNG /Java/Maven based Automation for regression and data generation.
-   - Tested rules hosted in Corticon Rules Engine.
-   - Testing functionalities during migration from Amazon Elastic Container System (ECS) to Kubernetes based service (EKS).
-   - Testing responses to Microservices via RESTful API calls using Postman (mainly POST), populating PostgreSQL tables with data require by rules
-   - Tools: Postman, Unix Bash, WinSCP, Git, VersionOne, TestNG/Selenium, JIRA, Splunk, Docker.
-- **Modules:** Child Support Enforcement
-- **Cloud:** AWS
-
-
-
-
 **Job Title:** Computer System Analyst
-- **Company:** State of South Carolina, Department of Human Services, (SCDHHS), eSystems Inc. and IBM
-- **From:** Aug 2018 **To:** May 2019
-- **Location:** Columbia, SC (Onsite)
-**Role Description: Member Management Replacement Project (MMRP) –Traditional Non-MAGI Healthcare Eligibility Determination System for Aged, Blind and Disabled**
-   - Wrote and executed Test Cases for traditional Medicaid Determination Aged, Blind and Disabled (SLMB, QI, QDWI, Pickle ABD-1977, 1619(B), Early Widower, Adult Child, …).
-   - Wrote scripts (Java) to facilitate and streamline bulk uploads of issues in Excel to JIRA.
-   - Automated extracting of bodies of requirements from MS Word and uploading them to JIRA. Automated uploading TC from Excel to JIRA including creating building traceability matrix in three level hierarchies (VBA, regex).
-   - Reviewed and executed UAT scripts before transmittal to UAT team.
-- **Modules:** Medical Assistance, Curam Eligibility Engine, Case Management
-- **COTS:** Cúram ( Curam )
-
-
-
-
-**Job Title:** Computer System Analyst
-- **Company:** State of Arkansas, Department of Human Services, eSystems Inc.
-- **From:** Apr 2015 **To:**  Aug 12, 2018
-- **Location:** Little Rock, AR (Onsite)
-- **Role Description: EEF – Eligibility and Enrollment Framework, Medicaid**
-   - Involved mainly in FFM/CMS interface, Person Match, Legacy Systems migration, Supervisors Dashboard (BI), as well as, exchange of eligibility segments with MMIS.
-   - Wrote EBCDIC to ASCII converters for Mainframe interface testing. DB2 hosted.
-   - Maintained library of FFM XML payloads for traffic/emulation with/of Federal Hub.
-   - Tested communications with CMS for Citizenship, Income, CMS Account Transfer, H59-70 VLP, H3 SSA Composite, H9T IRS, H31 Non-ESI MEC, H1 RIDP Experian, Medicaid info, to validate the data provided by applicants.
-   - Architected and implemented integration of Test Systems with MS Outlook.
-   - Designed and implemented fully automated verifications of dynamic and static texts (printed to the clients) against high-level design documents.
-   - Selenium (Java) and RFT code for automation specialized classes in Java. PDF generation.
-   - PII data handling trained.
-   - Assisted UAT testers with technicalities. Performed selected UAT tests.
-   - Tools used: IBM Data Studio, JIRA 6.0/101 on Atlassian Confluence 5.7.3., SoapUI, JAMA, Eclipse/Java 7/8, Jenkins, Selenium, curl, WSDL, and command line scripting, Jenkins.
-   - Methodology: Agile-scrum, Web Service API testing, XML/XSL, SOAP, JSON
-- **Modules:** Eligibility and features Evidence, Web Services, CER (Cúram Express Rules), CitizenPortal (Citizen Self-Service), Curam Eligibility Engine, Case Management
-- **COTS:** Cúram ( Curam )
-
-
-**Job Title:** Computer System Analyst
-- **Company:** State of New Jersey, Department of Human Services, HP, eSystems Inc.
-- **From:** Jan 2014 **To:**  Nov 2014
-- **Location:** Mount Laurel, NJ (Onsite)
-- **Role Description: CASS - Consolidated Assistance and Support Services – CGIS**
-   - QA Analyst part of the CASS initiative used by 8500 social workers, which managed 60 assistance programs for 1.5 million recipients. The main programs were: TANF, SNAP, Child Care, Medicaid and NJ Family Care with interface to MMIS. NJ CASS is built on IBM’s framework.
-   - Mainly responsible for testing the Disbursements and Overpayments functionalities within Rules Engine based Eligibility System which disbursed around one billion dollars per month.
-   - Overpayment management included recoupment and recovery (tax interception and referral to collection agencies).
-   - Conducted Analysis of Change Requests to design minimal sets of Test Cases.
-   - Updated the Financial High-Level Design and Financial Detailed Design for payment and overpayment functionalities included in Change Requests.
-   - Designed Manual Test Scripts and Test Suites for the benefit Disbursement and Overpayment recovery subsystems.
-   - Qualified scripts for transfer to UAT as starting flows for further versioning
-   - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
-   - **Methodology:** Agile-scrum
-   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CER (Cúram Express Rules), Curam Eligibility Engine, Case Management, Payment Processing, Reporting and Analytics
-- **COTS:** Cúram ( Curam )
-
-
-
-
-**Job Title:** Computer System Analyst
-- **Company:** BSFI, Free City-State of Hamburg’s Department of Child and Family, IBM, Hays
-- **From:** Jan 2013 - Dec 2013
-- **Location:** Hamburg, Germany (Onsite)
-- **Role Description: JUS-IT (type: SACWIS)**
-   - Conducted migration of project artifacts from HP QC to IBM’s RQM.
-   - Used DB2 queries to identify Cases that satisfy Test Data preconditions or other suitable data sets for analysis needed.
-   - Conducted batch execution analyses and error logs scanning for defect supporting details.
-   - Absorbed IBM’s and European product life cycle management standards and practices, IBM’s technical work environment and culture.
-   - Interacted regularly with the client (BASFI) and Business Analysts.
-   - Interacted with IBM developers in India to reproduce defects.
-   - Implemented Data driven Selenium (Java) with German fonts.
-   - Post-production UAT testing in direct cooperation with Client’s BA(s) and SME(s)
-   - **Tools:** HP QC, RQM, and Selenium.
-   - **Methodology:** Agile-scrum
-   - **Modules:** Child Welfare, Financials and features Evidence, Service Plans, Web Services, CER (Cúram Express Rules),Curam Eligibility Engine, Case Management
-- **COTS:** Cúram ( Curam )
-
-
-
-
-**Job Title:** Computer System Analyst
-- **Company:** State of New Jersey, Department of Human Services, HP, eSystems Inc.
-- **From:** Sep 2011 **To:**  Dec 2012
-- **Location:** Mount Laurel, NJ (Onsite)
-- **Role Description: CASS - Consolidated Assistance and Support Services – CGIS**
-   - QA Analyst part of the CASS initiative used by 8500 social workers, which managed 60 assistance programs for 1.5 million recipients. The main programs were: TANF, SNAP, Child Care, Medicaid and NJ Family Care with interface to MMIS. NJ CASS is built on IBM’s framework.
-   - Mainly responsible for testing the Disbursements and Overpayments functionalities within Rules Engine based Eligibility System which disbursed around one billion dollars per month.
-   - Overpayment management included recoupment and recovery (tax interception and referral to collection agencies).
-   - Conducted Analysis of Change Requests to design minimal sets of Test Cases.
-   - Updated the Financial High-Level Design and Financial Detailed Design for payment and overpayment functionalities included in Change Requests.
-   - Designed Manual Test Scripts and Test Suites for the benefit Disbursement and Overpayment recovery subsystems.
-   - Qualified scripts for transfer to UAT as starting flows for further versioning
-   - **Tools:** HP ALM, Oracle, SQL, SAP Business Objects, ClearQuest, and Selenium (Java) as a test data-generating tool.
-   - **Methodology:** Agile-scrum
-   - **Modules:** Global Income Support Management and features Evidence, Service Plans, Web Services, CER (Cúram Express Rules), Curam Eligibility Engine, Case Management, Payment Processing, Reporting and Analytics
-- **COTS:** Cúram ( Curam )
-
-
-
-
-**Job Title:** Computer System Analyst
-- **Company:** Government of Saskatchewan (MSS), SAIC, eSystems Inc.
-- **From:** Sep 2010 **To:**  Aug 2011
-- **Location:** Regina, SK (Onsite)
-- **Role Description: Linkin Child Protection and Benefit Eligibility System**
-   - Performed Functional Testing of the large confidential records keeping system for Child Protection Software System (Legal, Investigation and Placement information).
-   - Identified defects in the system and prioritized them according to severity and priority.
-   - Coordinated with developers to traverse defect life cycles in minimal time.
-   - Worked with 1600-tables Schema (Oracle 10 in dev. environment and Oracle 11 in production environment).
-   - Contributed to Lessons Learned session.
-   - Built Regression Framework based on QTP.
-   - Directly performed UAT testing in cooperation with SME(s) and government’s BA(s).
-   - **Tools:** QTP, TeamStar, and SAP Payments Systems
-   - **Methodology:** Agile-scrum
-   - **Modules:** Child Welfare, Child Protection, Provider Management and features IEG (Intelligent Evidence Gathering), Evidence, Service Plans, Web Services, CER (Cúram Express Rules),  Case Management
-- **COTS:** Cúram ( Curam )
-
-
+- **Company:** eSystems Inc. ( contracts in SK,BJ, AR, MD, DE )
+- **From:** Sept 2010 **To:** Jan 2021
+- **Location:** Onsite
 
 **Job Title:** QA Analyst, Tester
 - **Company:** TSAVO/Moxy Media, PROCOM
