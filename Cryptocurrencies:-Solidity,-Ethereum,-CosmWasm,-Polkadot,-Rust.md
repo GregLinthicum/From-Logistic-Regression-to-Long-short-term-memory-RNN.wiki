@@ -119,6 +119,11 @@ Web3 (Read-Write-Own):
 
 In summary, Web3 envisions an internet where individuals have greater control, ownership, and sovereignty over their online experiences. It’s a step toward a more inclusive and user-centric digital world.
 
+# NFT (Non-Fungible Token) is a unique digital identifier recorded on a blockchain, certifying ownership and authenticity. Unlike cryptocurrencies, NFTs are not interchangeable; each one is distinct and cannot be copied, substituted, or subdivided.
+
+NFT trading surged from $82 million in 2020 to $17 billion in 2021, but the market has faced criticism for energy consumption and speculative behavior[1](https://en.wikipedia.org/wiki/Non-fungible_token)[1](https://en.wikipedia.org/wiki/Non-fungible_token).
+In summary, NFTs revolutionize digital ownership by providing a way to uniquely represent and trade digital assets on the blockchain.
+
 
 # Online classes:
 
