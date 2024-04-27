@@ -26,6 +26,10 @@
 ## Developer Advocates
 ### Recent
 * [No One Realises The Bitcoin Halving Just Changed The Game” - Michael Saylor Prediction](https://www.youtube.com/watch?v=X4ymDEXMySQ&pp=ygUbIExleCBGcmlkbWFuIENyeXB0b2N1cnJlbmN5)
+* [Alex Gladstein Shows Lex Fridman How #Bitcoin is a Trojan Horse for Freedom #shorts
+35](https://www.youtube.com/shorts/2rWhquCnryA)
+* [MiCA: New rules for crypto-assets in Europe](https://www.youtube.com/watch?v=svBbL6U0wJo&pp=ygUVQ3J5cHRvY3VycmVuY3kgRXVyb3Bl)
+* [NEAR Protocol, AI & Crypto! Interview With Illia Polosukhin](https://www.youtube.com/watch?v=nZQPA1IQhX0&pp=ygUVQ3J5cHRvY3VycmVuY3kgRXVyb3Bl)
 
 ### Earlier
 * [Andreas M. Antonopoulos](https://aantonop.com/)
