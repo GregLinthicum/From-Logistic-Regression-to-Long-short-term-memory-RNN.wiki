@@ -26,6 +26,9 @@
 ## Developer Advocates
 * [Founderjar](https://www.founderjar.com/inspiration/web3-websites/)
 * [Web3 projects](https://medium.com/predict/innovative-web3-projects-redefining-future-2cd092e873e6)
+* [Web3 Leaders](https://www.theceo.in/leaders/top-10-web3-most-influential-leaders)
+* [STORJ](https://docs.storj.io/#what-is-storj)
+* [Cashaa Business Wallet](https://cashaa.com/business-account/)
 
 
 ## Delay
