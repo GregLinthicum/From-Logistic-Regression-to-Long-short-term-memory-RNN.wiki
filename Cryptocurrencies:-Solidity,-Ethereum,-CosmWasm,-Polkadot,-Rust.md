@@ -34,6 +34,7 @@
 * [Web3 Leaders](https://www.theceo.in/leaders/top-10-web3-most-influential-leaders)
 * [STORJ](https://docs.storj.io/#what-is-storj)
 * [Cashaa Business Wallet](https://cashaa.com/business-account/)
+* [Ray Dalio: Money, Power, and the Collapse of Empires | Lex Fridman Podcast #251](https://www.youtube.com/hashtag/251)
 
 
 ## Delay
