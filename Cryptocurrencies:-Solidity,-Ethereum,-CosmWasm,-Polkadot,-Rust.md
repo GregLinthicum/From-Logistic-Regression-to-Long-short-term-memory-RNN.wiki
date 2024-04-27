@@ -108,12 +108,12 @@ pragma solidity ^0.4.17;
 
 # Web3
 Web3 (Read-Write-Own):
-Coined by Ethereum co-founder Gavin Wood, Web3 aims to address the trust issue inherent in the Web.
-Instead of relying on a few private companies, Web3 leverages blockchains, cryptocurrencies, and NFTs to give power back to users.
-Core principles of Web3:
-Decentralization: No central authority; users collectively govern the network.
-Ownership: Users own their data and assets.
-Transparency: Open protocols and value-driven innovation.
+* Coined by Ethereum co-founder Gavin Wood, Web3 aims to address the trust issue inherent in the Web.
+* Instead of relying on a few private companies, Web3 leverages blockchains, cryptocurrencies, and NFTs to give power back to users.
+*Core principles of Web3:
+* * Decentralization: No central authority; users collectively govern the network.
+* * Ownership: Users own their data and assets.
+* * Transparency: Open protocols and value-driven innovation.
 Equity: A more equitable and resilient web for all[1](https://ethereum.org/en/web3)[1](https://ethereum.org/en/web3).
 In summary, Web3 envisions an internet where individuals have greater control, ownership, and sovereignty over their online experiences. It’s a step toward a more inclusive and user-centric digital world.
 
