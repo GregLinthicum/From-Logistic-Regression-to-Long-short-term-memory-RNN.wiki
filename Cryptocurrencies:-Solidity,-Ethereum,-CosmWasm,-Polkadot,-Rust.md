@@ -24,6 +24,11 @@
 * Directed Acyclic Graph (DAG): Alternative structure to blockchain used for faster transaction processing (e.g., IOTA). 
 
 ## Developer Advocates
+* [Andreas M. Antonopoulos](https://aantonop.com/)
+* [Vitalik Buterin: Ethereum](https://www.youtube.com/watch?v=b1m_PTVxD-s)
+* [Vitalik Buterin: Ethereum 2.0 | Lex Fridman Podcast #188](https://www.youtube.com/watch?v=XW0QZmtbjvs)
+* [Bitcoin & The Stealth Banking Collapse | Balaji Srinivasan](https://www.youtube.com/watch?v=G9ULrFN_lCI)
+* [Olaf Carlson-Wee (Polychain Capital)](https://www.youtube.com/watch?v=Rmw7FHML-qc)
 * [Founderjar](https://www.founderjar.com/inspiration/web3-websites/)
 * [Web3 projects](https://medium.com/predict/innovative-web3-projects-redefining-future-2cd092e873e6)
 * [Web3 Leaders](https://www.theceo.in/leaders/top-10-web3-most-influential-leaders)
