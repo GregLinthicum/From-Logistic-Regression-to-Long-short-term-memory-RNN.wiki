@@ -35,6 +35,7 @@
 * [STORJ](https://docs.storj.io/#what-is-storj)
 * [Cashaa Business Wallet](https://cashaa.com/business-account/)
 * [Ray Dalio: Money, Power, and the Collapse of Empires | Lex Fridman Podcast #251](https://www.youtube.com/hashtag/251)
+* [Saifedean Ammous: Bitcoin, Anarchy, and Austrian Economics | Lex Fridman Podcast #284](https://www.youtube.com/watch?v=gp4U5aH_T6A&pp=ygUbIExleCBGcmlkbWFuIENyeXB0b2N1cnJlbmN5)
 
 
 ## Delay
