@@ -23,6 +23,11 @@
 * Proof-of-Authority (PoA): Consensus mechanism where only pre-chosen validators can validate transactions (e.g., Ripple).
 * Directed Acyclic Graph (DAG): Alternative structure to blockchain used for faster transaction processing (e.g., IOTA). 
 
+## Developer Advocates
+* [Founderjar](https://www.founderjar.com/inspiration/web3-websites/)
+* [Web3 projects](https://medium.com/predict/innovative-web3-projects-redefining-future-2cd092e873e6)
+
+
 ## Delay
 
 On average, the time it takes for a transaction to be confirmed and included in a mined block on the blockchain varies depending on the specific cryptocurrency network. Here are some approximate average confirmation times for different blockchains as of now:
