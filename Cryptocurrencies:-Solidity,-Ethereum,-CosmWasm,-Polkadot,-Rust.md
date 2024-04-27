@@ -106,7 +106,7 @@ pragma solidity ^0.4.17;
 ```
 
 
-# Web3
+### Web3
 Web3 (Read-Write-Own):
 * Coined by Ethereum co-founder Gavin Wood, Web3 aims to address the trust issue inherent in the Web.
 * Instead of relying on a few private companies, Web3 leverages blockchains, cryptocurrencies, and NFTs to give power back to users.
@@ -119,13 +119,14 @@ Web3 (Read-Write-Own):
 
 In summary, Web3 envisions an internet where individuals have greater control, ownership, and sovereignty over their online experiences. It’s a step toward a more inclusive and user-centric digital world.
 
-# NFT (Non-Fungible Token) is a unique digital identifier recorded on a blockchain, certifying ownership and authenticity. Unlike cryptocurrencies, NFTs are not interchangeable; each one is distinct and cannot be copied, substituted, or subdivided.
+### NFT (Non-Fungible Token) 
+NFT is a unique digital identifier recorded on a blockchain, certifying ownership and authenticity. Unlike cryptocurrencies, NFTs are not interchangeable; each one is distinct and cannot be copied, substituted, or subdivided.
 
 NFT trading surged from $82 million in 2020 to $17 billion in 2021, but the market has faced criticism for energy consumption and speculative behavior[1](https://en.wikipedia.org/wiki/Non-fungible_token)[1](https://en.wikipedia.org/wiki/Non-fungible_token).
 In summary, NFTs revolutionize digital ownership by providing a way to uniquely represent and trade digital assets on the blockchain.
 
 
-# Online classes:
+## Online classes:
 
 [Udemy](https://www.udemy.com/course/ethereum-and-solidity-the-complete-developers-guide/)
 
