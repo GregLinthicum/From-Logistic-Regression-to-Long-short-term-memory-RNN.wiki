@@ -30,6 +30,8 @@
 35](https://www.youtube.com/shorts/2rWhquCnryA)
 * [MiCA: New rules for crypto-assets in Europe](https://www.youtube.com/watch?v=svBbL6U0wJo&pp=ygUVQ3J5cHRvY3VycmVuY3kgRXVyb3Bl)
 * [NEAR Protocol, AI & Crypto! Interview With Illia Polosukhin](https://www.youtube.com/watch?v=nZQPA1IQhX0&pp=ygUVQ3J5cHRvY3VycmVuY3kgRXVyb3Bl)
+* [Crypto is no longer the ‘Wild West’: Bitcoin expert](https://www.youtube.com/watch?v=XoBEVPWPzQw&pp=ygUSRnJpZG1hbiBCbG9ja2NoYWlu)
+
 
 ### Earlier
 * [Andreas M. Antonopoulos](https://aantonop.com/)
@@ -47,6 +49,7 @@
 * [Robert Breedlove: Philosophy of Bitcoin from First Principles | Lex Fridman Podcast #176](https://www.youtube.com/watch?v=HrehEWYj16s&pp=ygUbIExleCBGcmlkbWFuIENyeXB0b2N1cnJlbmN5)
 * [Criticism on BITCOIN ENERGY Consumption | Lex Fridman and Saifedean Ammous](https://www.youtube.com/watch?v=KvAL9W5Uj64&pp=ygUbIExleCBGcmlkbWFuIENyeXB0b2N1cnJlbmN5)
 * [Bitcoin Miners Monopoly | Lex Fridman and Saifedean Ammous](https://www.youtube.com/watch?v=KdbOTfmRYCw&pp=ygUbIExleCBGcmlkbWFuIENyeXB0b2N1cnJlbmN5)
+* [Blockchain Explained | Alex Gladstein and Lex Fridman](https://www.youtube.com/watch?v=_EptHsfbsy4&pp=ygUMRnJpZG1hbiBXZWIz)
 
 ## Delay
 
