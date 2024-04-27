@@ -34,6 +34,8 @@
 * [MiCA: New rules for crypto-assets in Europe](https://www.youtube.com/watch?v=svBbL6U0wJo&pp=ygUVQ3J5cHRvY3VycmVuY3kgRXVyb3Bl)
 * [NEAR Protocol, AI & Crypto! Interview With Illia Polosukhin](https://www.youtube.com/watch?v=nZQPA1IQhX0&pp=ygUVQ3J5cHRvY3VycmVuY3kgRXVyb3Bl)
 * [Crypto is no longer the ‘Wild West’: Bitcoin expert](https://www.youtube.com/watch?v=XoBEVPWPzQw&pp=ygUSRnJpZG1hbiBCbG9ja2NoYWlu)
+* [Concerns About the Future of the Free World and US Debt](https://youtu.be/u-TNkO-mzCU)
+* [Raoul Pal on the BIG Crypto Picture](https://www.youtube.com/watch?v=Yo_Hbz1d6aw)
 
 
 ### Earlier
