@@ -25,6 +25,9 @@
 
 ## Developer Advocates
 ### Recent
+* [Redefining Capitalism in Web3: Yat Siu, Executive Chairman, Animoca Brands](https://www.youtube.com/watch?v=1qkNcWZr0OI&pp=ygULV2ViMyBFdXJvcGU%3D)
+* [Andreas Fleischhacker CEO of ACM Finance at World Blockchain Summit 2024](https://www.youtube.com/watch?v=Ov5_XsHDs2o&pp=ygULV2ViMyBFdXJvcGU%3D)
+* [Blockchain Business School, le futur de l'entrepreneuriat Web3 ? Entretien avec Bilal El Alamy](https://www.youtube.com/watch?v=TnOyk44FN4Q&pp=ygULV2ViMyBFdXJvcGU%3D)
 * [No One Realises The Bitcoin Halving Just Changed The Game” - Michael Saylor Prediction](https://www.youtube.com/watch?v=X4ymDEXMySQ&pp=ygUbIExleCBGcmlkbWFuIENyeXB0b2N1cnJlbmN5)
 * [Alex Gladstein Shows Lex Fridman How #Bitcoin is a Trojan Horse for Freedom #shorts
 35](https://www.youtube.com/shorts/2rWhquCnryA)
