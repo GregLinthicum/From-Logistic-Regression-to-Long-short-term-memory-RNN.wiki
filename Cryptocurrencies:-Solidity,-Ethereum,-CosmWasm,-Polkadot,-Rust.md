@@ -55,7 +55,7 @@
 * [NEAR Protocol, AI & Crypto! Interview With Illia Polosukhin](https://www.youtube.com/watch?v=nZQPA1IQhX0&pp=ygUVQ3J5cHRvY3VycmVuY3kgRXVyb3Bl)
 * [Crypto is no longer the ‘Wild West’: Bitcoin expert](https://www.youtube.com/watch?v=XoBEVPWPzQw&pp=ygUSRnJpZG1hbiBCbG9ja2NoYWlu)
 * [Raoul Pal on the BIG Crypto Picture](https://www.youtube.com/watch?v=Yo_Hbz1d6aw)
-* [Gary Cardone](https://twitter.com/garycardone?lang=en)
+* [Gary Cardone](https://twitter.com/garycardone?lang=en). [Gary Cardone](https://www.youtube.com/watch?v=Z5tfVFzdflg)
 
 
 ### Earlier
