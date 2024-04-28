@@ -50,7 +50,7 @@
 ### Earlier
 * [Andreas M. Antonopoulos](https://aantonop.com/)
 * [Vitalik Buterin: Ethereum](https://www.youtube.com/watch?v=b1m_PTVxD-s)
-* [Vitalik Buterin: Ethereum 2.0 | Lex Fridman Podcast #188](https://www.youtube.com/watch?v=XW0QZmtbjvs)
+* [Vitalik Buterin: Ethereum 2.0 | Lex Fridman Podcast #188](https://www.youtube.com/watch?v=XW0QZmtbjvs) ***
 * [Bitcoin & The Stealth Banking Collapse | Balaji Srinivasan](https://www.youtube.com/watch?v=G9ULrFN_lCI)
 * [Olaf Carlson-Wee (Polychain Capital)](https://www.youtube.com/watch?v=Rmw7FHML-qc)
 * [Founderjar](https://www.founderjar.com/inspiration/web3-websites/)
