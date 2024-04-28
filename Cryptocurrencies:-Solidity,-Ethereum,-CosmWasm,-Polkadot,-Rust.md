@@ -28,7 +28,7 @@
 * Guy Kawasaki - Chief Evangelist at design platform Canva
 * Jesse Hall - Senior Developer Advocate at the document database company MongoDB
 * Twilio's developer evangelists:: hackathons, workshops, and community events
-* [Coindesk](https://www.coindesk.com/) ( [Bradley Keoun](https://www.coindesk.com/author/bradley-keoun/) , [Lyllah Ledesma](https://www.coindesk.com/author/lyllah-ledesma/), [Sam Reynolds](https://www.coindesk.com/author/sam-reynolds/), [Shaurya Malwa](https://www.coindesk.com/author/shaurya-malwa/),  )
+* [Coindesk](https://www.coindesk.com/) ( Colin Harper, [Bradley Keoun](https://www.coindesk.com/author/bradley-keoun/) , [Lyllah Ledesma](https://www.coindesk.com/author/lyllah-ledesma/), [Sam Reynolds](https://www.coindesk.com/author/sam-reynolds/), [Shaurya Malwa](https://www.coindesk.com/author/shaurya-malwa/) )
 * [a16z](https://a16zcrypto.com/) ([Tobi Lütke, Ben Horowitz, Brian Armstrong, Chris Dixon, [Brian Quintenz](https://a16zcrypto.com/posts/article/what-regulators-can-learn-from-the-aftermath-of-the-titanic/), [Michael Zhu](https://a16zcrypto.com/team/michael-zhu), [Sam Ragsdale](https://a16zcrypto.com/team/sam-ragsdale), [Noah Citron](https://a16zcrypto.com/team/noah-citron), [Valeria Nikolaenko](https://a16zcrypto.com/team/valeria-nikolaenko))
 * [Bankless](https://www.bankless.com/) (William M. Peaster, Arjun Chand)
 
