@@ -70,6 +70,8 @@ Zero-knowledge proof (ZKP) is a cryptographic technology that allows the truth o
 
 A zkEVM (Zero-Knowledge Ethereum Virtual Machine) is a virtual machine that combines the power of zero-knowledge proofs (ZKPs) with the familiar Ethereum execution environment. 
 
+Zcash is a privacy-focused cryptocurrency that uses zk-SNARKs (zero-knowledge Succinct Non-interactive Argument of Knowledge) to provide strong privacy guarantees
+
 
 
 ## Delay
