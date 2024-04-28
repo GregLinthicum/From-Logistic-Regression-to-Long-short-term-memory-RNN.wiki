@@ -36,7 +36,7 @@
 ## Crypto Advocates
 
 ### Mythological characters
-* Satoshi Nakamoto
+* [Satoshi Nakamoto](https://www.goodreads.com/author/quotes/7020017.Satoshi_Nakamoto) I am sceptical if they are genuine ...
 
 ###  Individuals 
 * [Vitalik Buterin's website](https://vitalik.eth.limo/)
