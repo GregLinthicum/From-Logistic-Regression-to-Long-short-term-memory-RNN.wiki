@@ -68,6 +68,9 @@
 ## Proof(ing)
 Zero-knowledge proof (ZKP) is a cryptographic technology that allows the truth of a piece of information to be verified without revealing the information itself. It has become increasingly important in the world of blockchain, cryptocurrency, and decentralized finance (DeFi) for enhancing privacy and security
 
+A zkEVM (Zero-Knowledge Ethereum Virtual Machine) is a virtual machine that combines the power of zero-knowledge proofs (ZKPs) with the familiar Ethereum execution environment. 
+
+
 
 ## Delay
 
