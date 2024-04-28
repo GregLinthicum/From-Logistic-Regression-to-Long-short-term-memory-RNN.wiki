@@ -40,9 +40,10 @@
 
 ###  Individuals 
 * [Vitalik Buterin's website](https://vitalik.eth.limo/)
-* Wladimir J. van der Laan [maintainer] (https://www.youtube.com/watch?v=PjOHatoX6Fk&pp=ygUYV2xhZGltaXIgSi4gdmFuIGRlciBMYWFu)
+* Wladimir J. van der Laan [maintainer](https://www.youtube.com/watch?v=PjOHatoX6Fk&pp=ygUYV2xhZGltaXIgSi4gdmFuIGRlciBMYWFu)
 * Pieter Wuille [scalability](https://www.youtube.com/watch?v=NOYNZB5BCHM&pp=ygUNUGlldGVyIFd1aWxsZQ%3D%3D), [building Bitcoin](https://www.youtube.com/watch?v=t7f4Uvs21DM&pp=ygUNUGlldGVyIFd1aWxsZQ%3D%3D) [SegWit Addresses](https://www.youtube.com/watch?v=t7f4Uvs21DM&pp=ygUNUGlldGVyIFd1aWxsZQ%3D%3D)
-* Gloria Zhao 
+* Gloria Zhao of Brink [maintainer (Bitcoin)](https://www.youtube.com/watch?v=mdnkZunIphA)
+* Tulsi Gabbard Keynote at [Bitcoin2023](https://youtu.be/cFTig1a5mnA?t=14) 
 
 ### Recent
 * [Redefining Capitalism in Web3: Yat Siu, Executive Chairman, Animoca Brands](https://www.youtube.com/watch?v=1qkNcWZr0OI&pp=ygULV2ViMyBFdXJvcGU%3D)
