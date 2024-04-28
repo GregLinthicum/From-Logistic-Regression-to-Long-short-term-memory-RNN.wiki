@@ -35,6 +35,9 @@
 
 ## Crypto Advocates
 
+### Mythological characters
+* Satoshi Nakamoto
+
 ###  Individuals 
 * [Vitalik Buterin's website](https://vitalik.eth.limo/)
 * Wladimir J. van der Laan [maintainer] (https://www.youtube.com/watch?v=PjOHatoX6Fk&pp=ygUYV2xhZGltaXIgSi4gdmFuIGRlciBMYWFu)
