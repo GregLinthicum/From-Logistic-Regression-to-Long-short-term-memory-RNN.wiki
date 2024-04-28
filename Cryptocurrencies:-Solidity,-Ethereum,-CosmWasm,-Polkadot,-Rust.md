@@ -57,6 +57,7 @@
 * [Crypto is no longer the ‘Wild West’: Bitcoin expert](https://www.youtube.com/watch?v=XoBEVPWPzQw&pp=ygUSRnJpZG1hbiBCbG9ja2NoYWlu)
 * [Raoul Pal on the BIG Crypto Picture](https://www.youtube.com/watch?v=Yo_Hbz1d6aw)
 * [Gary Cardone](https://twitter.com/garycardone?lang=en). [Gary Cardone](https://www.youtube.com/watch?v=Z5tfVFzdflg)
+* [Coinbase CEO Brian Armstrong](https://www.youtube.com/watch?v=KgUlxorY0Vc)
 
 
 ### Earlier
