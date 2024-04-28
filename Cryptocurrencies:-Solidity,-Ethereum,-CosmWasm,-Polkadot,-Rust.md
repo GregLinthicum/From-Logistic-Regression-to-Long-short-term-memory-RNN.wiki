@@ -23,7 +23,17 @@
 * Proof-of-Authority (PoA): Consensus mechanism where only pre-chosen validators can validate transactions (e.g., Ripple).
 * Directed Acyclic Graph (DAG): Alternative structure to blockchain used for faster transaction processing (e.g., IOTA). 
 
-## Developer Advocates
+
+##  Developer Evangelists, Developer Relations (DevRel) Managers, or Developer Advocates
+* Guy Kawasaki - Chief Evangelist at design platform Canva
+* Jesse Hall - Senior Developer Advocate at the document database company MongoDB
+* Twilio's developer evangelists:: hackathons, workshops, and community events
+* [Coindesk](https://www.coindesk.com/) 
+* [a16z](https://a16zcrypto.com/)
+* [Bankless](https://www.bankless.com/)
+
+
+## Crypto Advocates
 ### Recent
 * [Redefining Capitalism in Web3: Yat Siu, Executive Chairman, Animoca Brands](https://www.youtube.com/watch?v=1qkNcWZr0OI&pp=ygULV2ViMyBFdXJvcGU%3D)
 * [Andreas Fleischhacker CEO of ACM Finance at World Blockchain Summit 2024](https://www.youtube.com/watch?v=Ov5_XsHDs2o&pp=ygULV2ViMyBFdXJvcGU%3D)
