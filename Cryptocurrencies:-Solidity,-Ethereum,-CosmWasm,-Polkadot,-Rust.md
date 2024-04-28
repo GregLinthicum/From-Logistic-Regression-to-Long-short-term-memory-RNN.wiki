@@ -44,7 +44,7 @@
 * Pieter Wuille [scalability](https://www.youtube.com/watch?v=NOYNZB5BCHM&pp=ygUNUGlldGVyIFd1aWxsZQ%3D%3D), [building Bitcoin](https://www.youtube.com/watch?v=t7f4Uvs21DM&pp=ygUNUGlldGVyIFd1aWxsZQ%3D%3D) [SegWit Addresses](https://www.youtube.com/watch?v=t7f4Uvs21DM&pp=ygUNUGlldGVyIFd1aWxsZQ%3D%3D)
 * Gloria Zhao of Brink [Bitcoin 2023](Bitcoin)](https://www.youtube.com/watch?v=mdnkZunIphA)
 * Tulsi Gabbard Keynote at [Bitcoin 2023](https://youtu.be/cFTig1a5mnA?t=14) and Niftynei of Base58, and Jess Jonas of Bitcoin Legal Defense Fund ***
-
+* --- see --- Bitcoin 2024 in Nashville from July 25th to 27th
 ### Recent
 * [Redefining Capitalism in Web3: Yat Siu, Executive Chairman, Animoca Brands](https://www.youtube.com/watch?v=1qkNcWZr0OI&pp=ygULV2ViMyBFdXJvcGU%3D)
 * [Andreas Fleischhacker CEO of ACM Finance at World Blockchain Summit 2024](https://www.youtube.com/watch?v=Ov5_XsHDs2o&pp=ygULV2ViMyBFdXJvcGU%3D)
