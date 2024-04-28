@@ -65,6 +65,10 @@
 * [Bitcoin Miners Monopoly | Lex Fridman and Saifedean Ammous](https://www.youtube.com/watch?v=KdbOTfmRYCw&pp=ygUbIExleCBGcmlkbWFuIENyeXB0b2N1cnJlbmN5)
 * [Blockchain Explained | Alex Gladstein and Lex Fridman](https://www.youtube.com/watch?v=_EptHsfbsy4&pp=ygUMRnJpZG1hbiBXZWIz)
 
+## Proof(ing)
+Zero-knowledge proof (ZKP) is a cryptographic technology that allows the truth of a piece of information to be verified without revealing the information itself. It has become increasingly important in the world of blockchain, cryptocurrency, and decentralized finance (DeFi) for enhancing privacy and security
+
+
 ## Delay
 
 On average, the time it takes for a transaction to be confirmed and included in a mined block on the blockchain varies depending on the specific cryptocurrency network. Here are some approximate average confirmation times for different blockchains as of now:
