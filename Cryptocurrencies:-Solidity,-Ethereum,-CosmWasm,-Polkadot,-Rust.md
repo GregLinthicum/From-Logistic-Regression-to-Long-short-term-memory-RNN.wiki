@@ -65,6 +65,7 @@
 
 
 ### Earlier
+* [Crypto Platforms & Securities Laws | Office Hours with Gary Gensler](https://www.youtube.com/watch?v=fHQuooCiDUE)
 * [Andreas M. Antonopoulos](https://aantonop.com/)
 * [Vitalik Buterin: Ethereum](https://www.youtube.com/watch?v=b1m_PTVxD-s)
 * [Vitalik Buterin: Ethereum 2.0 | Lex Fridman Podcast #188](https://www.youtube.com/watch?v=XW0QZmtbjvs) ***
