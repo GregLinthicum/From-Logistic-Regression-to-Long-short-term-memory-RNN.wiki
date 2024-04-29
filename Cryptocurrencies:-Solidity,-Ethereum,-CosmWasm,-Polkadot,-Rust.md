@@ -84,6 +84,10 @@
 * [Criticism on BITCOIN ENERGY Consumption | Lex Fridman and Saifedean Ammous](https://www.youtube.com/watch?v=KvAL9W5Uj64&pp=ygUbIExleCBGcmlkbWFuIENyeXB0b2N1cnJlbmN5)
 * [Bitcoin Miners Monopoly | Lex Fridman and Saifedean Ammous](https://www.youtube.com/watch?v=KdbOTfmRYCw&pp=ygUbIExleCBGcmlkbWFuIENyeXB0b2N1cnJlbmN5)
 * [Blockchain Explained | Alex Gladstein and Lex Fridman](https://www.youtube.com/watch?v=_EptHsfbsy4&pp=ygUMRnJpZG1hbiBXZWIz)
+* [Coinbase Speaker](https://www.youtube.com/playlist?list=PL0zEUTVaoPOym4g63bEU3kHd5VSVGuNTi)
+
+
+
 
 ## Proof(ing)
 Zero-knowledge proof (ZKP) is a cryptographic technology that allows the truth of a piece of information to be verified without revealing the information itself. It has become increasingly important in the world of blockchain, cryptocurrency, and decentralized finance (DeFi) for enhancing privacy and security
