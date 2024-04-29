@@ -22,7 +22,7 @@
 * Proof of Stake (PoS): Consensus mechanism where validators are chosen based on their stake in the cryptocurrency (e.g., Cardano, Ethereum (currently)).
 * Proof-of-Authority (PoA): Consensus mechanism where only pre-chosen validators can validate transactions (e.g., Ripple).
 * Directed Acyclic Graph (DAG): Alternative structure to blockchain used for faster transaction processing (e.g., IOTA). 
-* The Lightning Network is a “layer 2” payment protocol built on the Bitcoin blockchain and those of other cryptocurrencies. It aims to address the scalability challenge faced by Bitcoin and enhance its transaction speed and cost-effectiveness.(proposed: February 2015 by [Joseph Poon](https://www.youtube.com/watch?v=q3oDYYUkzlQ) and Thaddeus Dryja; introduced in 2017)
+* The Lightning Network is a “layer 2” payment protocol built on the Bitcoin blockchain and those of other cryptocurrencies. It aims to address the scalability challenge faced by Bitcoin and enhance its transaction speed and cost-effectiveness.(proposed: February 2015 by [Joseph Poon](https://www.youtube.com/watch?v=q3oDYYUkzlQ) and [Thaddeus Dryja](https://www.youtube.com/watch?v=lMWQrImbQiM); introduced in 2017)
 
 
 ##  Developer Evangelists, Developer Relations (DevRel) Managers, or Developer Advocates
