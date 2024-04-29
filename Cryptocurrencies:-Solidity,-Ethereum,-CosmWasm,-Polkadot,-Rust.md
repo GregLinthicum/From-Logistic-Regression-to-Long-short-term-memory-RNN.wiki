@@ -65,7 +65,7 @@
 * [Raoul Pal on the BIG Crypto Picture](https://www.youtube.com/watch?v=Yo_Hbz1d6aw)
 * [Gary Cardone](https://twitter.com/garycardone?lang=en). [Gary Cardone](https://www.youtube.com/watch?v=Z5tfVFzdflg)
 * [Coinbase CEO Brian Armstrong](https://www.youtube.com/watch?v=KgUlxorY0Vc)
-
+* [Cryptocurrency Trends of 2024](https://techbullion.com/demystifying-the-top-cryptocurrency-trends-of-2024-a-comprehensive-guide/)
 
 ### Earlier
 * [Crypto Platforms & Securities Laws | Office Hours with Gary Gensler](https://www.youtube.com/watch?v=fHQuooCiDUE)
