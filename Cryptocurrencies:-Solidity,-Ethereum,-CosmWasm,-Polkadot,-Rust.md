@@ -66,6 +66,7 @@
 * [Gary Cardone](https://twitter.com/garycardone?lang=en). [Gary Cardone](https://www.youtube.com/watch?v=Z5tfVFzdflg)
 * [Coinbase CEO Brian Armstrong](https://www.youtube.com/watch?v=KgUlxorY0Vc)
 * [Cryptocurrency Trends of 2024](https://techbullion.com/demystifying-the-top-cryptocurrency-trends-of-2024-a-comprehensive-guide/)
+* [Bitcoin Halving 2024 – This Time It’s Different](https://www.cmegroup.com/articles/2024/bitcoin-halving-2024-this-time-its-different.html)
 
 ### Earlier
 * [Crypto Platforms & Securities Laws | Office Hours with Gary Gensler](https://www.youtube.com/watch?v=fHQuooCiDUE)
