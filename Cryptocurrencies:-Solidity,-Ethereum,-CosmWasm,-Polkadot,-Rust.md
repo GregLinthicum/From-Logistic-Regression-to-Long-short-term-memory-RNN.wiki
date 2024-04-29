@@ -36,7 +36,8 @@
 ## Crypto Advocates
 
 ### Mythological characters
-* [Satoshi Nakamoto](https://www.goodreads.com/author/quotes/7020017.Satoshi_Nakamoto) I am sceptical if they are genuine ...
+* [Satoshi Nakamoto](https://www.goodreads.com/author/quotes/7020017.Satoshi_Nakamoto) I am skeptical if they are genuine ...
+* [Satoshi Nakamoto - white paper - October 31, 2008](https://bitcoin.org/bitcoin.pdf)
 
 ###  Individuals 
 * [Vitalik Buterin's website](https://vitalik.eth.limo/)
@@ -45,6 +46,9 @@
 * Gloria Zhao of Brink [Bitcoin 2023](Bitcoin)](https://www.youtube.com/watch?v=mdnkZunIphA)
 * Tulsi Gabbard Keynote at [Bitcoin 2023](https://youtu.be/cFTig1a5mnA?t=14) and Niftynei of Base58, and Jess Jonas of Bitcoin Legal Defense Fund ***
 * --- see --- Bitcoin 2024 in Nashville from July 25th to 27th
+
+
+
 ### Recent
 * [Redefining Capitalism in Web3: Yat Siu, Executive Chairman, Animoca Brands](https://www.youtube.com/watch?v=1qkNcWZr0OI&pp=ygULV2ViMyBFdXJvcGU%3D)
 * [Andreas Fleischhacker CEO of ACM Finance at World Blockchain Summit 2024](https://www.youtube.com/watch?v=Ov5_XsHDs2o&pp=ygULV2ViMyBFdXJvcGU%3D)
