@@ -36,7 +36,7 @@
 ## Crypto Advocates
 
 ### Mythological characters
-* [Satoshi Nakamoto](https://www.goodreads.com/author/quotes/7020017.Satoshi_Nakamoto) I am skeptical if they are genuine ...
+* [Satoshi Nakamoto most frequently quoted](https://www.goodreads.com/author/quotes/7020017.Satoshi_Nakamoto) 
 * [Satoshi Nakamoto - white paper - October 31, 2008](https://bitcoin.org/bitcoin.pdf)
 
 ###  Individuals 
