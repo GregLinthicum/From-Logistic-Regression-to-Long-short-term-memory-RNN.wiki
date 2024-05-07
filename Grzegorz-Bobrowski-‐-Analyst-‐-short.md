@@ -11,7 +11,7 @@ Canada
 • Over 8 years of experience with the USA:s Health and Human Services implementing Integrated Eligibility Systems with Cúram and Amazon using Kubernetes and RDBMS.
 • QA Financial software based on Microservices, AWS.
 • Cúram 6 and Cúram 7 certified BA, AWS certified.
-• Recent skills: Python. Salesforce SOQL, OpenText, AzureDevOps, Git, Docker.
+• Recent skills: Python. Salesforce SOQL, OpenText/**Livelink**, AzureDevOps, Git, Docker.
 
 ### PROFESSIONAL EXPERIENCE
 
