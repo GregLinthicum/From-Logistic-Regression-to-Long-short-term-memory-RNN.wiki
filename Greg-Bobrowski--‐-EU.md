@@ -1,4 +1,4 @@
-.
+.https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/settings
 ### Greg Bobrowski, M.Sc. / B.Sc.
 
 Land Line: (905)-517-0835 (messages only)
