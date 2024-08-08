@@ -33,7 +33,8 @@ Computer System Analyst able to lead and contribute significantly at every SDLC 
 - **From:** Nov 2021 **To:**  Feb 2022
 - **Location:** Montreal, PQ (Remote)
 - **Role Description: Digital Transformation**
-   - Responsible for porting stored procedures from Oracle SQL to AWS Glue PySpark
+   - Designed the architecture and coded ETL system for managed (Glue Studio) and user controlled (EC2/Jupyter) execution of ETL.
+   - Ported stored procedures from Oracle SQL to AWS Glue PySpark
    - Tools: JIRA, Confluence, MS Teams, Oracle, Toad, Spark, PySpark, Jupyter Notebook, Glue Studio, curl.
 - **Cloud:** AWS
 
