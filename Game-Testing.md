@@ -28,7 +28,7 @@
 * XR Test (by Unity) (Extended Reality, including VR and AR).
 * PerfHUD (NVIDIA).  PerfHUD is a powerful performance analysis tool, used to profile VR applications and spot performance bottlenecks at the hardware level (especially useful for high-end VR experiences).
 *  VRTK is a popular toolkit for creating and testing VR interactions, especially within Unity. It includes tools for managing hand interactions, object grabbing, and movement mechanics, which can be tested before being integrated into NeosVR.
-
+* If NeosVR is connected to a backend through APIs (e.g., RESTful APIs), Behat could be used to test the behavior of those APIs. Behat is a PHP-based testing framework used for behavior-driven development (BDD).
 
 
 
