@@ -54,6 +54,10 @@ Common KPIs in Video Game Testing:
 * Player Retention: For games with extended playtesting periods, this measures how many testers return after the initial play session. Low retention may indicate boredom, frustration, or lack of engaging content.
 * Time-to-Completion: The average time it takes players to finish a level or the entire game. This KPI helps balance pacing and difficulty, ensuring players aren’t stuck too long or breezing through content too quickly.
 * User Actions and Patterns: Tracking in-game behavior such as how often players engage in side quests, use certain mechanics, or follow story paths. This data helps ensure features are being used as intended.
+* Daily Active Users (**DAU)**: The number of unique users who play the game each day.
+* Monthly Active Users (**MAU**): The number of unique users who play the game each month.
+* Session Length: The average duration of a single play session.
+* [Playtime: The total time players spend in the game across all sessions](https://gameanalytics.com/blog/metrics-all-game-developers-should-know/)
 
 ### 4. Network/Multiplayer KPIs:
 * Ping/Network Latency: Measures the delay between a player's action and the server’s response in multiplayer games. Lower ping equals a smoother online experience.
@@ -70,3 +74,8 @@ Common KPIs in Video Game Testing:
 * In-Game Purchase (Microtransactions) Success Rate: The percentage of players who successfully make purchases. Bugs in the purchase system can lead to lost revenue.
 * Engagement with Paid Features: The number of players who interact with or buy additional features like cosmetic items, level packs, or currency.
 * Ad Performance: For games that rely on in-game ads, tracking ad impressions, click-through rates, and ad revenue is important.
+* Cost Per Install (CPI): The cost associated with acquiring a new user who installs the game.
+* Return on Ad Spend (ROAS): The revenue generated from advertising compared to the cost of the ads.
+* Average Revenue Per User (ARPU): The average revenue generated per user.
+* Average Revenue Per Paying User (ARPPU)
+* Lifetime Value (LTV)
