@@ -18,4 +18,20 @@
 [Overwatch - coaching](https://www.twitch.tv/markkiller57?fbclid=IwAR3PHs24ibjqUZ2TsEVIW4ZlAAi76Pp2NlMBpmvV0Kawg3bPGG8Jfs2NUB4)
 
 ###
-[NEOS for Virtual Reality (VR) refers to NeosVR](https://neos.com/features) , a versatile virtual reality metaverse platform designed for creating, sharing, and exploring 3D and VR environments.
+[NEOS for Virtual Reality (VR) refers to NeosVR](https://neos.com/features) , a versatile virtual reality metaverse platform designed for creating, sharing, and exploring 3D and VR environments. NeosVR acts as its own testing platform by providing real-time editing, collaboration, debugging, and isolated environments for testing VR experiences.
+* NeosVR allows users to build and modify environments in real time while fully immersed in VR.
+* NeosVR’s LogiX system, a visual node-based scripting tool, allows creators to program interactivity and behavior directly in VR.
+* Unity Test Framework (Unity) is a great way to test any Unity content before importing it into NeosVR.
+* SteamVR Performance Test can help you gauge the performance for various headsets and setups.
+* VRAT (Virtual Reality Application Testing Framework) - can be adapted.
+* TestCafe (WebVR Testing)
+* XR Test (by Unity) (Extended Reality, including VR and AR).
+* PerfHUD (NVIDIA).  PerfHUD is a powerful performance analysis tool, used to profile VR applications and spot performance bottlenecks at the hardware level (especially useful for high-end VR experiences).
+*  VRTK is a popular toolkit for creating and testing VR interactions, especially within Unity. It includes tools for managing hand interactions, object grabbing, and movement mechanics, which can be tested before being integrated into NeosVR.
+
+
+
+
+
+
+
