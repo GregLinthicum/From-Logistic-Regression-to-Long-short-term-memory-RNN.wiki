@@ -16,3 +16,6 @@
 
 ###
 [Overwatch - coaching](https://www.twitch.tv/markkiller57?fbclid=IwAR3PHs24ibjqUZ2TsEVIW4ZlAAi76Pp2NlMBpmvV0Kawg3bPGG8Jfs2NUB4)
+
+###
+[NEOS for Virtual Reality (VR) refers to NeosVR](https://neos.com/features) , a versatile virtual reality metaverse platform designed for creating, sharing, and exploring 3D and VR environments.
