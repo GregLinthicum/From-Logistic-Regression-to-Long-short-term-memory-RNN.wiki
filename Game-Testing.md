@@ -35,15 +35,16 @@
 In the context of video game testing, KPI stands for Key Performance Indicators. These are measurable values that game developers and testers use to evaluate the performance, quality, and success of various aspects of a video game. KPIs help track progress, identify issues, and ensure the game meets desired objectives before and after release.
 
 Common KPIs in Video Game Testing:
-1. Performance KPIs:
-Frame Rate (FPS): The number of frames per second the game renders. A high, consistent frame rate ensures smooth gameplay. Frame rate drops or stuttering can indicate performance issues.
-Loading Times: Measures how long it takes for different game levels or assets to load. Long loading times can negatively affect the player experience.
+### 1. Performance KPIs:
+* Frame Rate (FPS): The number of frames per second the game renders. A high, consistent frame rate ensures smooth gameplay. Frame rate drops or stuttering can indicate performance issues.
+* Loading Times: Measures how long it takes for different game levels or assets to load. Long loading times can negatively affect the player experience.
 Memory Usage: The amount of RAM the game consumes during play. High memory usage could lead to crashes or poor performance, especially on lower-end systems.
-CPU & GPU Usage: The percentage of the processor and graphics card's resources being used. Overuse can indicate inefficient coding or the need for optimization.
-Crash Rate: The frequency of game crashes. A low crash rate indicates stability.
+* CPU & GPU Usage: The percentage of the processor and graphics card's resources being used. Overuse can indicate inefficient coding or the need for optimization.
+* Crash Rate: The frequency of game crashes. A low crash rate indicates stability.
 Latency: For multiplayer games, the delay between player input and the game's response (commonly called "lag"). Low latency is crucial for smooth, responsive gameplay.
-2. Quality KPIs:
-Bug Count: The number of reported bugs, categorized by severity (e.g., critical, major, minor). The fewer bugs, the more polished the game.
+
+### 2. Quality KPIs:
+* Bug Count: The number of reported bugs, categorized by severity (e.g., critical, major, minor). The fewer bugs, the more polished the game.
 Test Coverage: A measure of how much of the game’s code, mechanics, or features have been tested. Higher coverage ensures more reliable testing results.
 Defect Rejection Rate: The percentage of bugs or issues reported by testers that are deemed non-valid or not reproducible by developers. A high rejection rate can indicate communication or testing issues.
 User Satisfaction (via testing): Testers' feedback on gameplay experience, controls, graphics, and overall enjoyment. Positive feedback during testing can be an early indicator of player satisfaction after launch.
