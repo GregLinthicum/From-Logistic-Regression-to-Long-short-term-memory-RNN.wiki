@@ -18,7 +18,7 @@
 [Overwatch - coaching](https://www.twitch.tv/markkiller57?fbclid=IwAR3PHs24ibjqUZ2TsEVIW4ZlAAi76Pp2NlMBpmvV0Kawg3bPGG8Jfs2NUB4)
 
 ### NeosVR
-[NEOS for Virtual Reality (VR) refers to NeosVR](https://neos.com/features) , a versatile virtual reality metaverse platform designed for creating, sharing, and exploring 3D and VR environments. NeosVR acts as its own testing platform by providing real-time editing, collaboration, debugging, and isolated environments for testing VR experiences.
+[NEOS for Virtual Reality (VR) refers to NeosVR](https://neos.com/features) , a versatile virtual reality metaverse platform designed for creating, sharing, and exploring 3D and VR environments. [NeosVR](https://wiki.neosvr.com/Main_Page) acts as its own testing platform by providing real-time editing, collaboration, debugging, and isolated environments for testing VR experiences.
 * NeosVR allows users to build and modify environments in real time while fully immersed in VR.
 * NeosVR’s LogiX system, a visual node-based scripting tool, allows creators to program interactivity and behavior directly in VR.
 * Unity Test Framework (Unity) is a great way to test any Unity content before importing it into NeosVR.
