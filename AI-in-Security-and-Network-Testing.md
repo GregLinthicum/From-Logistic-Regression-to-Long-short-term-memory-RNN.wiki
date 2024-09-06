@@ -27,7 +27,7 @@ CI
 
 
 ## DAST (Dynamic Application Security Testing)
-# Commercial DAST Tools
+### Commercial DAST Tools
 * Acunetix - Known for its comprehensive scanning capabilities and ease of use.
 * Netsparker - Offers automated security testing with proof-based scanning.
 * Veracode - Provides a wide range of security testing services, including DAST.
@@ -35,7 +35,7 @@ CI
 * Rapid7 AppSpider - Focuses on dynamic application security testing with detailed vulnerability reports.
 * Micro Focus Fortify WebInspect - Known for its deep scanning capabilities and integration with other security tools.
 
-# Open Source DAST Tools
+### Open Source DAST Tools
 * OWASP ZAP (Zed Attack Proxy) - One of the most popular open source DAST tools, maintained by the OWASP community.
 * Arachni - A feature-rich, modular web application security scanner.
 * Wapiti - A command-line tool that performs black-box scans to detect vulnerabilities.
