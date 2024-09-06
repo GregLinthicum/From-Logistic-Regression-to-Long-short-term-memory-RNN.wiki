@@ -28,9 +28,9 @@ CI
 
 ## DAST (Dynamic Application Security Testing)
 ### Commercial DAST Tools
-* Acunetix - Known for its comprehensive scanning capabilities and ease of use.
-* Netsparker - Offers automated security testing with proof-based scanning.
-* Veracode - Provides a wide range of security testing services, including DAST.
+* Acunetix - Known for its comprehensive scanning capabilities and ease of use.  **(AI)**
+* Netsparker - Offers automated security testing with proof-based scanning.  **(AI)**
+* Veracode - Provides a wide range of security testing services, including DAST. **(AI)**
 * IBM AppScan - A robust tool with extensive reporting and integration options.
 * Rapid7 AppSpider - Focuses on dynamic application security testing with detailed vulnerability reports.
 * Micro Focus Fortify WebInspect - Known for its deep scanning capabilities and integration with other security tools.
