@@ -21,6 +21,6 @@ CI
 * Checkmarks - IDEs:  IntelliJ IDEA, Eclipse, and Visual Studio
 * SonarQube  - IDEs: Visual Studio, Eclipse, and IntelliJ IDEA
 * Fortify Static Code Analyzer - IDEs: Eclipse and Visual Studio
-* Veracode
-* Coverity
+* Veracode - IDEs: VS, VSC, Eclipse, InteliJ IDEA; repos: Bitbucket, GitLab, GitHub, Azure Repos
+* Coverity - IDEs:  IntelliJ IDEA, Eclipse, and Visual Studio, NetBins, Android Studio; Jenkins, Azure DevOps, GitLab CI, Bamboo; full repo scans:Subversion(SVN), Bitbucket, GitLab, GitHub
 * Klocwork - IDEs: Eclipse and Visual Studio
