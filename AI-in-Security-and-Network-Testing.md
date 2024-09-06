@@ -12,11 +12,11 @@
 
 ## SAST  (Static Application Security Testing)
 CI
-* Nessus
-* Snyk
-* Raven
-* QualysGuard
-* Nexpose
+* Nessus - Jenkins, GitLab CI, CircleCI, Harness, Tenable Web App Scanning
+* Snyk - Jenkins, GitHub Actions, GitLab CI/CD, CircleCI, Azure Pipelines, Bitbucket Pipelines
+* Raven - GitHub Actions
+* QualysGuard - Jenkins,  GitLab CI, Bamboo, Azure DevOps, Bitbucket Pipelines
+* Nexpose - Jenkins,  GitLab CI, Bamboo, Azure DevOps
 -----------
 * Checkmarks - IDEs:  IntelliJ IDEA, Eclipse, and Visual Studio
 * SonarQube  - IDEs: Visual Studio, Eclipse, and IntelliJ IDEA
@@ -24,3 +24,22 @@ CI
 * Veracode - IDEs: VS, VSC, Eclipse, InteliJ IDEA; repos: Bitbucket, GitLab, GitHub, Azure Repos
 * Coverity - IDEs:  IntelliJ IDEA, Eclipse, and Visual Studio, NetBins, Android Studio; Jenkins, Azure DevOps, GitLab CI, Bamboo; full repo scans:Subversion(SVN), Bitbucket, GitLab, GitHub
 * Klocwork - IDEs: Eclipse and Visual Studio
+
+
+## DAST (Dynamic Application Security Testing)
+# Commercial DAST Tools
+* Acunetix - Known for its comprehensive scanning capabilities and ease of use.
+* Netsparker - Offers automated security testing with proof-based scanning.
+* Veracode - Provides a wide range of security testing services, including DAST.
+* IBM AppScan - A robust tool with extensive reporting and integration options.
+* Rapid7 AppSpider - Focuses on dynamic application security testing with detailed vulnerability reports.
+* Micro Focus Fortify WebInspect - Known for its deep scanning capabilities and integration with other security tools.
+
+# Open Source DAST Tools
+* OWASP ZAP (Zed Attack Proxy) - One of the most popular open source DAST tools, maintained by the OWASP community.
+* Arachni - A feature-rich, modular web application security scanner.
+* Wapiti - A command-line tool that performs black-box scans to detect vulnerabilities.
+* Nikto - A web server scanner that checks for various vulnerabilities.
+* Vega - An open source web security scanner and testing platform.
+* Skipfish - A web application security reconnaissance tool.
+
