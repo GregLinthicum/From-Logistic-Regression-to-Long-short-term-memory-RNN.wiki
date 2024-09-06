@@ -13,15 +13,15 @@
 ## SAST  (Static Application Security Testing)
 CI
 * Nessus - Jenkins, GitLab CI, CircleCI, Harness, Tenable Web App Scanning
-* Snyk - Jenkins, GitHub Actions, GitLab CI/CD, CircleCI, Azure Pipelines, Bitbucket Pipelines
+* Snyk - Jenkins, GitHub Actions, GitLab CI/CD, CircleCI, Azure Pipelines, Bitbucket Pipelines **(AI)**
 * Raven - GitHub Actions
 * QualysGuard - Jenkins,  GitLab CI, Bamboo, Azure DevOps, Bitbucket Pipelines
 * Nexpose - Jenkins,  GitLab CI, Bamboo, Azure DevOps
 -----------
-* Checkmarks - IDEs:  IntelliJ IDEA, Eclipse, and Visual Studio
+* Checkmarks - IDEs:  IntelliJ IDEA, Eclipse, and Visual Studio **(AI)**
 * SonarQube  - IDEs: Visual Studio, Eclipse, and IntelliJ IDEA
 * Fortify Static Code Analyzer - IDEs: Eclipse and Visual Studio
-* Veracode - IDEs: VS, VSC, Eclipse, InteliJ IDEA; repos: Bitbucket, GitLab, GitHub, Azure Repos
+* Veracode - IDEs: VS, VSC, Eclipse, InteliJ IDEA; repos: Bitbucket, GitLab, GitHub, Azure Repos **(AI)**
 * Coverity - IDEs:  IntelliJ IDEA, Eclipse, and Visual Studio, NetBins, Android Studio; Jenkins, Azure DevOps, GitLab CI, Bamboo; full repo scans:Subversion(SVN), Bitbucket, GitLab, GitHub
 * Klocwork - IDEs: Eclipse and Visual Studio
 
