@@ -7,3 +7,20 @@
 [Fuzz Testing](https://github.com/susperius/icisc_rnnfuzz)
 
 [AWS Deep Learning Containers (1 Nov. 2021)](https://www.youtube.com/watch?v=qAFUQwTFnkY)
+
+### SAST, DAST, IAST, OWASP tools
+
+## SAST  (Static Application Security Testing)
+CI
+* Nessus
+* Snyk
+* Raven
+* QualysGuard
+* Nexpose
+-----------
+* Checkmarks - IDEs:  IntelliJ IDEA, Eclipse, and Visual Studio
+* SonarQube  - IDEs: Visual Studio, Eclipse, and IntelliJ IDEA
+* Fortify Static Code Analyzer - IDEs: Eclipse and Visual Studio
+* Veracode
+* Coverity
+* Klocwork - IDEs: Eclipse and Visual Studio
