@@ -43,3 +43,12 @@ CI
 * Vega - An open source web security scanner and testing platform.
 * Skipfish - A web application security reconnaissance tool.
 
+## IAST (Interactive Application Security Testing) 
+* Fortify on Demand by OpenText - A cloud-based solution that offers extensive security testing, including IAST.
+* [Invicti - Combines DAST and IAST for enhanced vulnerability detection and reduced false positives](https://expertinsights.com/insights/the-top-interactive-application-security-testing-iast-tools/)
+* HCL AppScan - Known for its comprehensive security testing capabilities, including IAST.
+* Synopsys Seeker - Offers deep code analysis and real-time feedback on security vulnerabilities.
+* Contrast Assess - Provides real-time vulnerability detection and integrates seamlessly with CI/CD pipelines.
+
+
+
