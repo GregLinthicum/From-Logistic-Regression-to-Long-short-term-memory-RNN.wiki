@@ -50,5 +50,12 @@ CI
 * Synopsys Seeker - Offers deep code analysis and real-time feedback on security vulnerabilities,  Eclipse and IntelliJ.
 * Contrast Assess - Provides real-time vulnerability detection and integrates seamlessly with CI/CD pipelines,  Eclipse and IntelliJ.
 
-
+## OWASP (Open Web Application Security Project) 
+* OWASP ZAP (Zed Attack Proxy):A widely-used open source DAST tool that helps find security vulnerabilities in web applications during development and testing.
+* OWASP Dependency-Check: A software composition analysis tool that identifies project dependencies and checks if there are any known, publicly disclosed vulnerabilities.
+* OWASP Dependency-Track: A tool that allows organizations to identify and reduce risk in the software supply chain by tracking dependencies and their associated vulnerabilities.
+* OWASP SonarQube Plugin: Integrates with SonarQube to provide static analysis for security vulnerabilities, leveraging OWASP rules.
+* OWASP Security Knowledge Framework (SKF): An open source web application that helps developers learn and integrate secure coding practices into their projects.
+* OWASP ESAPI (Enterprise Security API): A library of security controls that help developers build secure applications by providing a set of APIs for common security tasks.
+* OWASP DefectDojo: An open source application vulnerability management tool that helps manage security findings and streamline the remediation process.
 
