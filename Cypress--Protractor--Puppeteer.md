@@ -1,3 +1,8 @@
+### Cypress itself
+Cypress runs in the browser. It operates by controlling the browser and running your tests inside it. Cypress runs JavaScript in the same loop as your application, which allows it to have direct access to your application and the DOM. This unique design provides Cypress with the ability to control the network layer, intercept requests, and make assertions while your app is running in the browser.
+
+
+
 [AI-powered end-to-end tests—built for scale by TestIM](https://www.testim.io/test-automation-tool/)
 
 [Why is Protractor being deprecated by Angular?](https://applitools.com/blog/migrating-protractor-tests-angular/) see excerpts below
