@@ -24,3 +24,8 @@
   "test": "cucumber-js --require-module ts-node/register --require ./steps/**/*.ts"
 }`
 * B.5. Using bash command line execute the script: npm run test 
+
+### Note:
+* ESNext refers to the latest version of ECMAScript, which is the standard for JavaScript. Instead of targeting a specific version (like ES5, ES6/ES2015, or ES2020), ESNext tells the TypeScript compiler to transpile the code to the most recent ECMAScript standards that are currently supported by the JavaScript engine.
+
+* "Next" implies that the output will include features from the latest and upcoming ECMAScript versions, ensuring that the JavaScript produced remains compatible with the newest features as the language evolves.
