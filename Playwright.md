@@ -18,4 +18,4 @@ B.2. Create a tsconfig.json file to configure TypeScript:
     "forceConsistentCasingInFileNames": true
   }
 }`
-B.3. Sample code with Typescript: ![Sample Gherkinn code](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/PlaywrightwithGherkin%3D%3DBDD.JPG)
+B.3. Sample code with Typescript: ![Sample Gherkinn code](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/PlaywrightwithGherkin%2BTypescript%3D%3DBDD.JPG)
