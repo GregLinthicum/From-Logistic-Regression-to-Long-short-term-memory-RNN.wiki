@@ -1,6 +1,10 @@
 
 Before you dive:
 
+[9 kinds of API ](https://media.licdn.com/dms/image/v2/D4D22AQG9u8TQajQUSw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1726470604950?e=1729123200&v=beta&t=lkSXAOXD_TZC6I5VScix3aO9s1j4KTVCuI84uTyesBY) [.. API Testing](https://www.linkedin.com/feed/update/urn:li:activity:7241342574160998402?utm_source=share&utm_medium=member_desktop)
+
+
+
 Remember:
 **As a general rule, creating the contract by hand - that is, manually crafting a JSON document according to the pact specification - is an anti-pattern in Pact.**
 
@@ -148,9 +152,6 @@ Not even 9 minutes to do build, deploy, test
 
 - [DevSecOps: OWSAP scanners, linters, Bard Genaratibe AI in Testing (certif)](https://www.udemy.com/certificate/UC-7f8f0f16-8178-4632-85b6-50028bfbde53)
 
-
-
-[9 kinds of API ](https://media.licdn.com/dms/image/v2/D4D22AQG9u8TQajQUSw/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1726470604950?e=1729123200&v=beta&t=lkSXAOXD_TZC6I5VScix3aO9s1j4KTVCuI84uTyesBY) [.. API Testing](https://www.linkedin.com/feed/update/urn:li:activity:7241342574160998402?utm_source=share&utm_medium=member_desktop)
 
 
 ### Kubernetes
