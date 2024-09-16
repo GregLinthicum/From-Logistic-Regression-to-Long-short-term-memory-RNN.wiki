@@ -19,3 +19,8 @@ B.2. Create a tsconfig.json file to configure TypeScript:
   }
 }`
 B.3. Sample code with Typescript: ![Sample Gherkinn code](https://github.com/GregLinthicum/From-Logistic-Regression-to-Long-short-term-memory-RNN/blob/main/WikiBitmaps/PlaywrightwithGherkin%2BTypescript%3D%3DBDD.JPG)
+B.4. Create package.json with the following content:
+`"scripts": {
+  "test": "cucumber-js --require-module ts-node/register --require ./steps/**/*.ts"
+}`
+B.5. Using bash command line execute the script: npm run test 
