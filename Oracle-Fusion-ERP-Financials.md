@@ -41,9 +41,14 @@
 * Financial Planning and Budgeting: Creates and manages financial plans and budgets, including forecasting and variance analysis.
 
 It's quite common for corporations to migrate only specific components of Oracle Fusion to the cloud while leaving others on-premises. This approach is often referred to as a **hybrid cloud strategy**. The modules that are migrated to the cloud as first usually are:
-* Financial Management
+* Financial Management on Fusion
 * Human Capital Management (HCM)
 
 It us so because these modules due to their core functionality have low volume or do not have at all customization and dependency on external systems.
  
-The competitors: SAP S/4HANA Finance has common module for all countries with Country-specific master data; Microsoft Dynamics 365 Finance and Operations 
+The competitors: SAP S/4HANA Finance has common module for all countries with Country-specific master data; Microsoft Dynamics 365 Finance and Operations supports 44 localizations through configuration. 
+
+
+In Oracle Fusion Financials, localization is achieved through prebuilt localizations and configurable features tailored to meet country-specific financial, tax, and regulatory requirements. These localizations allow businesses to operate globally while complying with local laws and regulations. Country-Specific Configurations: Oracle Fusion provides localization packs for over 130 countries, enabling compliance with each country’s regulations. These packs include configurations for tax rules, legal reporting, accounting standards, and currency handling that automatically apply based on the legal entity's location.
+
+
