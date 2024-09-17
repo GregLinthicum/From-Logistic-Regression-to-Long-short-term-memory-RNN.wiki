@@ -18,7 +18,7 @@
 
 ## Oracle Database 19c
 (released 2019-01 )
-* Oracle Fusion Applications typically run on Oracle Database 19c. Oracle Database 19c supports Flashback Query and **Flashback** Database allow users to quickly recover from user errors; database **sharding**; **JSON** data; Multitenant architecture; In-Memory Database Enhancements; Partitioned Hybrid Tables; Transparent Data Encryption (TDE) ; Oracle Real (RT) Application Clusters (RAC);  Autonomous Database Capabilities==Automatic indexing and Automatic workload tuning.
+* Oracle Fusion Applications typically run on Oracle Database 19c. Oracle Database 19c supports Flashback Query and **Flashback** Database allow users to quickly recover from user errors; database **sharding**; **JSON** data; Multitenant architecture; In-Memory Database Enhancements; Partitioned Hybrid Tables; Transparent Data Encryption (TDE) ; Oracle Real (RT) Application Clusters (RAC);  **Autonomous Database Capabilities==Automatic indexing and Automatic workload tuning**.
 
 ## Oracle Database 23c
 ( released 2023-09 )
