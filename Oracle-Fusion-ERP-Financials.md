@@ -29,8 +29,8 @@
 [FREE DOWNLOAD](https://www.oracle.com/uk/database/free/) Supports technologies like Parallel Query, Real-Time Materialized Views, In-Memory Columnar Store, etc., ensure fast and scalable execution.
 
 ## Oracle Database 23ai
-( ( released 2024-05 )
-[Oracle Database 23ai](https://blogs.oracle.com/database/post/oracle-23ai-now-generally-available)[1](https://blogs.oracle.com/database/post/oracle-23ai-now-generally-available)[2](https://blogs.oracle.com/coretec/post/oracle-database-release-23ai). This version focuses heavily on integrating AI capabilities to enhance data management and application development. It is not a part of Oracle Fusion. It could be integrated.
+( released 2024-05 )
+* [Oracle Database 23ai](https://blogs.oracle.com/database/post/oracle-23ai-now-generally-available)[1](https://blogs.oracle.com/database/post/oracle-23ai-now-generally-available)[2](https://blogs.oracle.com/coretec/post/oracle-database-release-23ai). This version focuses heavily on integrating AI capabilities to enhance data management and application development. It is not a part of Oracle Fusion. It could be integrated.
 
 
 ## Oracle Fusion Financials
