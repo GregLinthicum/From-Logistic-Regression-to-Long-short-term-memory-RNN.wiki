@@ -46,3 +46,4 @@ It's quite common for corporations to migrate only specific components of Oracle
 
 It us so because these modules due to their core functionality have low volume or do not have at all customization and dependency on external systems.
  
+The competitors: SAP S/4HANA Finance has common module for all countries with Country-specific master data; Microsoft Dynamics 365 Finance and Operations 
