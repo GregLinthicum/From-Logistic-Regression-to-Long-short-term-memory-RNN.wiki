@@ -40,7 +40,7 @@
 * Financial Consolidation: Consolidates financial data from multiple subsidiaries or business units into a single financial statement.
 * Financial Planning and Budgeting: Creates and manages financial plans and budgets, including forecasting and variance analysis.
 
-It's quite common for corporations to migrate only specific components of Oracle Fusion to the cloud while leaving others on-premises. This approach is often referred to as a **hybrid cloud strategy**. The modules that are migrated to the cloud usually are:
+It's quite common for corporations to migrate only specific components of Oracle Fusion to the cloud while leaving others on-premises. This approach is often referred to as a **hybrid cloud strategy**. The modules that are migrated to the cloud as first usually are:
 * Financial Management
 * Human Capital Management (HCM)
 It us so because these modules due to their core functionality have low volume or do not have at all customization and dependency on external systems.
