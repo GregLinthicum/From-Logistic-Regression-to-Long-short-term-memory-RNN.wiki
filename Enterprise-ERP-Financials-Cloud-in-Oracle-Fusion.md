@@ -16,14 +16,16 @@
 * Sales: Manages sales processes and customer relationships.
 * Service: Manages customer service and support operations.
 
-
+## Oracle Database 19c
+(released 2019-01 )
+* Oracle Fusion Applications typically run on Oracle Database 19c. Oracle Database 19c supports Flashback Query and **Flashback** Database allow users to quickly recover from user errors; database **sharding**; **JSON** data; Multitenant architecture; In-Memory Database Enhancements; Partitioned Hybrid Tables; Transparent Data Encryption (TDE) ; Oracle Real (RT) Application Clusters (RAC);  Autonomous Database Capabilities==Automatic indexing and Automatic workload tuning.
 
 ## Oracle Database 23c
 ( released 2023-09 )
 * Oracle Database 23c is the latest long-term support release of Oracle’s converged database. It includes several enhancements aimed at improving performance, security, and support for various data types and workloads. Key features include:
 
-* [Enhanced AI and Machine Learning: ](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) Built-in algorithms and tools for data mining and machine learning, including improvements to XGBoost and Generalized Linear Models .
-* [Support for Modern Data Types: ](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) Native support for JSON, XML, Graph, Spatial, Text, and Relational data, making it versatile for various applications.
+* [Enhanced AI and Machine Learning: ](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) Built-in algorithms and tools for data mining and machine learning, including improvements to XGBoost and Generalized Linear Models.
+* [Support for Modern Data Types: ](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) Native support for JSON, **blockchain,**  XML, Graph, Spatial, Text, and Relational data, SQL innovations, making it versatile for various applications.
 * [High Availability and Performance](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) : Continued focus on providing top-notch performance and reliability for mission-critical applications
 
 [FREE DOWNLOAD](https://www.oracle.com/uk/database/free/) Supports technologies like Parallel Query, Real-Time Materialized Views, In-Memory Columnar Store, etc., ensure fast and scalable execution.
