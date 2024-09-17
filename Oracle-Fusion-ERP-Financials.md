@@ -30,14 +30,18 @@
 
 * Oracle Fusion Financials, whether deployed on-premises or in the cloud, has the same core sub-components. These components are designed to manage an organization's financial operations and include:
 
-* * * * General Ledger (GL): Records and tracks all financial transactions.
-* * * * Accounts Receivable (AR): Manages customer invoices, payments, and credit management.
-* * * * Accounts Payable (AP): Manages vendor invoices, payments, and expense reporting.
-* * * * Cash Management: Optimizes cash flow and manages bank accounts, treasury functions, and currency exchange.
-* * * * Fixed Assets: Tracks and manages fixed assets, including depreciation, maintenance, and disposal.
-* * * * Project Costing: Tracks and manages costs associated with projects, including labor, materials, and overhead expenses.
-* * * * Financial Reporting: Generates financial reports, including income statements, balance sheets, and cash flow statements.
-* * * * Financial Consolidation: Consolidates financial data from multiple subsidiaries or business units into a single financial statement.
-* * * * Financial Planning and Budgeting: Creates and manages financial plans and budgets, including forecasting and variance analysis.
+* General Ledger (GL): Records and tracks all financial transactions.
+* Accounts Receivable (AR): Manages customer invoices, payments, and credit management.
+* Accounts Payable (AP): Manages vendor invoices, payments, and expense reporting.
+* Cash Management: Optimizes cash flow and manages bank accounts, treasury functions, and currency exchange.
+* Fixed Assets: Tracks and manages fixed assets, including depreciation, maintenance, and disposal.
+* Project Costing: Tracks and manages costs associated with projects, including labor, materials, and overhead expenses.
+* Financial Reporting: Generates financial reports, including income statements, balance sheets, and cash flow statements.
+* Financial Consolidation: Consolidates financial data from multiple subsidiaries or business units into a single financial statement.
+* Financial Planning and Budgeting: Creates and manages financial plans and budgets, including forecasting and variance analysis.
 
-It's quite common for corporations to migrate only specific components of Oracle Fusion to the cloud while leaving others on-premises. This approach is often referred to as a **hybrid cloud strategy**.
+It's quite common for corporations to migrate only specific components of Oracle Fusion to the cloud while leaving others on-premises. This approach is often referred to as a **hybrid cloud strategy**. The modules that are migrated to the cloud usually are:
+* Financial Management
+* Human Capital Management (HCM)
+It us so because these modules due to their core functionality have low volume or do not have at all customization and dependency on external systems.
+ 
