@@ -27,6 +27,7 @@
 * [High Availability and Performance](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) : Continued focus on providing top-notch performance and reliability for mission-critical applications
 
 ## Oracle Fusion Financials
+
 * Oracle Fusion Financials, whether deployed on-premises or in the cloud, has the same core sub-components. These components are designed to manage an organization's financial operations and include:
 
 * General Ledger (GL): Records and tracks all financial transactions.
