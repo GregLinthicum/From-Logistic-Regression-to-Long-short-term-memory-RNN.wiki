@@ -19,6 +19,7 @@
 
 
 ## Oracle Database 23c
+( released 2023-09 )
 * Oracle Database 23c is the latest long-term support release of Oracle’s converged database. It includes several enhancements aimed at improving performance, security, and support for various data types and workloads. Key features include:
 
 * [Enhanced AI and Machine Learning: Built-in algorithms and tools for data mining and machine learning, including improvements to XGBoost and Generalized Linear Models](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release)[1](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release).
