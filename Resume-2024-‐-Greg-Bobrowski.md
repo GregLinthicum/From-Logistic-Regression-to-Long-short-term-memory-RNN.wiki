@@ -43,7 +43,7 @@ PROFESSIONAL EXPERIENCE
 - **Client:** State of Maryland, Department of Human Services, DHS
 - **Integrator:** eSystems and the State of Maryland Information Technology Department
 - **Role:** Computer System Analyst, SDET
-- **Duration:** Jul 2019 – Jan 2021
+- **Duration:** Jul 2019 – Dec 2020
    - Responsible for testing interfaces (referrals, New Hires, SDU, Credit Bureau.)
    - Provided TestNG /Java/Maven based Automation for regression and data generation.
    - Tested rules hosted in Corticon Rules Engine; , populating PostgreSQL tables with data require by rules
