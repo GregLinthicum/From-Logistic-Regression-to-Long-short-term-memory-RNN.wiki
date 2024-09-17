@@ -1,5 +1,5 @@
 # Oracle Fusion
- ( 2010-09; Release 9 (2019): Introduction of advanced analytics and AI features' Release 14 (2024): Latest updates with a focus on AI and machine learning.)
+ (Inception: 2010-09; Release 9: (2019): Introduction of advanced analytics and AI features'. Release 14: (2024): Latest updates with a focus on AI and machine learning.)
 
 ## The main modules in Oracle Fusion:
 
