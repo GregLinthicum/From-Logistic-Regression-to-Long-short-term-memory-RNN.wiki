@@ -26,7 +26,7 @@
 * [Support for Modern Data Types: ](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) Native support for JSON, XML, Graph, Spatial, Text, and Relational data, making it versatile for various applications.
 * [High Availability and Performance](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) : Continued focus on providing top-notch performance and reliability for mission-critical applications
 
-[FREE DOWNLOAD](https://www.oracle.com/uk/database/free/)
+[FREE DOWNLOAD](https://www.oracle.com/uk/database/free/) Supports technologies like Parallel Query, Real-Time Materialized Views, In-Memory Columnar Store, etc., ensure fast and scalable execution.
 
 ## Oracle Fusion Financials
 
