@@ -3,7 +3,7 @@
 
 ## The main modules in Oracle Fusion:
 
-* Financial Management: Manages financial transactions, accounting, and reporting.
+* **Financial Management**: Manages financial transactions, accounting, and reporting.
 * Procurement: Streamlines the procurement process, including supplier management and purchasing.
 * Project Portfolio Management (PPM): Helps manage projects, resources, and budgets.
 * Human Capital Management (HCM): Manages HR functions such as payroll, recruitment, and employee management.
@@ -25,3 +25,18 @@
 * [Enhanced AI and Machine Learning: ](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) Built-in algorithms and tools for data mining and machine learning, including improvements to XGBoost and Generalized Linear Models .
 * [Support for Modern Data Types: ](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release)[1](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) Native support for JSON, XML, Graph, Spatial, Text, and Relational data, making it versatile for various applications.
 * [High Availability and Performance](https://blogs.oracle.com/database/post/oracle-database-23c-the-next-long-term-support-release) : Continued focus on providing top-notch performance and reliability for mission-critical applications
+
+## Oracle Fusion Financials
+* Oracle Fusion Financials, whether deployed on-premises or in the cloud, has the same core sub-components. These components are designed to manage an organization's financial operations and include:
+
+* General Ledger (GL): Records and tracks all financial transactions.
+* Accounts Receivable (AR): Manages customer invoices, payments, and credit management.
+* Accounts Payable (AP): Manages vendor invoices, payments, and expense reporting.
+* Cash Management: Optimizes cash flow and manages bank accounts, treasury functions, and currency exchange.
+* Fixed Assets: Tracks and manages fixed assets, including depreciation, maintenance, and disposal.
+* Project Costing: Tracks and manages costs associated with projects, including labor, materials, and overhead expenses.
+* Financial Reporting: Generates financial reports, including income statements, balance sheets, and cash flow statements.
+* Financial Consolidation: Consolidates financial data from multiple subsidiaries or business units into a single financial statement.
+* Financial Planning and Budgeting: Creates and manages financial plans and budgets, including forecasting and variance analysis.
+
+it's quite common for corporations to migrate only specific components of Oracle Fusion to the cloud while leaving others on-premises. This approach is often referred to as a **hybrid cloud strategy**.
