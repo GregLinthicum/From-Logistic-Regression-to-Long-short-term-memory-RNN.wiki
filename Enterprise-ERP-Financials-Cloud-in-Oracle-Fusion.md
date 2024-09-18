@@ -61,3 +61,12 @@ The competitors: SAP S/4HANA Finance has common module for all countries with Co
 In Oracle Fusion Financials, localization is achieved through prebuilt localizations and configurable features tailored to meet country-specific financial, tax, and regulatory requirements. These localizations allow businesses to operate globally while complying with local laws and regulations. Country-Specific Configurations: Oracle Fusion provides localization packs for over 130 countries, enabling compliance with each country’s regulations. These packs include configurations for tax rules, legal reporting, accounting standards, and currency handling that automatically apply based on the legal entity's location.
 
 
+## ATP
+* Key points about ATP's application:
+
+* It's exclusively a cloud offering, either in Oracle's public cloud or through Cloud@Customer.
+* It's not available as a traditional on-premises product that customers manage themselves.
+* The same core Oracle Database technology underpins ATP, but with added layers of automation and machine learning.
+* ATP can be configured for transaction processing (ATP) or data warehousing (ADW - Autonomous Data Warehouse) workloads.
+ 
+* In essence, ATP is not a separate database product, but rather a cloud service delivery model for Oracle Database that incorporates extensive automation and machine learning capabilities to enhance management, security, and performance.
