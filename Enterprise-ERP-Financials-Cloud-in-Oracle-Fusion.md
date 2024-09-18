@@ -70,3 +70,40 @@ In Oracle Fusion Financials, localization is achieved through prebuilt localizat
 * ATP can be configured for transaction processing (ATP) or data warehousing (ADW - Autonomous Data Warehouse) workloads.
  
 * In essence, ATP is not a separate database product, but rather a cloud service delivery model for Oracle Database that incorporates extensive automation and machine learning capabilities to enhance management, security, and performance.
+
+
+-------
+## main objects/tables in some of these modules:
+
+1. General Ledger (GL)
+GL_JE_HEADERS: Stores the journal entry headers.
+GL_JE_LINES: Stores the individual journal lines linked to the headers.
+GL_BALANCES: Holds balance data for various accounts and periods.
+GL_LEDGERS: Information about ledgers used in the General Ledger module.
+GL_PERIOD_STATUSES: Maintains information about the status of accounting periods.
+2. Accounts Payable (AP)
+AP_INVOICES_ALL: Stores information about invoices, including header data.
+AP_INVOICE_LINES_ALL: Holds detailed information about each invoice line.
+AP_SUPPLIERS: Information about suppliers.
+AP_PAYMENT_SCHEDULES_ALL: Contains payment schedule information for invoices.
+AP_CHECKS_ALL: Stores data related to payments (checks).
+AP_HOLDS_ALL: Holds records about invoices under hold.
+3. Accounts Receivable (AR)
+AR_INVOICE_HEADERS_ALL: Stores invoice header data.
+AR_INVOICE_LINES_ALL: Holds detailed invoice line information.
+AR_RECEIPTS_ALL: Information about receipt transactions.
+RA_CUSTOMERS: Stores customer-related data.
+RA_CUST_TRX_TYPES_ALL: Transaction types associated with AR invoices.
+4. Fixed Assets (FA)
+FA_ASSETS: Stores data about fixed assets.
+FA_DEPRN_SUMMARY: Contains depreciation summary for each asset.
+FA_BOOKS: Tracks assets across different accounting books.
+FA_ADDITIONS: Records for asset additions.
+5. Cash Management (CE)
+CE_BANK_ACCOUNTS: Stores data related to bank accounts.
+CE_STATEMENTS: Contains information related to bank statements.
+CE_TRANSACTIONS: Data related to bank transactions and reconciliation.
+6. Subledger Accounting (SLA)
+XLA_AE_HEADERS: Stores header data for accounting entries.
+XLA_AE_LINES: Accounting entry lines linked to the headers.
+XLA_EVENTS: Events that trigger accounting entries.
