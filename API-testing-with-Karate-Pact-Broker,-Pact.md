@@ -182,4 +182,4 @@ Lesson 237 React application runs in the Docker, still not in the Minicube
 
 
 
-- [Kubernetes (in progress)](https://www.udemy.com/course/docker-kubernetes-the-practical-guide/)
+
