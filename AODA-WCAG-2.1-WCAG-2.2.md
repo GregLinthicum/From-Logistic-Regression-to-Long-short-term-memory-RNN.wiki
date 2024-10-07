@@ -1,7 +1,7 @@
 In the USA Preferred Skills:
 
 * Certified Professional in Accessibility Core Competencies (**CPACC**)
-* Web Accessibility Specialist (**WAS**)
+* Web Accessibility Specialist ( **WAS** )
 * Certified Professional in Web Accessibility (**CPWA**)
 
 
