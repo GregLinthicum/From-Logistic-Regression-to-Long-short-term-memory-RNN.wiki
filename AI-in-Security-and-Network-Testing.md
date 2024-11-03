@@ -62,3 +62,4 @@ CI
 
 -------
 * [XML_External_Entity_Prevention_Cheat_Sheet](https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html)
+* [Code Warrior drills](https://help.securecodewarrior.com/hc/en-us/articles/360036439391-Engagement-Cheat-Sheet-Assessment-Edition)
