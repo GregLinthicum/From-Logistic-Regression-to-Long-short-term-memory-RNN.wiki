@@ -59,3 +59,6 @@ CI
 * OWASP ESAPI (Enterprise Security API): A library of security controls that help developers build secure applications by providing a set of APIs for common security tasks.
 * OWASP DefectDojo: An open source application vulnerability management tool that helps manage security findings and streamline the remediation process.
 
+
+-------
+* [XML_External_Entity_Prevention_Cheat_Sheet](https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html)
