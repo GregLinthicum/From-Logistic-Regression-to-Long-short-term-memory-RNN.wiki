@@ -72,5 +72,5 @@ CI
 * [NIST](https://nvd.nist.gov/vuln#)
 * [AWSAP AASVS:  Application Security Verification Standard](https://owasp.org/www-project-developer-guide/release/verification/guides/application_security_verification_standard/)
 * [OWASP SecurityRAT](https://owasp.org/www-project-securityrat/)
-
+* [OWASP Application Verification Standard](https://wiki.owasp.org/images/d/d4/OWASP_Application_Security_Verification_Standard_4.0-en.pdf)
 
