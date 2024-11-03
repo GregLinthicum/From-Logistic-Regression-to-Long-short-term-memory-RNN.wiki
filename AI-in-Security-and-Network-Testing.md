@@ -64,3 +64,4 @@ CI
 * [XML_External_Entity_Prevention_Cheat_Sheet](https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html)
 * [Code Warrior drills](https://help.securecodewarrior.com/hc/en-us/articles/360036439391-Engagement-Cheat-Sheet-Assessment-Edition)
 * [A01_2021-Broken_Access_Control CheatSheet](https://github.com/OWASP/Top10/blob/master/2021/docs/A01_2021-Broken_Access_Control.md)
+* [Flaws](http://flaws.cloud/hint1.html)
