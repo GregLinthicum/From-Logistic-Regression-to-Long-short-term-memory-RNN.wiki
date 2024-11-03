@@ -71,5 +71,6 @@ CI
 * [Common Vulnerabilities and Exposures (CVE®) Program](https://www.cve.org/)
 * [NIST](https://nvd.nist.gov/vuln#)
 * [AWSAP AASVS:  Application Security Verification Standard](https://owasp.org/www-project-developer-guide/release/verification/guides/application_security_verification_standard/)
+* [OWASP SecurityRAT](https://owasp.org/www-project-securityrat/)
 
 
