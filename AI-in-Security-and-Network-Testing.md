@@ -67,4 +67,4 @@ CI
 * [Flaws](http://flaws.cloud/hint1.html)
 * [OWSAP WebGoat](https://owasp.org/www-project-webgoat/)
 * [2021 PROBLEM #1::Broken_Access_Control](https://owasp.org/Top10/A01_2021-Broken_Access_Control/)
-* [CWE Common Weakness Enumeration](https://cwe.mitre.org/) [Hackerone](https://www.hackerone.com/vulnerability-management/cwe-common-weakness-enumeration-and-cwe-top-25-explained?_bk=&_bt=&_bm=&_bn=x&_bg=&utm_source=google&utm_medium=cpc&utm_campaign=&utm_content=&utm_term=&cro_cam=21410108871&cro_grp=&cro_ad=&gad_source=1&gclid=Cj0KCQjwvpy5BhDTARIsAHSilylIlE7qDmrrXywJ6gpSel2EdU32gouWww9oKv1t-WWlb4b9xvNi6I4aAmWPEALw_wcB)
+* [CWE Common Weakness Enumeration](https://cwe.mitre.org/) [Hackerone](https://www.hackerone.com/vulnerability-management/cwe-common-weakness-enumeration-and-cwe-top-25-explained)
