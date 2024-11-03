@@ -67,3 +67,4 @@ CI
 * [Flaws](http://flaws.cloud/hint1.html)
 * [OWSAP WebGoat](https://owasp.org/www-project-webgoat/)
 * [2021 PROBLEM #1::Broken_Access_Control](https://owasp.org/Top10/A01_2021-Broken_Access_Control/)
+* [CWE Common Weakness Enumeration](https://cwe.mitre.org/)
