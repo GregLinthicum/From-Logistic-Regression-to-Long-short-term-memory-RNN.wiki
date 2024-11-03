@@ -70,3 +70,6 @@ CI
 * [CWE Common Weakness Enumeration](https://cwe.mitre.org/) [Hackerone](https://www.hackerone.com/vulnerability-management/cwe-common-weakness-enumeration-and-cwe-top-25-explained) [cwe-details](https://www.cvedetails.com/cwe-details/706/Use-of-Incorrectly-Resolved-Name-or-Reference.html)
 * [Common Vulnerabilities and Exposures (CVE®) Program](https://www.cve.org/)
 * [NIST](https://nvd.nist.gov/vuln#)
+* [AWSAP AASVS:  Application Security Verification Standard](https://owasp.org/www-project-developer-guide/release/verification/guides/application_security_verification_standard/)
+
+
