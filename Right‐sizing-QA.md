@@ -3,8 +3,8 @@
 <!--StartFragment--><html><head></head><body><p>The <strong>CGI Federal / Healthcare.gov (ACA) launch failure in 2013</strong> is a textbook case of <strong>time pressure-driven QA erosion</strong>, but not of deliberate or malicious cutting. Here's a more detailed breakdown:</p>
 <hr>
 <h2>🩺 CGI Federal and the Healthcare.gov Disaster (2013)</h2>
-<h3>📌 <strong>[Background](https://www.washingtonpost.com/news/wonk/wp/2013/10/16/meet-cgi-federal-the-company-behind-the-botched-launch-of-healthcare-gov/)/strong></h3>
-<ul>[Background](https://www.washingtonpost.com/news/wonk/wp/2013/10/16/meet-cgi-federal-the-company-behind-the-botched-launch-of-healthcare-gov/)
+<h3>📌 <strong>Background</strong></h3>
+<ul>[Background](https://www.washingtonpost.com/news/wonk/wp/2013/10/16/meet-cgi-federal-the-company-behind-the-botched-launch-of-healthcare-gov)
 <li>
 <p>CGI Federal was the main contractor responsible for developing Healthcare.gov, the federal health insurance exchange website mandated under the Affordable Care Act.</p>
 </li>
