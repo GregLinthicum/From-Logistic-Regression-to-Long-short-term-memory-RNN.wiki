@@ -73,7 +73,6 @@ Root Cause Summary | Complexity + time pressure + lack of centralized QA control
 <blockquote>
 <p><strong>This was not a story of QA being maliciously or negligently eliminated.</strong> Rather, <strong>well-intentioned program managers and contractors made incremental decisions under time and political pressure</strong> that resulted in <strong>integration QA being squeezed out</strong> of the schedule.</p>
 </blockquote>
-<p>If you're cataloging examples, this one clearly fits your criteria: a QA function <strong>perceived as too slow or costly</strong>, sidelined without suppression, and leading to very public failure.</p>
-<p>Let me know if you'd like a visual timeline or case-study style breakdown of this.</p></body></html><!--EndFragment-->
+<a href="https://www.cbc.ca/news/world/obamacare-website-glitches-linked-to-canadian-it-firm-1.1958948">Jry Carney</a>
 </body>
 </html>
