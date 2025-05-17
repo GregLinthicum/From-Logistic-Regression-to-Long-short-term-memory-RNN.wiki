@@ -219,7 +219,7 @@ Root Cause Summary | Complexity + time pressure + lack of centralized QA control
 </body>
 </html>
 
-//////////////////////////////////////
+# # Factory Floor to Cloud Core: How Mass Production Evolved into Plug‑and‑Play Systems
 
 
 A large, highly resourced Quality‑Assurance (QA) organization, by itself, does not guarantee a superior product. True quality is engineered into the design; QA’s role is to verify, not to create excellence.
@@ -229,3 +229,21 @@ Over the past two decades, the software industry has been transformed. Modern ap
 Despite this modular landscape, project teams have grown even larger than they were in the 1980s, while the volume of repetitive, manual QA work has fallen sharply—much of it now automated. What remains unchanged is QA’s fundamental purpose: to reduce the total cost of delivery and protect business value. That mission continues to align squarely with the corporate objective of maximizing shareholder returns.
 
 Accordingly, QA skill sets must be redefined and re‑engineered to match today’s technologies and delivery models, focusing on proactive design assurance, intelligent automation, and risk‑based validation rather than traditional defect triage alone.
+
+# Why teams are growing? Is it really cheaper?
+
+<html>
+<body>
+<!--StartFragment--><p data-start="0" data-end="291"><span class="_fadeIn_m1hgl_8">Team </span><span class="_fadeIn_m1hgl_8">size </span><span class="_fadeIn_m1hgl_8">in </span><span class="_fadeIn_m1hgl_8">large‑</span><span class="_fadeIn_m1hgl_8">scale </span><span class="_fadeIn_m1hgl_8">software </span><span class="_fadeIn_m1hgl_8">and </span><span class="_fadeIn_m1hgl_8">systems‑</span><span class="_fadeIn_m1hgl_8">integration </span><span class="_fadeIn_m1hgl_8">projects </span><span class="_fadeIn_m1hgl_8">keeps </span><span class="_fadeIn_m1hgl_8">growing—</span><span class="_fadeIn_m1hgl_8">even </span><span class="_fadeIn_m1hgl_8">though </span><span class="_fadeIn_m1hgl_8">today’s </span><span class="_fadeIn_m1hgl_8">solutions </span><span class="_fadeIn_m1hgl_8">are </span><span class="_fadeIn_m1hgl_8">assembled </span><span class="_fadeIn_m1hgl_8">from </span><span class="_fadeIn_m1hgl_8">existing </span><span class="_fadeIn_m1hgl_8">components </span><span class="_fadeIn_m1hgl_8">rather </span><span class="_fadeIn_m1hgl_8">than </span><span class="_fadeIn_m1hgl_8">hand‑</span><span class="_fadeIn_m1hgl_8">coded </span><span class="_fadeIn_m1hgl_8">line‑</span><span class="_fadeIn_m1hgl_8">by‑</span><span class="_fadeIn_m1hgl_8">line—</span><span class="_fadeIn_m1hgl_8">because </span><span class="_fadeIn_m1hgl_8">the </span><strong data-start="198" data-end="249"><span class="_fadeIn_m1hgl_8">nature </span><span class="_fadeIn_m1hgl_8">of </span><span class="_fadeIn_m1hgl_8">the </span><span class="_fadeIn_m1hgl_8">work </span><span class="_fadeIn_m1hgl_8">has </span><span class="_fadeIn_m1hgl_8">changed, </span><span class="_fadeIn_m1hgl_8">not </span><span class="_fadeIn_m1hgl_8">disappeared</span></strong><span class="_fadeIn_m1hgl_8">. </span><span class="_fadeIn_m1hgl_8">Five </span><span class="_fadeIn_m1hgl_8">structural </span><span class="_fadeIn_m1hgl_8">forces </span><span class="_fadeIn_m1hgl_8">drive </span><span class="_fadeIn_m1hgl_8">this </span><span class="_fadeIn_m1hgl_8">trend:</span></p>
+<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
+Driver | Why it enlarges modern integration teams
+-- | --
+Systems complexity has moved “up the stack.” | In the 1980s a project team wrote and debugged a single monolithic codebase. Today they must orchestrate dozens of cloud services, APIs, vendor platforms, data pipelines, security layers, and compliance controls. The code volume may be lower, but the architectural surface area is far larger, demanding more specialized roles.
+Explosion of specialization. | Where one “programmer” once handled everything, modern delivery involves cloud engineers, SREs, DevOps, security architects, data scientists, UX researchers, privacy officers, FinOps analysts, and domain SMEs. Each specialty optimizes a narrow slice of the value chain.
+Regulatory and contractual obligations. | Financial, health‑care, and critical‑infrastructure sectors now impose stringent cybersecurity, privacy, audit, and reporting requirements. Meeting them adds governance, risk, and compliance (GRC) staff who did not exist in the 1980s.
+Agile / DevOps at scale. | Short release cycles require multiple parallel feature teams, each cross‑functional. Headcount rises because work is split for speed rather than serialized for economy.
+Globalization and vendor management. | Integrators now coordinate near‑shore/off‑shore vendors, SaaS providers, and open‑source communities. Managing contracts, SLAs, and integration touch‑points introduces product‑owner, vendor‑management, and integration‑architecture roles.
+
+</div></div><!--EndFragment-->
+</body>
+</html>
