@@ -219,7 +219,7 @@ Root Cause Summary | Complexity + time pressure + lack of centralized QA control
 </body>
 </html>
 
-# Factory Floor to Cloud Core: How Mass Production Evolved into Plug‑and‑Play Systems
+## Factory Floor to Cloud Core: How Mass Production Evolved into Plug‑and‑Play Systems
 
 
 A large, highly resourced Quality‑Assurance (QA) organization, by itself, does not guarantee a superior product. True quality is engineered into the design; QA’s role is to verify, not to create excellence.
@@ -230,7 +230,7 @@ Despite this modular landscape, project teams have grown even larger than they w
 
 Accordingly, QA skill sets must be redefined and re‑engineered to match today’s technologies and delivery models, focusing on proactive design assurance, intelligent automation, and risk‑based validation rather than traditional defect triage alone.
 
-# Why teams are growing in size? Is it really cheaper?
+## Why teams are growing in size? Is it really cheaper?
 
 
 
