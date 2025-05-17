@@ -346,9 +346,334 @@ disappeared</b>. Five structural forces drive this trend:</span></p>
 </table>
 
 <p class=MsoNormal><span lang=FR-CA>&nbsp;</span></p>
+</div>
+</body>
+</html>
+
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>Can Six</span></b><b><span
+style='font-size:13.5pt;font-family:"Arial",sans-serif'>&#8239;</span></b><b><span
+style='font-size:13.5pt;font-family:"Times New Roman",serif'>Sigma Work in an
+Agile, Sub&#8209;System&#8209;Oriented Software World?</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+font-family:"Times New Roman",serif'>Yes—but only when it is adapted, not
+transplanted.</span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'><br>
+Six&#8239;Sigma’s statistical&#8209;process&#8209;control roots came from
+repetitive, stable manufacturing lines. Modern Agile software delivery is
+exploratory, fast&#8209;changing, and largely intangible. The two mind&#8209;sets
+can coexist if you treat Six&#8239;Sigma as a <i>toolkit for reducing variation</i>
+in the <i>right</i> parts of the lifecycle rather than a heavyweight governance
+overlay.</span></p>
+
+<div class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Times New Roman",serif'>Where Six&#8239;Sigma <i>Adds</i> Value in
+Agile Sub&#8209;System Construction</span></b></p>
+
+<table class=MsoNormalTable border=0 cellspacing=3 cellpadding=0>
+ <thead>
+  <tr>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Agile
+   Context</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Six&#8239;Sigma
+   Contribution</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Why
+   It Fits</span></b></p>
+   </td>
+  </tr>
+ </thead>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Reusable
+  service/API teams</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Define “defect
+  opportunities” per interface call, measure DPMO, run DMAIC cycles</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Service
+  contracts are stable enough to benefit from statistical baselining.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>CI/CD pipelines</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Process
+  capability studies on build, test, and deploy steps</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Pipeline
+  failures are repetitive events; reducing variation cuts lead time and rework.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Incident &amp;
+  problem management (DevOps)</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Root&#8209;cause
+  analysis with 5&#8239;Whys, Fishbone, and FMEA</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Turns reactive
+  firefighting into data&#8209;driven prevention.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Automated
+  regression test suites</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Design of
+  Experiments (DOE) to optimize test coverage vs. runtime</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Moves beyond
+  anecdotal test trimming to quantifiable risk reduction.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Customer&#8209;facing
+  KPIs (e.g., page&#8209;load times)</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Statistical
+  process control charts</span></b><span style='font-size:12.0pt;font-family:
+  "Times New Roman",serif'> on latency, error rates, SLO breaches</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Provides an
+  early&#8209;warning system that complements Agile’s fast feedback loops.</span></p>
+  </td>
+ </tr>
+</table>
+
+<div class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Times New Roman",serif'>Where Six&#8239;Sigma <i>Doesn’t</i> Fit</span></b></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Emergent design spikes or prototypes</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'> – Variation
+     is expected; statistical control stifles creativity.</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Story&#8209;level estimation and
+     prioritization</span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+     – Lean/Agile flow metrics (cycle time, WIP) are lighter and faster.</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Rapid A/B experimentation</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'> – Hypothesis&#8209;driven
+     development already embeds its own statistical rigor.</span></li>
+</ol>
+
+<div class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Times New Roman",serif'>Adapting Six&#8239;Sigma for Agile Teams</span></b></p>
+
+<table class=MsoNormalTable border=0 cellspacing=3 cellpadding=0>
+ <thead>
+  <tr>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Classic
+   Six&#8239;Sigma</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Agile&#8209;Friendly
+   Reframe</span></b></p>
+   </td>
+  </tr>
+ </thead>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Lengthy DMAIC
+  projects (3&#8209;6&#8239;months)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Time&#8209;boxed
+  “DMAIC&#8209;lite” sprints</span></b><span style='font-size:12.0pt;
+  font-family:"Times New Roman",serif'> (1&#8209;2&#8239;weeks) focused on a
+  single pipeline bottleneck.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Black Belt
+  hierarchies</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Embedded “data
+  coach”</span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+  role inside each feature team; knowledge is shared, not centralized.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Heavy toll&#8209;gate
+  reviews</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Continuous
+  metrics dashboards</span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+  tied to Definition of Done/Ready.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Cost&#8209;of&#8209;quality
+  business cases</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Value&#8209;stream
+  mapping</span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+  that shows impact on lead time, customer satisfaction, and cloud spend.</span></p>
+  </td>
+ </tr>
+</table>
+
+<div class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>Practical Implementation Steps</span></b></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Start with the pipeline</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'>: map the
+     steps from code commit to production; collect baseline defect and wait&#8209;time
+     data.</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Pick one pain point</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'> (e.g., flaky
+     tests). Run a micro&#8209;DMAIC: <i>Define</i> failure, <i>Measure</i>
+     frequency, <i>Analyze</i> root cause, <i>Improve</i> with targeted fixes, <i>Control</i>
+     via dashboards.</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Automate data capture</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'> so charts
+     update every build; manual spreadsheets kill agility.</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Coach, don’t police</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'>: position
+     Six&#8239;Sigma tools as enablers that free developers from firefighting.</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Iterate</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'>: treat each
+     completed cycle as a retrospective; feed lessons into backlog grooming.</span></li>
+</ol>
+
+<div class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Times New Roman",serif'>Bottom Line</span></b></p>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-size:12.0pt;
+font-family:"Times New Roman",serif'>Six&#8239;Sigma is <b>applicable but not
+plug&#8209;and&#8209;play</b>. When you:</span></p>
+
+<ul type=disc>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Target repeatable, high&#8209;volume
+     activities</span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+     (pipelines, APIs, incident patterns)</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Shrink the cycles to match Agile
+     cadences</span></b></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Embed statistical thinking inside
+     DevOps automation</span></b></li>
+</ul>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-size:12.0pt;
+font-family:"Times New Roman",serif'>…you get the best of both worlds: <b>Agile
+speed with Six&#8239;Sigma rigor</b>—delivering subsystems that are fast to
+ship <i>and</i> measurably reliable.</span></p>
+
+<p class=MsoNormal><span lang=FR-CA>&nbsp;</span></p>
 
 </div>
 
 </body>
 
 </html>
+
