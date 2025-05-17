@@ -73,6 +73,6 @@ Root Cause Summary | Complexity + time pressure + lack of centralized QA control
 <blockquote>
 <p><strong>This was not a story of QA being maliciously or negligently eliminated.</strong> Rather, <strong>well-intentioned program managers and contractors made incremental decisions under time and political pressure</strong> that resulted in <strong>integration QA being squeezed out</strong> of the schedule.</p>
 </blockquote>
-<a href="https://www.cbc.ca/news/world/obamacare-website-glitches-linked-to-canadian-it-firm-1.1958948">Jry Carney</a>
+<a href="https://www.cbc.ca/news/world/obamacare-website-glitches-linked-to-canadian-it-firm-1.1958948">Jay Carney, Lorne Gorber</a>
 </body>
 </html>
