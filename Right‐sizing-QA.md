@@ -4,7 +4,7 @@
 <hr>
 <h2>🩺 CGI Federal and the Healthcare.gov Disaster (2013)</h2>
 <h3>📌 <strong>Background</strong></h3>
-[Background]<A HREF="https://www.washingtonpost.com/news/wonk/wp/2013/10/16/meet-cgi-federal-the-company-behind-the-botched-launch-of-healthcare-gov">[Background]</a>
+<a HREF="https://www.washingtonpost.com/news/wonk/wp/2013/10/16/meet-cgi-federal-the-company-behind-the-botched-launch-of-healthcare-gov">Background</a>
 <ul>
 <li>
 <p>CGI Federal was the main contractor responsible for developing Healthcare.gov, the federal health insurance exchange website mandated under the Affordable Care Act.</p>
