@@ -677,3 +677,313 @@ ship <i>and</i> measurably reliable.</span></p>
 
 </html>
 
+
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>Which test&#8209;process frameworks matter
+most in banking &amp; other highly regulated IT?</span></b></p>
+
+<table class=MsoNormalTable border=0 cellspacing=3 cellpadding=0>
+ <thead>
+  <tr>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Framework</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Typical
+   adoption in banking / finance</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Why
+   it fits (or doesn’t)</span></b></p>
+   </td>
+  </tr>
+ </thead>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>CMMI&#8209;DEV</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Very common</span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> among large
+  system&#8209;integrators that build or maintain core banking, payments, and
+  trading platforms. Tier&#8209;1 banks often require vendors to hold at least <b>CMMI
+  Level&#8239;3</b> certification.</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>• Covers the <i>entire</i>
+  SDLC—including verification &amp; validation, risk,&#8239;and supplier
+  management—aligning with regulatory expectations for traceability and
+  governance (e.g., FFIEC, EBA, MAS).• Recognized by auditors and global
+  regulators as evidence of “sound development practices.”</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>TMMi</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Growing use</span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> in banks and
+  insurance carriers—especially where QA is a distinct enterprise function or
+  shared service.</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>• Focuses
+  exclusively on the maturity of the <b>test</b> process, complementing DevOps
+  and agile transformations.• Maps cleanly onto CMMI structures, so firms
+  already at CMMI&nbsp;Level&#8239;3–5 adopt TMMi to deepen test governance
+  without re&#8209;engineering the whole SDLC model.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>TPI&#8239;Next</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Selective use</span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> in large
+  European banks and global insurers for targeted test&#8209;process tune&#8209;ups
+  or RFP benchmarks.</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>• Key&#8209;area
+  scorecards allow a bank to improve <i>one</i> weak spot (e.g., environment
+  management, test data) without committing to a multi&#8209;year maturity
+  program.• Less heavyweight than TMMi, but still carries industry
+  recognition—particularly in Dutch, German, and Nordic financial firms where
+  Sogeti (TPI’s steward) has a strong footprint.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>STEP</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Occasional</span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>—mostly in
+  organizations that emphasize <i>risk&#8209;based</i> test design (e.g., life&#8209;insurance
+  actuarial systems, health&#8209;care claims engines).</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>• Strong on
+  structured test&#8209;case derivation and traceability to risk scenarios,•
+  But narrower in scope and with fewer certified assessors, so adoption tends
+  to be team&#8209;level rather than enterprise&#8209;wide.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>CTP</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Rare</span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> in banking
+  today. Useful for quick diagnostics but seldom mandated by regulators or
+  RFPs.</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>• Lightweight
+  questionnaire is good for a pilot gap&#8209;analysis, yet most Tier&#8209;1
+  finance firms prefer a formal model (TMMi or CMMI) that auditors instantly
+  recognize.</span></p>
+  </td>
+ </tr>
+</table>
+
+<div class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+font-family:"Times New Roman",serif'>Sector&#8209;specific observations</span></b></p>
+
+<table class=MsoNormalTable border=0 cellspacing=3 cellpadding=0>
+ <thead>
+  <tr>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Sector</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Frameworks
+   most often cited by delivery teams &amp; RFPs</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Notes</span></b></p>
+   </td>
+  </tr>
+ </thead>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Retail &amp;
+  Corporate Banking</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>CMMI&#8209;DEV,
+  TMMi</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Core&#8209;banking
+  replacements, payments rails, ISO&#8239;20022 migrations—regulators expect
+  documented SDLC &amp; test maturity.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Capital Markets
+  / Trading</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>CMMI&#8209;DEV,
+  targeted TPI&#8239;Next areas</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Ultra&#8209;low&#8209;latency
+  and high&#8209;risk systems drive intense focus on environment control and
+  automation KPIs; firms cherry&#8209;pick TPI&#8239;Next “Automation” and
+  “Performance” key areas.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Insurance (Life
+  &amp; P&amp;C)</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>TPI&#8239;Next,
+  TMMi, STEP</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Policy&#8209;admin
+  vendors often market TPI&#8239;Next scores; actuarial model changes favor
+  STEP’s risk&#8209;based derivations.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Health&#8209;care
+  IT (HIPAA, NHS, etc.)</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>TMMi, STEP</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Compliance and
+  patient safety push for deep defect&#8209;prevention/traceability (TMMi) plus
+  risk&#8209;centric design (STEP).</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>FinTech &amp;
+  Digital&#8209;only banks</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Lean TMMi
+  mappings, ISO&#8239;/&#8239;IEC&#8239;29119, DevOps metrics</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Start&#8209;ups
+  avoid heavy CMMI audits but still align with TMMi practices, using automated
+  dashboards as evidence.</span></p>
+  </td>
+ </tr>
+</table>
+
+<div class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>Bottom line</span></b></p>
+
+<ol start=1 type=1>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>If you need one enterprise&#8209;grade
+     framework for a banking IT RFP, choose&#8239;CMMI&#8209;DEV</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'>—it’s the
+     most universally recognized by both regulators and procurement teams.</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Layer TMMi on top</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'> when the
+     focus is specifically on elevating <b>testing</b> maturity without re&#8209;boiling
+     the whole SDLC.</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>Use TPI&#8239;Next or STEP tactically</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'>—ideal for
+     specific improvement projects or regions where those models have local
+     traction.</span></li>
+ <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
+     font-family:"Times New Roman",serif'>CTP is mainly a quick&#8209;scan tool</span></b><span
+     style='font-size:12.0pt;font-family:"Times New Roman",serif'>; it rarely
+     appears in contractual or regulatory language for modern financial&#8209;services
+     projects.</span></li>
+</ol>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-size:12.0pt;
+font-family:"Times New Roman",serif'>Implementing any of these models
+successfully still depends on integrating their practices with continuous&#8209;delivery
+tooling and agile governance—key expectations in today’s banking industry.</span></p>
+
+<p class=MsoNormal><span lang=FR-CA>&nbsp;</span></p>
+
+</div>
+
+</body>
+
+</html>
+
