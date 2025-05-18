@@ -982,25 +982,132 @@ tooling and agile governance—key expectations in today’s banking industry.</
 <p class=MsoNormal><span lang=FR-CA>&nbsp;</span></p>
 
 </div>
-
 </body>
-
 </html>
 
 
-
 <html>
-<body>
-<!--StartFragment--><p data-start="0" data-end="276"><span class="_fadeIn_m1hgl_8">There’s </span><span class="_fadeIn_m1hgl_8">nothing </span><span class="_fadeIn_m1hgl_8">branded “</span><span class="_fadeIn_m1hgl_8">B‑</span><span class="_fadeIn_m1hgl_8">13 </span><span class="_fadeIn_m1hgl_8">certification,” </span><span class="_fadeIn_m1hgl_8">but </span><span class="_fadeIn_m1hgl_8">several </span><span class="_fadeIn_m1hgl_8">Canadian </span><span class="_fadeIn_m1hgl_8">and </span><span class="_fadeIn_m1hgl_8">global </span><span class="_fadeIn_m1hgl_8">programs </span><span class="_fadeIn_m1hgl_8">now </span><span class="_fadeIn_m1hgl_8">map </span><span class="_fadeIn_m1hgl_8">their </span><span class="_fadeIn_m1hgl_8">content </span><span class="_fadeIn_m1hgl_8">to OSFI Guideline B‑</span><span class="_fadeIn_m1hgl_8">13 </span><span class="_fadeIn_m1hgl_8">because </span><span class="_fadeIn_m1hgl_8">FRFIs </span><span class="_fadeIn_m1hgl_8">need </span><span class="_fadeIn_m1hgl_8">staff </span><span class="_fadeIn_m1hgl_8">who </span><span class="_fadeIn_m1hgl_8">can </span><span class="_fadeIn_m1hgl_8">prove </span><span class="_fadeIn_m1hgl_8">competence </span><span class="_fadeIn_m1hgl_8">in </span><span class="_fadeIn_m1hgl_8">its </span><span class="_fadeIn_m1hgl_8">six </span><span class="_fadeIn_m1hgl_8">pillars (</span><span class="_fadeIn_m1hgl_8">governance, </span><span class="_fadeIn_m1hgl_8">ops, </span><span class="_fadeIn_m1hgl_8">cyber, </span><span class="_fadeIn_m1hgl_8">third‑</span><span class="_fadeIn_m1hgl_8">party, </span><span class="_fadeIn_m1hgl_8">resilience, </span><span class="_fadeIn_m1hgl_8">reporting). </span><span class="_fadeIn_m1hgl_8">Good </span><span class="_fadeIn_m1hgl_8">options:</span></p>
-<h3 data-start="278" data-end="332"><span class="_fadeIn_m1hgl_8">1. </span><span class="_fadeIn_m1hgl_8">Short </span><span class="_fadeIn_m1hgl_8">professional </span><span class="_fadeIn_m1hgl_8">certificates (</span><span class="_fadeIn_m1hgl_8">fastest </span><span class="_fadeIn_m1hgl_8">route)</span></h3>
-<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
-Provider | Credential | Why it fits B‑13
--- | -- | --
-ISACA (Toronto + Ottawa chapters) | CSX‑P (Cybersecurity Practitioner) or the shorter IT Risk Fundamentals Cert. | Modules reference OSFI B‑13, plus COBIT & NIST; strong on governance, risk, and ops.
-(ISC)² | CC (Certified in Cybersecurity) + CISSP domains | Widely recognized; training partners in Canada explicitly cross‑walk the eight CISSP domains to B‑13 controls.
-Global Association of Risk Professionals (GARP) | Foundations in Operational Risk micro‑certificate | Canadian banks use it to demonstrate staff awareness of B‑13 Sections 2 & 5 (tech ops & resilience).
 
-<div class="sticky end-(--thread-content-margin) h-0 self-end select-none"><div class="absolute end-0 flex items-end"><span class="" data-state="closed"><button class="bg-token-bg-primary hover:bg-token-bg-tertiary text-token-text-secondary my-1 rounded-sm p-1 transition-opacity group-[:not(:hover):not(:focus-within)]:pointer-events-none group-[:not(:hover):not(:focus-within)]:opacity-0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-md-heavy"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg></button></span></div></div></div></div>
-<p data-start="1042" data-end="1168"><span class="_fadeIn_m1hgl_8">Most </span><span class="_fadeIn_m1hgl_8">run </span><span class="_fadeIn_m1hgl_8">3‑ </span><span class="_fadeIn_m1hgl_8">to 5‑</span><span class="_fadeIn_m1hgl_8">day </span><span class="_fadeIn_m1hgl_8">bootcamps </span><span class="_fadeIn_m1hgl_8">or </span><span class="_fadeIn_m1hgl_8">self‑</span><span class="_fadeIn_m1hgl_8">paced </span><span class="_fadeIn_m1hgl_8">online </span><span class="_fadeIn_m1hgl_8">modules </span><span class="_fadeIn_m1hgl_8">and </span><span class="_fadeIn_m1hgl_8">give </span><span class="_fadeIn_m1hgl_8">you </span><span class="_fadeIn_m1hgl_8">a </span><span class="_fadeIn_m1hgl_8">completion </span><span class="_fadeIn_m1hgl_8">certificate </span><span class="_fadeIn_m1hgl_8">you </span><span class="_fadeIn_m1hgl_8">can </span><span class="_fadeIn_m1hgl_8">show </span><span class="_fadeIn_m1hgl_8">OSFI </span><span class="_fadeIn_m1hgl_8">examiners.</span></p><!--EndFragment-->
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+</head>
+
+<body lang=EN-US link="#467886" vlink="#96607D" style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-size:12.0pt;
+font-family:"Times New Roman",serif'>There’s nothing branded “B&#8209;13
+certification,” but several Canadian and global programs now map their content
+to</span><span style='font-size:12.0pt;font-family:"Arial",sans-serif'>&#8239;</span><span
+style='font-size:12.0pt;font-family:"Times New Roman",serif'>OSFI</span><span
+style='font-size:12.0pt;font-family:"Arial",sans-serif'>&#8239;</span><span
+style='font-size:12.0pt;font-family:"Times New Roman",serif'>Guideline</span><span
+style='font-size:12.0pt;font-family:"Arial",sans-serif'>&#8239;</span><span
+style='font-size:12.0pt;font-family:"Times New Roman",serif'>B&#8209;13 because
+FRFIs need staff who can prove competence in its six pillars (governance, ops,
+cyber, third&#8209;party, resilience, reporting). Good options:</span></p>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Times New Roman",serif'>1. Short professional certificates
+(fastest route)</span></b></p>
+
+<table class=MsoNormalTable border=0 cellspacing=3 cellpadding=0>
+ <thead>
+  <tr>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Provider</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Credential</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Why
+   it fits B&#8209;13</span></b></p>
+   </td>
+  </tr>
+ </thead>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>ISACA</span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> (Toronto + <a
+  href="https://ca.linkedin.com/company/isaca-ottawa-valley-chapter">Ottawa
+  chapter</a>s)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'><a
+  href="https://www.isaca.org/credentialing/csx-p">CSX&#8209;P (Cybersecurity
+  Practitioner)</a></span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+  or <a
+  href="https://www.sans.org/mlp/online-cybersecurity-training-community/?utm_source=Google&amp;utm_source=Google&amp;utm_medium=CPC&amp;utm_medium=CPC&amp;utm_content=15756617971-140265050108-572574055168&amp;utm_content=15756617971-140265050108-572574055168&amp;utm_term=study%20for%20cyber%20security&amp;utm_term=study%20for%20cyber%20security&amp;utm_campaign=Join_Community&amp;utm_type=Global_Campaign&amp;utm_goal=Community_Growth&amp;utm_rDetail=NA&amp;gad_source=1&amp;gad_campaignid=15756617971&amp;gclid=Cj0KCQjwiqbBBhCAARIsAJSfZkZmwRyfzo7gCtVR0bsDgyTcJg5MpFbLYeb2r05vEZX2JzJiMKPRTAcaAlnqEALw_wcB">the
+  shorter</a> <b><a
+  href="https://www.isaca.org/credentialing/it-risk-fundamentals-certificate">IT
+  Risk Fundamentals Cert.</a></b></span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Modules
+  reference OSFI B&#8209;13, plus COBIT &amp; NIST; strong on governance, risk,
+  and ops.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>(ISC)²</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>CC (<a
+  href="https://www.isc2.org/certifications/cc">Certified in Cybersecurity</a>)</span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> + <b><a
+  href="https://www.itgovernance.co.uk/blog/the-8-cissp-domains-explained">CISSP<span
+  style='font-weight:normal'> domains</span></a></b></span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Widely recognized;
+  training partners in Canada explicitly cross&#8209;walk the eight CISSP
+  domains to B&#8209;13 controls.</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Global
+  Association of Risk Professionals (GARP)</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Foundations in
+  Operational Risk</span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+  <a href="https://www.garp.org/frm">micro&#8209;certificate</a>(FOR)  or even <a
+  href="https://www.garp.org/scr">SCR</a></span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Canadian banks
+  use it to demonstrate staff awareness of B&#8209;13 Sections&#8239;2
+  &amp;&#8239;5 (tech ops &amp; resilience).</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='line-height:normal'><span style='font-size:12.0pt;
+font-family:"Times New Roman",serif'>Most run 3&#8209; to&#8239;5&#8209;day
+bootcamps or self&#8209;paced online modules and give you a completion
+certificate you can show OSFI examiners.</span></p>
+
+<p class=MsoNormal><span lang=FR-CA>&nbsp;</span></p>
+
+</div>
+
 </body>
+
 </html>
