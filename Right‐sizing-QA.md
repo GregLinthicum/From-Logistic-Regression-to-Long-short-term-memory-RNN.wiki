@@ -3,15 +3,9 @@
 
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
-
 </head>
-
 <body lang=EN-US style='word-wrap:break-word'>
-
 <div class=WordSection1>
-
-<p class=MsoNormal>Digital transformation era Testing:</p>
-
 <p class=MsoNormal style='line-height:normal'><span style='font-size:12.0pt;
 font-family:"Times New Roman",serif'>In today’s</span><span style='font-size:
 12.0pt;font-family:"Arial",sans-serif'>&#8239;</span><span style='font-size:
