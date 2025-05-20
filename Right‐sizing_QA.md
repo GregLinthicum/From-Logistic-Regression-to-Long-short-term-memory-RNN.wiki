@@ -148,7 +148,7 @@ font-family:"Times New Roman",serif'>Where to spend QA energy &amp; headcount</s
      style='font-size:12.0pt;font-family:"Times New Roman",serif'><br>
      *&#8239;Game&#8209;day scripts, latency/failover thresholds, capacity
      fuzzing.<br>
-     *&#8239;Use of tools like Litmus or Gremlin integrated into CI/CD.</span></li>
+     *&#8239;Use of tools like Litmus or Gremlin integrated into CI/CD.</span> ou Chaos Mesh</li>
  <li class=MsoNormal style='line-height:normal'><b><span style='font-size:12.0pt;
      font-family:"Times New Roman",serif'>Thin UI / end&#8209;to&#8209;end
      smoke (5&#8239;% or less)</span></b><span style='font-size:12.0pt;
