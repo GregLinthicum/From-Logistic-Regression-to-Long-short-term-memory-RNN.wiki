@@ -125,7 +125,7 @@
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>Polarion
-  REQUIREMENTS<br> Automotive, Medical, Aerospace</span></b></p>
+  REQUIREMENTS<br><br> Automotive, Medical, Aerospace</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
@@ -162,7 +162,7 @@
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>Modern
-  Requirements <br> IT, Finance, Healthcare</span></b></p>
+  Requirements <br><br> IT, Finance, Healthcare</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
@@ -198,7 +198,7 @@
  <tr>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
-  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Visure</span></b></p>
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Visure <br><BR>Aerospace, Automotive, Medical</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
