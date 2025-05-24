@@ -162,7 +162,7 @@
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>Modern
-  Requirements</span></b></p>
+  Requirements <br> IT, Finance, Healthcare</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
