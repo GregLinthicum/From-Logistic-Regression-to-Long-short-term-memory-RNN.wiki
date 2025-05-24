@@ -82,7 +82,7 @@
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>SOX, PCI DSS,
-  HIPAA, ISO/IEC 27001, NIST SP 800-53, GDPR</span></p>
+  HIPAA, ISO/IEC 27001, NIST SP 800-53, GDPR, DO-178C, DO-254, ISO 26262, IEC 62304, ISO 13485, CMMC, FedRAMP, FISMA</span></p>
   </td>
  </tr>
  <tr>
@@ -118,7 +118,7 @@
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>SOC 2 Type 2,
-  ISO/IEC 27001, HIPAA, GDPR</span></p>
+  ISO/IEC 27001, ISO 13485, IEC 62304, ISO 26262, DO-178C, GDPR, HIPAA, GDPR, </span></p>
   </td>
  </tr>
  <tr>
