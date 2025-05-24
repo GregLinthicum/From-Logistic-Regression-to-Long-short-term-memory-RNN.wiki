@@ -271,7 +271,7 @@
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>Helix RM
-  (Perforce)<be><br>IT, Software Development</span></b></p>
+  (Perforce)<br><br>IT, Software Development</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
@@ -306,7 +306,7 @@
  <tr>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
-  style='font-size:12.0pt;font-family:"Times New Roman",serif'>SpiraTeam</span></b></p>
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>SpiraTeam<br><br>IT, Software Development</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
@@ -342,7 +342,7 @@
  <tr>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
-  style='font-size:12.0pt;font-family:"Times New Roman",serif'>In-Step BLUE</span></b></p>
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>In-Step BLUE<br><br>IT, Software Development</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
@@ -378,7 +378,7 @@
  <tr>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
-  style='font-size:12.0pt;font-family:"Times New Roman",serif'>ReqView</span></b></p>
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>ReqView<br><br>IT, Software Development</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
@@ -414,7 +414,7 @@
  <tr>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
-  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Tuleap</span></b></p>
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Tuleap<br><br>IT, Software Development</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
@@ -449,7 +449,7 @@
  <tr>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
-  style='font-size:12.0pt;font-family:"Times New Roman",serif'>RTM by Deviniti</span></b></p>
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>RTM by Deviniti<br><br>IT, Software Development</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
@@ -485,7 +485,7 @@
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>Requirements
-  Yogi (RY)</span></b></p>
+  Yogi (RY)<br><br>IT, Software Development</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
@@ -520,7 +520,7 @@
  <tr>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
-  style='font-size:12.0pt;font-family:"Times New Roman",serif'>RadBee RM</span></b></p>
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>RadBee RM<br><br>IT, Software Development</span></b></p>
   </td>
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
