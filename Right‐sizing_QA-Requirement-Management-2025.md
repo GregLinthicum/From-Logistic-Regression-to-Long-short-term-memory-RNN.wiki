@@ -155,7 +155,7 @@
   <td style='padding:.75pt .75pt .75pt .75pt'>
   <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
   style='font-size:12.0pt;font-family:"Times New Roman",serif'>ISO/IEC 27001,
-  ISO 26262, IEC 62304, DO-178C, DO-254</span></p>
+  ISO 26262, IEC 62304, DO-178C, DO-254, ISO 26262, IEC 62304, ISO 13485, DO-178C, GDPR</span></p>
   </td>
  </tr>
  <tr>
