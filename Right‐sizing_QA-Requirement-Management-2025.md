@@ -1319,3 +1319,501 @@ not open-source community models.</p>
 </body>
 </html>
 
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:18.0pt;
+font-family:"Segoe UI Emoji",sans-serif'>&#9989;</span></b><b><span
+style='font-size:18.0pt;font-family:"Times New Roman",serif'> Requirement
+Quality Assurance Tools</span></b></p>
+
+<table class=MsoNormalTable border=0 cellspacing=3 cellpadding=0 width=1960
+ style='width:1470.3pt'>
+ <thead>
+  <tr style='height:13.6pt'>
+   <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+   height:13.6pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Tool
+   / System</span></b></p>
+   </td>
+   <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+   height:13.6pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Strengths</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt;height:13.6pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>License</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt;height:13.6pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Origin</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt;height:13.6pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Input
+   Data Source</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt;height:13.6pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Usually
+   Integrated With</span></b></p>
+   </td>
+  </tr>
+ </thead>
+ <tr style='height:14.5pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>QuARS </span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>  (rule based)</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Ambiguity
+  detection, structure checks</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Open source
+  (GPL)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127470;&#127481;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Italy</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Plain text,
+  Word, structured input</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Standalone, or
+  Eclipse-based tools</span></p>
+  </td>
+ </tr>
+ <tr style='height:14.5pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>RELab  </span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>(Academic / Rule
+  engine )</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Rule checks
+  based on ISO 29148</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Academic</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127465;&#127466;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Germany</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Structured text,
+  Word, CSV</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Custom setups,
+  student projects</span></p>
+  </td>
+ </tr>
+ <tr style='height:14.5pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>EARS Quality
+  Assistant </span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>(Pattern/template
+  )</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Pattern matching
+  for clarity</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Freemium /
+  Academic</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127468;&#127463;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> UK</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Requirements
+  written in EARS</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>IBM DOORS,
+  custom Word plugins</span></p>
+  </td>
+ </tr>
+ <tr style='height:15.4pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>RQA – Quality
+  Studio</span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+  (Model + rule-based )</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Full
+  ISO/IIBA/NASA quality metrics</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Commercial</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127466;&#127480;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Spain</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Word, Excel,
+  ReqIF, IBM DOORS</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>IBM DOORS,
+  Polarion, Simulink, ReqIF</span></p>
+  </td>
+ </tr>
+ <tr style='height:14.5pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>IQ-RM  ( </span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>rule based)</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Grammar,
+  ambiguity, linguistic QA</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Commercial</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127465;&#127466;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Germany</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Word, XML, ReqIF</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>IBM DOORS,
+  Enterprise Architect, ReqIF</span></p>
+  </td>
+ </tr>
+ <tr style='height:14.5pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Requirements
+  Quality Checker (ERQC)</span></b><span style='font-size:12.0pt;font-family:
+  "Times New Roman",serif'> (Adds rule-based QA capabilities to ReqIF )</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Rule-based QA
+  for ReqIF</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Open source</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127465;&#127466;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Germany</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>ReqIF (Eclipse
+  RMF based)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>ReqIF.accord /
+  ProR / RMF</span></p>
+  </td>
+ </tr>
+ <tr style='height:14.5pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>T-Reqs NLP
+  Toolkit </span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'> (NLP/ML
+  )</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>NLP to find
+  vague or inconsistent statements</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Open-source
+  scripts (partial)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127480;&#127466;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Sweden</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Markdown, Git
+  repo, text</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>GitHub, GitLab</span></p>
+  </td>
+ </tr>
+ <tr style='height:15.4pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>NLRE</span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> (Academic) (NLP/ML
+  )</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>NLP-based
+  classification (ambiguous/vague)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Research-only</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127470;&#127475;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> India</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Text, CSV, or UI
+  input</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Standalone,
+  Jupyter, or scripts</span></p>
+  </td>
+ </tr>
+ <tr style='height:14.5pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>ProR / RMF  </span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>(Formalization +
+  traceability )</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Completeness,
+  formal structuring</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Open source</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127465;&#127466;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Germany</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>ReqIF</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Eclipse-based
+  ReqIF tools</span></p>
+  </td>
+ </tr>
+ <tr style='height:14.5pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Rodin (Event-B) 
+  </span></b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>(Formal
+  methods )</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Formal proofs
+  and modeling</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Open source</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127467;&#127479;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> France</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Event-B models,
+  formal specs</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>SysML tools,
+  modeling environments</span></p>
+  </td>
+ </tr>
+ <tr style='height:14.5pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Alloy Analyzer</span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> (Model checking
+  )</span></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Formal model
+  checker</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Open source</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127482;&#127480;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> USA</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Alloy spec
+  language</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:14.5pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Custom Java,
+  model-based toolchains</span></p>
+  </td>
+ </tr>
+ <tr style='height:15.4pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Z/EVES</span></b></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Formal spec
+  validator (Z method)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Open source
+  (legacy)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127464;&#127462;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Canada</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Z notation specs</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Academic &amp;
+  legacy projects</span></p>
+  </td>
+ </tr>
+ <tr style='height:15.4pt'>
+  <td width=595 style='width:446.55pt;padding:.75pt .75pt .75pt .75pt;
+  height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>ChatGPT/LLM QA
+  Scripts</span></b></p>
+  </td>
+  <td width=230 style='width:172.25pt;padding:.75pt .75pt .75pt .75pt;
+  height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Clarity,
+  testability, ambiguity (via prompt)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Custom / varies</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127757;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Global</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Markdown, CSV,
+  text, JSON</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt;height:15.4pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>GitHub Issues,
+  Notion, Docs, Excel</span></p>
+  </td>
+ </tr>
+</table>
+<div class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+
+<hr size=2 width="100%" align=center>
+</span></div>
+<p class=MsoNormal><span lang=FR-CA>&nbsp;</span></p>
+</div>
+</body>
+</html>
