@@ -2138,3 +2138,348 @@ line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",
 </div>
 </body>
 </html>
+
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<div class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p class=MsoNormal style='line-height:normal'><b><span style='font-size:13.5pt;
+font-family:"Segoe UI Emoji",sans-serif'>&#129520;</span></b><b><span
+style='font-size:13.5pt;font-family:"Times New Roman",serif'> Gherkin QA Tools
+– Integration-Level Focus, Origins, and Regulated Use</span></b></p>
+
+<table class=MsoNormalTable border=0 cellspacing=3 cellpadding=0>
+ <thead>
+  <tr>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Tool
+   / Framework</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Capabilities
+   Beyond Single Gherkin Statement</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Country
+   of Origin / Maintainers</span></b></p>
+   </td>
+   <td style='padding:.75pt .75pt .75pt .75pt'>
+   <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+   line-height:normal'><b><span style='font-size:12.0pt;font-family:"Times New Roman",serif'>Eligible
+   for Regulated Sector Use?</span></b></p>
+   </td>
+  </tr>
+ </thead>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Gherkin Slicer</span></b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> (Academic)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Scenario slicing
+  and redundancy detection across feature files</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127468;&#127463;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> United Kingdom
+  – University College London (UCL)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9989;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Yes, academic
+  tool used in regulated context research</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>TIDY Gherkin /
+  SmartBear</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Organizational
+  QA, tag consistency, step formatting</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127482;&#127480;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> USA – SmartBear
+  (Cucumber maintainers)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9888;&#65039;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Mostly
+  UI/formatting; not certified but used in regulated firms</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>LivingDoc
+  (SpecFlow)</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Coverage across
+  features, missing/duplicate steps, tag visual QA</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127464;&#127469;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Switzerland –
+  SpecFlow by Tricentis</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9989;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Yes, widely
+  used in healthcare, banking, insurance</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Gauge + Taiko</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Modular
+  scenarios, pluggable for multi-feature reasoning</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127470;&#127475;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> India –
+  ThoughtWorks</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9989;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Yes, depending
+  on team implementation and extension quality</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Cucumber JSON
+  Analysis (Custom)</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Custom pipelines
+  to analyze aggregated cucumber.json across projects</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Varies – USA,
+  UK, Germany (often internal tools)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9989;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Yes, with
+  internal compliance checks</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Custom NLP-based
+  Analysis</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Semantic
+  comparison of Gherkin scenarios to detect contradiction, redundancy</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127464;&#127462;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Canada –
+  University of Ottawa; </span><span style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127473;&#127482;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Luxembourg –
+  UniLux</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9989;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Yes,
+  demonstrated in safety-critical &amp; regulated domains</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Gherkin Spec
+  Explorer</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Converts Gherkin
+  to model-based test structures for global scenario coherence</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127474;&#127481;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Malta –
+  University of Malta (Research prototype)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9888;&#65039;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Prototype;
+  would need further validation for regulated use</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Behave Linter</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Syntax &amp;
+  implementation consistency for Python/Behave Gherkin</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127482;&#127480;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> USA – Open
+  Source Community (Python ecosystem)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9888;&#65039;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Not
+  industry-certified but often used in compliance setups</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Pickles</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Living
+  documentation and unimplemented/missing steps</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127475;&#127476;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Norway – Open
+  Source (GitHub: picklesdoc)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9989;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Yes, when
+  paired with audit-friendly pipelines</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Gherkin Lint
+  (gherkin-lint)</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Rule-based
+  analysis (ambiguity, DRY, formatting, etc.)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127468;&#127463;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> UK / </span><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127470;&#127475;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> India – Node.js
+  OSS maintainers</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9989;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Yes, often
+  embedded in regulated QA pipelines</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>CukeSniffer</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Smell detection,
+  anti-pattern detection in Gherkin for Ruby/Cucumber</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127475;&#127487;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> New Zealand –
+  Community (GitHub: r3m0t)</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9888;&#65039;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Suitable with
+  team governance; not standalone certified</span></p>
+  </td>
+ </tr>
+ <tr>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><b><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>TestQuality.io</span></b></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'>Scenario
+  coverage tracking, traceability, import QA</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#127482;&#127480;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> USA –
+  TestQuality / PractiTest</span></p>
+  </td>
+  <td style='padding:.75pt .75pt .75pt .75pt'>
+  <p class=MsoNormal style='margin-bottom:0in;line-height:normal'><span
+  style='font-size:12.0pt;font-family:"Segoe UI Emoji",sans-serif'>&#9989;</span><span
+  style='font-size:12.0pt;font-family:"Times New Roman",serif'> Yes, positioned
+  for regulated test case management</span></p>
+  </td>
+ </tr>
+</table>
+<p class=MsoNormal>&nbsp;</p>
+</div>
+</body>
+</html>
+
