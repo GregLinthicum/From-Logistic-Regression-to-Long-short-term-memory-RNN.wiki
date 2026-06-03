@@ -41,6 +41,19 @@
 * SAP uses a multi‑model strategy, similar to Salesforce Einstein
 * SAP has a formal partnership with Microsoft to integrate: GPT‑4, GPT‑4 Turbo, GPT‑4o, Other Azure OpenAI models
 * SAP supports Anthropic Claude models for: Enterprise reasoning, Document understanding, Knowledge extraction
+* SAP AI Core can host: HuggingFace models, Custom enterprise models, Third‑party LLMs
+
+### IBM ( watsonx.ai → LLM hosting + Granite models )
+### IBM does not compete with SAP, Salesforce, Oracle, or Dynamics. Instead, IBM positions itself as: 
+* The AI + governance layer that works across whatever systems you already use.
+This means Granite models are not in conflict with SAP Joule, Salesforce Einstein, Dynamics Copilot, or Oracle Fusion AI. They are adjacent, not competing.
+#### IBM’s core offerings:
+* watsonx.ai → LLM hosting + Granite models
+* watsonx.data → data lakehouse
+* watsonx.governance → AI governance, risk, compliance
+* watsonx Assistant → chatbot builder
+* watsonx Orchestrate → workflow automation
+* watsonx Code Assistant → code modernization (COBOL, Z/OS, Ansible)
 
 
 
