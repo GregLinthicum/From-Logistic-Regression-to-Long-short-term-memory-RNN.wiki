@@ -83,7 +83,7 @@ Is IBM trying to make Granite the “default choice”? Yes — but only in regu
 
 ### Oracle
 ### Oracle Fusion Cloud “AI Assistants”  - Oracle uses a multi‑model strategy, similar to Salesforce and SAP.
-* Cohere <img src="https://upload.wikimedia.org/wikipedia/en/c/cf/Flag_of_Canada.svg" width="20">  models (primary partner)
+* [Cohere](https://cohere.com/about) <img src="https://upload.wikimedia.org/wikipedia/en/c/cf/Flag_of_Canada.svg" width="20">  models (primary partner)
 > 1. * Cohere Command (general-purpose LLM)
 > 1. * Cohere Embed (embeddings)
 > 1. * Cohere Rerank
