@@ -1,4 +1,9 @@
 ## AI in QA
+### **QA‑relevant AI stack for:**
+>> 1. * SAP (Joule)
+>> 1. * Oracle Fusion (OCI Generative AI)
+>> 1. * Microsoft Dynamics 365 (Copilot)
+>> 1. * Salesforce (Einstein)
 
 ### GitGub Family:
 ### GitHub Copilot (Inline Autocomplete)
