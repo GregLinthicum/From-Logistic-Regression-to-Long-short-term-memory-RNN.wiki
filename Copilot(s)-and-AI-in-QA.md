@@ -68,7 +68,19 @@ Is IBM trying to make Granite the “default choice”? Yes — but only in regu
 * Mistral models, OCI supports:
 > 1. * Mistral 7B
 > 1. * Mixtral 8x7B
-
+* Oracle’s own models
+* Oracle has internal models for:
+> 1. * forecasting
+> 1. * anomaly detection
+> 1. * supply chain optimization
+> 1. * financial risk scoring
+* Customer-provided models
+### Oracle’s AI Assistant (Copilot-equivalent)
+* Oracle Fusion ERP AI Assistant
+* Oracle Fusion Sales AI Assistant
+* Oracle Fusion Service AI Assistant
+* Oracle Fusion HCM AI Assistant
+* Oracle Fusion SCM AI Assistant
 
 
 
