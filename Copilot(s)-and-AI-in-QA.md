@@ -56,5 +56,15 @@ This means Granite models are not in conflict with SAP Joule, Salesforce Einstei
 * watsonx Code Assistant → code modernization (COBOL, Z/OS, Ansible)
 Is IBM trying to make Granite the “default choice”? Yes — but only in regulated industries
 
+### Oracle
+### Oracle Fusion Cloud “AI Assistants”  - Oracle uses a multi‑model strategy, similar to Salesforce and SAP.
+* Cohere models (primary partner)
+> 1. * Cohere Command (general-purpose LLM)
+> 1. * Cohere Embed (embeddings)
+> 1. * Cohere Rerank
+
+
+
+
 
 
