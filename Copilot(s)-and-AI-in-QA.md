@@ -1,9 +1,20 @@
 ## AI in QA
-### **QA‑relevant AI stack for:**
+
+### **QA‑relevant AI stack for target platform:**
 >> 1. * SAP (Joule)
 >> 1. * Oracle Fusion (OCI Generative AI)
 >> 1. * Microsoft Dynamics 365 (Copilot)
 >> 1. * Salesforce (Einstein)
+
+### **QA‑relevant AI stack for Pipeline:**
+>> 1. * GitHub Actions - GitHub Copilot for CI (OpeenAI)
+>> 1. * GitLab CI/CD - GitLab Duo (open‑source LLMs (Llama, Mistral) + GitLab fine‑tuning)
+>> 1. * Jenkins - Optional plugins using open‑source LLMs (Llama, Mistral)
+>> 1. * Azure DevOps Pipelines - Microsoft Copilot for Azure DevOps (OpenAI GPT‑4/4o + Microsoft Ph)
+>> 1. * CircleCI - CircleCI AI  (OpeenAI)
+
+
+
 
 ### GitGub Family:
 ### GitHub Copilot (Inline Autocomplete)
