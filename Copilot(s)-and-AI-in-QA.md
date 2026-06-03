@@ -39,16 +39,8 @@
 ### SAP
 ### SAP Joule (SAP’s AI Assistant)
 * SAP uses a multi‑model strategy, similar to Salesforce Einstein
-* SAP has a formal partnership with Microsoft to integrate:
-GPT‑4
-GPT‑4 Turbo
-GPT‑4o
-Other Azure OpenAI models
-Anthropic Claude models
-* SAP supports Claude models for:
-Enterprise reasoning
-Document understanding
-Knowledge extraction
+* SAP has a formal partnership with Microsoft to integrate: GPT‑4, GPT‑4 Turbo, GPT‑4o, Other Azure OpenAI models
+* SAP supports Anthropic Claude models for: Enterprise reasoning, Document understanding, Knowledge extraction
 
 
 
