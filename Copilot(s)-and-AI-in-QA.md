@@ -71,6 +71,7 @@
 ### IBM does not compete with SAP, Salesforce, Oracle, or Dynamics. Instead, IBM positions itself as: 
 * The AI + governance layer that works across whatever systems you already use.
 This means Granite models are not in conflict with SAP Joule, Salesforce Einstein, Dynamics Copilot, or Oracle Fusion AI. They are adjacent, not competing.
+
 #### IBM’s core offerings:
 * watsonx.ai → LLM hosting + Granite models
 * watsonx.data → data lakehouse
@@ -82,7 +83,7 @@ Is IBM trying to make Granite the “default choice”? Yes — but only in regu
 
 ### Oracle
 ### Oracle Fusion Cloud “AI Assistants”  - Oracle uses a multi‑model strategy, similar to Salesforce and SAP.
-* Cohere models (primary partner)
+* Cohere CA models (primary partner)
 > 1. * Cohere Command (general-purpose LLM)
 > 1. * Cohere Embed (embeddings)
 > 1. * Cohere Rerank
