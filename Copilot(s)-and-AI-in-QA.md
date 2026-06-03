@@ -65,6 +65,9 @@ Is IBM trying to make Granite the “default choice”? Yes — but only in regu
 * Meta Llama models, OCI also hosts:
 > 1. * Llama 2
 > 1. * Llama 3
+* Mistral models, OCI supports:
+> 1. * Mistral 7B
+> 1. * Mixtral 8x7B
 
 
 
