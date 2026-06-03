@@ -1,4 +1,13 @@
 AI in QA
 
 ### GitHub Copilot (Inline Autocomplete)
-* code suggest as you type inside VS Code, JetBrains, or [Neovim](https://neovim.io/)
+* Code suggest as you type inside VS Code, JetBrains, or [Neovim](https://neovim.io/)
+### GitHub Copilot Chat (IDE Chat Panel)
+* VS Code, JetBrains
+### GitHub Copilot Workspace (Browser-based IDE)
+* Not tied to VS Code; runs in the browser; More “agentic” than inline or Chat
+### GitHub Copilot in Visual Studio (not VS Code)
+* Visual Studio 2022 for C#, C++, .NET.
+### GitHub Copilot CLI
+### GitHub Copilot for Pull Requests
+
