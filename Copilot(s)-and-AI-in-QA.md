@@ -54,7 +54,8 @@ This means Granite models are not in conflict with SAP Joule, Salesforce Einstei
 * watsonx Assistant → chatbot builder
 * watsonx Orchestrate → workflow automation
 * watsonx Code Assistant → code modernization (COBOL, Z/OS, Ansible)
-
+- Is IBM trying to make Granite the “default choice”?
+✔ Yes — but only in regulated industries
 
 
 
