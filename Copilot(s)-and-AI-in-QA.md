@@ -1,6 +1,6 @@
 ## AI in QA
 
-* GitGub
+### GitGub Family:
 ### GitHub Copilot (Inline Autocomplete)
 * Code suggest as you type inside VS Code, JetBrains, or [Neovim](https://neovim.io/)
 ### GitHub Copilot Chat (IDE Chat Panel)
@@ -13,6 +13,6 @@
 ### GitHub Copilot for Pull Requests
 ### GitHub Copilot for Docs 
 
-* Microsoft 365 Copilot Famil
+### Microsoft 365 Copilot Family
 ### M365 Copilot Agent
 * Microsoft 365 apps (Outlook, Teams, Word, Excel, PowerPoint, Loop)
