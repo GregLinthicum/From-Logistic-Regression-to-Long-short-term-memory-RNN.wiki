@@ -16,3 +16,12 @@
 ### Microsoft 365 Copilot Family
 ### M365 Copilot Agent
 * Microsoft 365 apps (Outlook, Teams, Word, Excel, PowerPoint, Loop)
+
+### Dynamics 365 Copilot Family (Business Apps)
+* Copilot for Dynamics 365 Sales
+* Copilot for Dynamics 365 Customer Service
+* Copilot for Dynamics 365 Finance
+* Copilot for Dynamics 365 Supply Chain
+* Copilot for Dynamics 365 Field Service
+* Copilot for Dynamics 365 Marketing
+* Copilot for Power Apps / Power Automate (Dataverse-based)
