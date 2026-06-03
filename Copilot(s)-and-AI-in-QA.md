@@ -6,15 +6,22 @@
 >> 1. * Microsoft Dynamics 365 (Copilot)
 >> 1. * Salesforce (Einstein)
 
-### **QA‑relevant AI stack for Pipeline:**
+### **QA‑relevant AI for Pipeline:**
 >> 1. * GitHub Actions - GitHub Copilot for CI (OpeenAI)
 >> 1. * GitLab CI/CD - GitLab Duo (open‑source LLMs (Llama, Mistral) + GitLab fine‑tuning)
 >> 1. * Jenkins - Optional plugins using open‑source LLMs (Llama, Mistral)
 >> 1. * Azure DevOps Pipelines - Microsoft Copilot for Azure DevOps (OpenAI GPT‑4/4o + Microsoft Ph)
 >> 1. * CircleCI - CircleCI AI  (OpeenAI)
+Jira (Atlassian) - OpenAI models (GPT‑4 family) + RAG
+GitLab Issues / GitLab Plan - GitLab Duo - (open‑source LLMs (Llama, Mistral)
+ClickUp - ClickUp AI - ( OpenAI GPT‑4)
+Monday.com - Monday AI Assistant = (OpenAI GPT‑4)
+Asana - Asana Intelligence - (OpenAI GPT‑4) 
 
 
-
+### **QA‑relevant AI work‑tracking / test‑management / issue‑tracking
+Azure Boards (Azure DevOps)
+Microsoft Copilot for Azure DevOps (  OpenAI GPT‑4/4o )
 
 ### GitGub Family:
 ### GitHub Copilot (Inline Autocomplete)
