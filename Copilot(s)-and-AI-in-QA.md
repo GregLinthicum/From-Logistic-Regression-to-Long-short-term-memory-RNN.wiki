@@ -14,7 +14,7 @@
 >> 1. * CircleCI - CircleCI AI  (OpeenAI)
 >> 1. * AWS CodePipeline / CodeBuild - Amazon Q Developer -  (Anthropic Claude, Amazon Titan, etc.)
 
-### Work Managemet
+### **QA‑relevant AI work‑tracking / test‑management / issue‑tracking
 >> 1. * Azure Boards (Azure DevOps) - Microsoft Copilot for Azure DevOps (OpenAI GPT‑4/4o; Phi)
 >> 1. * Jira (Atlassian) - Atlassian Intelligence (OpenAI models (GPT‑4 family) + RAG)
 >> 1. * GitLab Issues / GitLab Plan - GitLab Duo - (open‑source LLMs (Llama, Mistral)
@@ -23,10 +23,6 @@
 >> 1. * Asana - Asana Intelligence - (OpenAI GPT‑4) 
 
 
-
-### **QA‑relevant AI work‑tracking / test‑management / issue‑tracking
-Azure Boards (Azure DevOps)
-Microsoft Copilot for Azure DevOps (  OpenAI GPT‑4/4o )
 
 ### GitGub Family:
 ### GitHub Copilot (Inline Autocomplete)
