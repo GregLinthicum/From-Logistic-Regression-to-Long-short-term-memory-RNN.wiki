@@ -62,7 +62,9 @@ Is IBM trying to make Granite the “default choice”? Yes — but only in regu
 > 1. * Cohere Command (general-purpose LLM)
 > 1. * Cohere Embed (embeddings)
 > 1. * Cohere Rerank
-
+* Meta Llama models, OCI also hosts:
+> 1. * Llama 2
+> 1. * Llama 3
 
 
 
