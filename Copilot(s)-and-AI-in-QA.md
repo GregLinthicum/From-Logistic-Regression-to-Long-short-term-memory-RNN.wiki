@@ -10,4 +10,5 @@ AI in QA
 * Visual Studio 2022 for C#, C++, .NET.
 ### GitHub Copilot CLI
 ### GitHub Copilot for Pull Requests
+### GitHub Copilot for Docs 
 
